@@ -60,7 +60,7 @@ Se seu kit usa arma leve, você pode usar duas armas leves ao mesmo tempo.
 Armas médias são armas de uma mão que podem ser empunhadas em combate corpo-a-corpo deixando uma mão livre, permitindo que também segure um escudo ou implemento. Machados de batalha, porretes, espadas longas e martelos de guerra são armas médias.
 ##### Arma Pesada
 
-Armas pesadas são armas corpo-a-corpo de duas mãos com lâminas pesadas ou cabeças concussivas, feitas para machucar seriamente e matar inimigos em um golpe só. Espadas largas, machados grandes, malhos e claymores são exemplos de armas pesadas.
+Armas pesadas são armas corpo-a-corpo de duas mãos com lâminas pesadas ou cabeças concussivas, feitas para machucar seriamente e matar inimigos em um golpe só. Espadas largas, machados grandes, malhos e maças-estrela são exemplos de armas pesadas.
 ##### Arma de Haste
 
 Armas de Haste são armas corpo-a-corpo de duas mãos com cabos longos que aumentam o alcance do herói. Elas incluem glaives, alabardas, lanças longas e cajados.
@@ -369,7 +369,7 @@ Você usa armadura leve e empunha um escudo e uma arma leve.
 * **Bônus de Retirada:** +1
 ##### Habilidade Clássica
 ___
-###### Pavor de Saqueador
+###### Choque Saqueador
 *Você executa um golpe brutal que deixa o oponente abalado.*
 
 | **Corpo-a-corpo, À Distância, Golpe, Arma** |  **Ação Principal** |
@@ -385,7 +385,7 @@ ___
 ___
 #### Caçador
 
-O kit de Caçador te equipa com armadura leve e armas para qualquer desafio, permitindo que troque facilmente entre combate corpo-a-corpo e à distância. Esse kit provê bônus equilibrados entre ataque e defesa para criar um herói polivalente.
+O kit de Caçador te equipa com armadura média e armas para qualquer desafio, permitindo que troque facilmente entre combate corpo-a-corpo e à distância. Esse kit provê bônus equilibrados entre ataque e defesa para criar um herói polivalente.
 ##### Equipamento
 Você usa armadura média e empunha um arco e uma arma média.
 ##### Bônus de Kit
