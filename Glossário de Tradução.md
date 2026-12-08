@@ -2161,7 +2161,7 @@
 | Issue Order                                                             | Dar Ordem                                                                         |
 | It Is Day                                                               | É Dia                                                                             |
 | It Is Justice You Fear                                                  | O que Temes é a Justiça                                                           |
-| It Is the Soul Which Hears                                              | É a Alma que Houve                                                                |
+| It Is the Soul Which Hears                                              | É a Alma que Ouve                                                                 |
 | It Was Foretold                                                         | Foi Profetizado                                                                   |
 | It Was Me All Along                                                     | Era Eu o Tempo Todo                                                               |
 | It’s Me You Want!                                                       | Sou Eu que Você Quer!                                                             |
