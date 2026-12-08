@@ -51,7 +51,7 @@ Ilustração da Capa: Polar Engine
 Ilustração e Design: Francesca Baerald, Yanis Cardin, Grace Cheung,
 Billy Christian, Rodrigo Clark, Conceptopolis, CoupleOfKooks, Andrea
 Corsini, Nick De Spain, Thomas Dimitriou, Željka Dobraš, Hannah
-Elizabeth Baker, Faizal Fikri, urso Frymire, Angela Gubert, Matheus
+Elizabeth Baker, Faizal Fikri, Bear Frymire, Angela Gubert, Matheus
 Graef (Conceptopolis), Jason Hasenauer, Rune Hrafnagaldur, Jordan
 Jardine, Nia Kovalevski, Zach Madere, Michele Mantoani, Robson
 Michel, Michael “Cookie” Niewiadomy, Moreno Paissan, Elizabeth
@@ -67,7 +67,7 @@ Diagramas: Robert Djordjevich
 
 ```
 Fichas de Diretor: Willy Abeel
-Fichas de Personagem: Kelsey Pickinpaugh
+Ficha de Personagem: Kelsey Pickinpaugh
 ```
 
 ```
@@ -84,7 +84,7 @@ Testador Sênior de QA: Spencer Hibnick
 ```
 
 ```
-Testadores: Nathan Clark, Cassandra “Cavar” Crary, Alecson de Lima Junior,
+Testadores: Nathan Clark, Cassandra “Dig” Crary, Alecson de Lima Junior,
 Anna Guimarães, Alex Hencinski
 ```
 
@@ -105,7 +105,7 @@ James Introcaso: Designer de Jogos Principal
 
 ```
 Draw Steel ™ & © 2025 MCDM Productions LLC. All rights reserved.
-ISBN: 978-1-7375124-7-
+ISBN: 978-1-7375124-7-9
 Printed in the United States of America
 ```
 
@@ -116,7 +116,7 @@ Coordenadores de Testes: Aaron Flavius West, AJ Metzger, Andrea Aloisi,
 Ashley “Alpacnologia” Hughes, Bennoni Thomas, Casey Bell, Casey
 Williams, Daniel Lane, David Lucas, Durante "Glynisir" Bozzini,
 EagleRuler, Ethan Dunning, Félix Gauthier-Mamaril, Franklin H., Gina
-Devlin, Harper Blair Pedra, Hazel Margaris, Iris, ItsTheITGuy, Janek
+Devlin, Harper Blair Stone, Hazel Margaris, Iris, ItsTheITGuy, Janek
 Dalkowski, Jarrad Tait, Jeanne Parker, Joel Russ, John Bryant, Madeleine
 Bray, Matt “Echo” Vansprang, Meg Hanna, Morgan "Adys" Fenwick,
 Nathan/Anna Lee, Nick Pierson, Reuben Hung, Roman Penna, Sam
@@ -133,12 +133,12 @@ Angela Burton, Anthony Hotchkiss, Argonautica, AtomicDeke, Austin
 & Big Tony, Autumn Kenyon, Autumn Neill, Auvern, Avi Ross, Avraham
 Nemoy, Bella, Ben Afflerbach, Ben Byrne, Ben Doherty, Ben Wilks, Blake
 Woods, Bonnabelle Zabelle, Bonnie MacDonald, Brian MacDonald,
-Bryce Beggs, Caio Lente “The Dice Sociedade”, Callum Grier, Cameron
+Bryce Beggs, Caio Lente “The Dice Society”, Callum Grier, Cameron
 Maas, Carson Hocking, Charles King, Charles Mann, Chris Comstock,
 Chris David, Chris Dobie, Chris Lee, Chris Webster, Cinna Store, Ckorsz,
 Clark Nichols, Clayton Walker, Collin Dietrich, Collin Smith, Connel
 Bjorkstrand, Constanza Osuna, Corey McAtee, Courtney J Fitzpatrick,
-Cris Blu, Cruxien “crux_f ” Fazendeiro, Dael Kingsmill, Dame Sabriel
+Cris Blu, Cruxien “crux_f” Farmer, Dael Kingsmill, Dame Sabriel
 Mastin, Daniel "Kiregor" Lake, Daniel Franco, Daniel Friedman, Daniel
 Herrick, Daniel Hurst, Daniel Mata, Dave Sanders, David Hennessy, Day
 Hernandez, DefinitelyNotAnEggAhahaha, Dice, Dojikaan, Domenic
@@ -147,10 +147,10 @@ Drew VandeLune, Duncan Guthery, Ellen McLaughlin, Elliott Canada,
 Emerson Call, Emily Pierson, Emma Birch, Eric McClain, Eric Sawchak,
 Evan Miller, Evan Wallenburg, Evelyn Jones, EvenTallerTree, Fernando
 Cabana Porto, Finn Pierson, Fìonn Kusnir, Francesco Passero, Fraser
-McCallum, Frederica Teather, Amigável, Gabe Johnson, Gabriel Cardoso,
+McCallum, Frederica Teather, Friendly, Gabe Johnson, Gabriel Cardoso,
 Grace Sheldon, Gwendolyn Marshall, Hannah Hendrikx, Harper
 Alistair Pleasant, Harrison Howe, Harry Morris, Heidi Jugovic, Herley
-MC, Herman Østerdal, Howard Moon, Hugues Sébastien, Caçador
+MC, Herman Østerdal, Howard Moon, Hugues Sébastien, Hunter
 Jones, ILoveMyGirlfriendCasey, Isaiah “legendl0re” Roa, Isangrimm,
 Jacob “JJ” Johnson, Jacob Kasik, Jacob Plummer, James Bull, James
 Cook, James Dewar, James Gregorius, James Haeck, James Hosstetter,
@@ -174,30 +174,30 @@ Michelle MacRae, Mike Stanley, Minh, Misadventure Sadie, Molly
 Cuddihy, Monica Murray, Muikuiru Akarui, Naif Milaat, Nathan
 Theriot, Nicholas Renzetti, Nicholas Taylor, Nick Enquist, Nick Kruegler,
 Nick Nyberg, Nico Ambrose, Niko “FinnStriker” Luukkonen, Niko the
-Demônio Prince + Em, Noah Jabusch, October Foundry, Olivia Reidl
+Demon Prince + Em, Noah Jabusch, October Foundry, Olivia Reidl
 “Hollowstrix”, Olivier Charbonneau, Otto "ohartenstein23" Hartenstein,
-Pablo “LUZ_TAK”, Juambeltz, Payam Pouryousefi, Paz Marsh, Pete
-Harvey, Peter Braynor, Peter Youngs, Phil Donahue, Phillip Ada, Pineap-
-plePlatypus, Randall Putnam, Raphael N., Ray Fallon, Raymond Linton,
+Pablo “LUZ_TAK”, Juambeltz, Payam Pouryousefi, Peace Marsh, Pete
+Harvey, Peter Braynor, Peter Youngs, Phil Donahue, Phillip Ada,
+PineapplePlatypus, Randall Putnam, Raphael N., Ray Fallon, Raymond Linton,
 Rayn, Rebecca McCordic, Rebekah Rath, Redbeard, Rhu VanVactor-Lee,
 Ricardo Rivera, Riley Forge, River Lynds, RJ3thatsme, Robert G., Robert
 Sachse, Robin Baggett, Romulus_FirePants, Roosevelt Cooper, Ross
 Bagby, Rowan Davis, Roxie Russo, Russell B. Davidson, Ryan Hom, Ryan
-Zschau, Ryno, Sábio, Sam Watsom, Sami Khan, Samiel Evans, Sasha
+Zschau, Ryno, Sage, Sam Watsom, Sami Khan, Samiel Evans, Sasha
 Salvas, Sean Keating, Shane Weber, Shannon Schlarf, Sid Markovic,
 Skye McLaren Walton, Somnus Grey, Stefen Lewis, Stephen McMillan,
 Steven Burianek, Steven Fisher-Stawinski, Steven James, Stuart Cook, T.
 Ashley Jenkins, Talumin, Tamara Henry, Tamwin Le'Feur, Tara Finney,
 Thomas “TDAWS” Dawson, Thomas Hill, Tom Burnett, Tom Lorenti,
 Tom Pickering, Tomas Gimenez Rioja, Trey McLemore, Ulijt, Umpusten,
-Vegas Lancaster, Vindelstock, Wandering Sombra, Warren Schrum,
+Vegas Lancaster, Vindelstock, Wandering Shade, Warren Schrum,
 WatchfulWizard, Wendy Le, Will Long, William Elliott, William Pfeiffer,
 William Setterberg, WoollyCapybara, Zabe Doyle, Zach Nalepa, Zachary
 Frederickson, Zachary Harmon, Zachary Henkel, Zawad "zawadx"
 Chowdhury, Zehlanna Day, ZsDante
 ```
 
-**Agradecimento Especial:** Aos nossos moderadores de comunidade, que trabalham duro para tornar nossos espaços agradáveis.
+**Agradecimento Especial:** Aos nossos moderadores de comunidade, que trabalham duro para tornar nossos espaços agradáveis, e aos 30.177 apoiadores que acreditaram primeiro.
 
 **Junte-se ao Discord**
 Se você quer jogar e conversar com outros gamers interessados em _Draw Steel_, venha até o Discord da MCDM (Em Inglês) em mcdm.gg/discord
