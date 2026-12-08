@@ -66,7 +66,7 @@ Armas pesadas são armas corpo-a-corpo de duas mãos com lâminas pesadas ou cab
 Armas de Haste são armas corpo-a-corpo de duas mãos com cabos longos que aumentam o alcance do herói. Elas incluem glaives, alabardas, lanças longas e cajados.
 ##### Golpes Desarmados
 
-Kit que usam golpes desarmados permitem que use seu corpo como arma. Socos, chutes, dedo nos olhos e afins são sua especialidade.
+Kits que usam golpes desarmados permitem que use seu corpo como arma. Socos, chutes, dedo nos olhos e afins são sua especialidade.
 ##### Chicote
 
 Armas classificadas como chicote incluem os chicotes, correntes com espinhos, manguais e quaisquer outras armas corpo-a-corpo longas e flexíveis.
@@ -93,7 +93,7 @@ O bônus de velocidade do seu kit é adicionado a sua velocidade.
 O bônus de estabilidade do seu kit é adicionado a sua estabilidade.
 #### Bônus de Dano
 
-Kits podem conceder bônus ao dano com habilidades de arma, tanto corpo-a-corpo quanto à distância. Se um kit tem bônus de dano corpo-a-corpo, esse bônus é adicionado ao dano lançado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "Corpo-a-corpo". O bônus de dano à distância de um kit é adicionado ao dano lançado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "À Distância"
+Kits podem conceder bônus ao dano com habilidades de arma, tanto corpo-a-corpo quanto à distância. Se um kit tem bônus de dano corpo-a-corpo, esse bônus é adicionado ao dano lançado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "Corpo-a-corpo". O bônus de dano à distância de um kit é adicionado ao dano lançado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "À Distância".
 ##### Bônus Em Cada Grau
 
 Bônus de dano dos kits aumentam com base no Grau do lançamento de poder de uma habilidade de arma, e são expressos como “+X/+Y/+Z”. O bônus X é adicionado ao Grau 1, o  bônus Y é adicionado ao Grau 2 e o bônus Z é adicionado ao Grau 3.
@@ -109,7 +109,7 @@ Um bônus de distância não aumenta o tamanho de nenhuma área de efeito de hab
 Um kit com um bônus de retirada aumenta o número de quadrados que você pode ajustar-se quando usa a ação de movimento Retirar-se (veja Capítulo de Combate).
 #### Habilidade Clássica de Kit
 
-Cada kit concede uma habilidade clássica, **na qual a distância e dano já incluem os bônus do kit**. Por exemplo, a habilidade Da Ponta ao Cabo do kit Guisarmista tem distância corpo-a-corpo 2 e causa 4, 7 ou 9 de dano dependo do Grau, já com a distância e dano incluindo os bônus do kit.
+Cada kit concede uma habilidade clássica, **na qual a distância e dano já incluem os bônus do kit**. Por exemplo, a habilidade Da Ponta ao Cabo do kit Guisarmista tem distância corpo-a-corpo 2 e causa 4, 7 ou 9 de dano dependendo do Grau, já com a distância e dano incluindo os bônus do kit.
 
 Para mais detalhes sobre formatação de habilidade, veja Habilidades no Capítulo de Classes.
 
@@ -327,7 +327,7 @@ ___
 - **12-16:**  6 + M ou A de dano
 - **17+:**  13 + M ou A de dano
 
-**Efeito:** Você pode ser mover até 3 quadrados diretamente até alvo antes desse golpe, o que causa dano adicional igual ao número de quadrados que se moveu dessa forma.
+**Efeito:** Você pode se mover até 3 quadrados diretamente até o alvo antes desse golpe, o que causa dano adicional igual ao número de quadrados que se moveu dessa forma.
 ___
 #### Pugilista
 
@@ -357,7 +357,7 @@ ___
 ___
 #### Saqueador
 
-O kit Saqueador mantêm você protegido enquanto preserva sua mobilidade, aumentando sua velocidade e distância, permitindo que corra pelo campo de batalha como um guerreiro viking.
+O kit Saqueador mantém você protegido enquanto preserva sua mobilidade, aumentando sua velocidade e distância, permitindo que corra pelo campo de batalha como um guerreiro viking.
 ##### Equipamento
 Você usa armadura leve e empunha um escudo e uma arma leve.
 ##### Bônus de Kit
@@ -374,7 +374,7 @@ ___
 
 | **Corpo-a-corpo, À Distância, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------- | ------------------: |
-| **📏 Corpo-a-corpo 1 or À Distância 10**    | **🎯 Uma criatura** |
+| **📏 Corpo-a-corpo 1 ou À Distância 10**    | **🎯 Uma criatura** |
 **Lançamento de Poder + Músculo ou Agilidade:**
 
 - **≤11:**   3 + M ou A de dano
@@ -508,7 +508,7 @@ ___
 - **12-16:** 6 + M ou A de dano
 - **17+:** 13 + M ou A de dano
 
-**Efeito:** Se não fizer uma ação de movimento nesse turno, esse golpe causa dano adicional igual seu Músculo ou Agilidade (sua escolha).
+**Efeito:** Se não fizer uma ação de movimento nesse turno, esse golpe causa dano adicional igual ao seu Músculo ou Agilidade (sua escolha).
 ___
 #### Espadachim Arcano
 
@@ -635,7 +635,7 @@ ___
 - **12-16:**  5 + M, R, I  ou P de dano sagrado
 - **17+:** 8 + M, R, I  ou P de dano sagrado
 
-**Efeito:** Até o fim do próximo turno do alvo, eles têm fraqueza a dano igual ao valor da característica usado para o lançamento de poder dessa habilidade.
+**Efeito:** Até o fim do próximo turno do alvo, ele tem fraqueza a dano igual ao valor da característica usado para o lançamento de poder dessa habilidade.
 ___
 #### Redemoinho
 
@@ -667,7 +667,7 @@ ___
 >As regras do jogo esperam que os heróis tenham acesso ao seu equipamento, já que na maior parte do tempo, heróis não se preocupam em sobreviver vários dias em uma masmorra ou contabilizar cada item de equipamento que carregam. No entanto, é possível que seu grupo ocasionalmente queira contar uma história de heróis que são capturados e desarmados, ou que vão a um baile no qual precisam deixar suas armas na entrada. Para tais casos, pode usar as seguintes regras:
 
 - Se seu kit tem armadura e não a está usando, você perde o bônus de Vigor e estabilidade. Se perde apenas seu escudo, seu Vigor é reduzido em 3 por Escalão. Desde que esteja carregando o escudo, você não perde o bônus de Vigor, mesmo que não esteja o empunhando ativamente. 
-- Se seu kit tem arma média ou pesada que não está empunhando, você perde o bônus de dano corpo-a-corpo 
+- Se seu kit tem arma média ou pesada que não está empunhando, você perde o bônus de dano corpo-a-corpo. 
 - Se seu kit tem arma leve que não está empunhando, você perde os bônus de dano corpo-a-corpo e à distância, e bônus de distância para armas de lançar. Se seu kit também tem um arco, você não perde os bônus para o arco.
 - Se seu kit tem arma de haste ou chicote que não está empunhando, você perde o bônus de dano corpo-a-corpo e bônus de distância corpo-a-corpo.
 - Se seu kit tem arma de captura que não está empunhando, você perde a habilidade clássica do kit.
