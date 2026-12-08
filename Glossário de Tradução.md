@@ -1,6 +1,6 @@
 # Glossário de Tradução
 
-#### Este ficheiro serve de refenrência para expressões e termos encontrados ao longo do jogo de forma a garantir coerência ao fazer a tradução.|
+#### Este ficheiro serve de referência para expressões e termos encontrados ao longo do jogo de forma a garantir coerência ao fazer a tradução.|
 
 ---
 
@@ -877,7 +877,7 @@
 | Crossbow                                                                | Besta                                                                             |
 | Crow                                                                    | Corvo                                                                             |
 | Crowd Favorites                                                         | Mais Pedidas                                                                      |
-| Crown Jewels                                                            | Jóias da Coroa                                                                    |
+| Crown Jewels                                                            | Joias da Coroa                                                                    |
 | Crucibite                                                               | Crucibita                                                                         |
 | Crucible Dragon                                                         | Dragão de Fornalha                                                                |
 | Crucible Dragon’s Domain                                                | Domínio do Dragão da Fornalha                                                     |
@@ -1486,7 +1486,7 @@
 | Fleshfused Spines                                                       | Fraturas Expostas                                                                 |
 | Fletching                                                               | Flecharia                                                                         |
 | Flight                                                                  | Voador                                                                            |
-| Flight Captain Lyria                                                    | Capitã de Vôo Lyria                                                               |
+| Flight Captain Lyria                                                    | Capitã de Voo Lyria                                                               |
 | Flighty                                                                 | Irrequietude                                                                      |
 | Fling Through Time                                                      | Arremessar Pelo Tempo                                                             |
 | Flip the Script                                                         | Mudança de Roteiro                                                                |
@@ -1879,10 +1879,10 @@
 | Heraldic Fame                                                           | Fama Heráldica                                                                    |
 | Here's How Your Story Ends                                              | Assim Termina sua História                                                        |
 | Hero                                                                    | Herói                                                                             |
-| Hero Token                                                              | Vale Heróico                                                                      |
-| Heroic Ability                                                          | Habilidade Heróica                                                                |
-| Heroic Advancement                                                      | Progresso Heróico                                                                 |
-| Heroic Resource                                                         | Recurso Heróico                                                                   |
+| Hero Token                                                              | Vale Heroico                                                                      |
+| Heroic Ability                                                          | Habilidade Heroica                                                                |
+| Heroic Advancement                                                      | Progresso Heroico                                                                 |
+| Heroic Resource                                                         | Recurso Heroico                                                                   |
 | Hesitation is Weakness                                                  | Hesitar é Fraqueza                                                                |
 | Hexed                                                                   | Enfeitiçado                                                                       |
 | Hexer                                                                   | Feiticeiro                                                                        |
@@ -2069,7 +2069,7 @@
 | In Our Sights                                                           | Na Mira                                                                           |
 | Incapacitate                                                            | Incapacitar                                                                       |
 | Incendiarist                                                            | Incendiário                                                                       |
-| Incinerate                                                              | Icinerar                                                                          |
+| Incinerate                                                              | Incinerar                                                                         |
 | Inciting Incident                                                       | Evento Desencadeador                                                              |
 | Incorporeal Undead                                                      | Mortos-Vivos Incorpóreos                                                          |
 | Incredibly High Above the Ground                                        | Alto pra Caramba                                                                  |
@@ -2700,7 +2700,7 @@
 | Neutral                                                                 | Neutro                                                                            |
 | Never-Ending Hero                                                       | Não Morre No Final                                                                |
 | New Dawn                                                                | Novo Amanhecer                                                                    |
-| Nexus Jewel                                                             | Jóia de Nexo                                                                      |
+| Nexus Jewel                                                             | Joia de Nexo                                                                      |
 | Night Falls                                                             | Cai a Noite                                                                       |
 | Night Knife                                                             | Faca Noturna                                                                      |
 | Night Watch                                                             | Guarda da Noite                                                                   |
@@ -4006,7 +4006,7 @@
 | Telekinetic Beam                                                        | Feixe Telecinético                                                                |
 | Telekinetic Bulwark                                                     | Baluarte Telecinético                                                             |
 | Telekinetic Grasp                                                       | Aperto Telecinético                                                               |
-| Telemagnet                                                              | Tele-imã                                                                          |
+| Telemagnet                                                              | Tele-ímã                                                                          |
 | Telepathic Speech                                                       | Fala Telepática                                                                   |
 | Telepathy                                                               | Telepatia                                                                         |
 | Telepathy                                                               | Telepatia                                                                         |
@@ -4113,7 +4113,7 @@
 | Theoretical Warrior                                                     | Guerreiro Teórico                                                                 |
 | There Is No Space Between                                               | Não Há Espaço no Intermédio                                                       |
 | There!                                                                  | Ali!                                                                              |
-| Thermodynamic Flight                                                    | Vôo Termodinâmico                                                                 |
+| Thermodynamic Flight                                                    | Voo Termodinâmico                                                                 |
 | They Always Line Up                                                     | Sempre Fazem Fila                                                                 |
 | Thick Hide                                                              | Encouraçado                                                                       |
 | Thicket and Thorns                                                      | Emaranhado de Espinhos                                                            |
@@ -4198,7 +4198,7 @@
 | Total Success                                                           | Sucesso Total                                                                     |
 | Touched by the Divine                                                   | Tocado pelo Divino                                                                |
 | Tough But Withered                                                      | Resistente mas Desbotado                                                          |
-| Tough Crowd                                                             | Platéia Exigente                                                                  |
+| Tough Crowd                                                             | Plateia Exigente                                                                  |
 | Tower of Blood                                                          | Torre de Sangue                                                                   |
 | Tower of Enchantment                                                    | Torre de Encantamento                                                             |
 | Tower of Summoning                                                      | Torre de Invocação                                                                |
@@ -4578,7 +4578,7 @@
 | Words Become Wonders at Next Breath                                     | Palavras se Tornam Maravilhas no Próximo Fôlego                                   |
 | Words of Wrath and Grace                                                | Palavras de Ira e Graça                                                           |
 | Work as One                                                             | Trabalhar como um Só                                                              |
-| Work the Crowd                                                          | Conquiste a Platéia                                                               |
+| Work the Crowd                                                          | Conquiste a Plateia                                                               |
 | Worldship                                                               | Nave-mundo                                                                        |
 | World-Sickness                                                          | Doença de Mundo                                                                   |
 | Worm                                                                    | Minhoca                                                                           |
