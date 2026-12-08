@@ -3332,7 +3332,7 @@
 | Rotting Zombie                                                          | Zumbi Apodrecido                                                                  |
 | Roughed Up                                                              | Maltratar                                                                         |
 | Roughneck                                                               | Jagunço                                                                           |
-| Round                                                                   | Ronda                                                                             |
+| Round                                                                   | Rodada                                                                             |
 | Rout                                                                    | Desordem                                                                          |
 | Routines                                                                | Rotinas                                                                           |
 | "Rovion, the Starmetal"                                                 | "Rovion, o Metal Estelar"                                                         |
@@ -4326,7 +4326,7 @@
 | Unstoppable Force                                                       | Força Imparável                                                                   |
 | Unstoppable Mind                                                        | Mente Imparável                                                                   |
 | until the end of the encounter                                          | até o fim do encontro                                                             |
-| until the end of the round                                              | até o fim da ronda                                                                |
+| until the end of the round                                              | até o fim da rodada                                                                |
 | until the end of their turn                                             | até o fim do seu turno                                                            |
 | until the start of their next turn                                      | até o início do seu próximo turno                                                 |
 | Untouched by Corruption                                                 | Incorruptível                                                                     |

@@ -632,7 +632,7 @@ Enquanto o lobo está em rompante, você e o lobo estão envoltos em uma aura de
 - **Vigor e Recuperações de Companheiro.** O Vigor máximo do seu companheiro é igual ao seu vigor máximo. Seu companheiro não tem recuperações. Quando um efeito permite que seu companheiro gaste uma ou mais recuperações, seu companheiro gasta as suas recuperações.
 - **Morte de Companheiro.** Tal qual um herói, um companheiro com 0 de Vigor está morrendo, e quando o Vigor dele atinge o negativo do valor de ofegante dele, ele morre.
 - **Ações de Companheiro.** Seu companheiro é seu aliado, mas o turno dele é parte do seu. Para fins de efeitos que terminam no fim do turno do companheiro, ou qualquer outras regras que dependem do início ou fim do turno de uma criatura, o início e fim do seu turno também é o início ou fim do turno do seu companheiro.
-- **Turno Compartilhado.** Você e seu companheiro tem uma ação de movimento cada um. Você pode usar uma reação por ronda, que pode ser usada por você ou por seu companheiro. Sua ação principal e manobra são divididas entre você e seu companheiro; se você usa uma ação principal, você não pode usar uma manobra, mas seu companheiro pode. Se você usa uma manobra, você não pode usar uma ação principal, mas seu companheiro pode. Usar uma ação principal não proíbe que você ou seu companheiro usem manobras livres.
+- **Turno Compartilhado.** Você e seu companheiro tem uma ação de movimento cada um. Você pode usar uma reação por rodada, que pode ser usada por você ou por seu companheiro. Sua ação principal e manobra são divididas entre você e seu companheiro; se você usa uma ação principal, você não pode usar uma manobra, mas seu companheiro pode. Se você usa uma manobra, você não pode usar uma ação principal, mas seu companheiro pode. Usar uma ação principal não proíbe que você ou seu companheiro usem manobras livres.
 - Você e seu companheiro compartilham um turno durante testes de montagem e cenas similares. Geralmente é você que age nesses momentos, mas podem haver circunstâncias nas quais o seu companheiro aja no seu lugar.
 - **Golpe Simples À Distância.** Seu companheiro não tem um golpe simples à distância. 
 - **Manobras Compartilhadas.** Quando você ou seu companheiro usam as manobras Recuperar Fôlego, Escapar Agarrão, Esconder-se ou Levantar, seu parceiro pode usar a mesma manobra como uma reação livre.
@@ -702,9 +702,9 @@ Você e seu companheiro acessam instintos predatórios que concedem a você um r
 
 #### Ferocidade em Combate
 
-No começo de um encontro de combate ou alguma outra situação tensa controlada por rondas de combate (conforme determinado pelo Diretor), você ganha Ferocidade igual às suas vitórias. No começo de cada um dos seus turnos durante o combate, você ganha 1d3 de Ferocidade.
+No começo de um encontro de combate ou alguma outra situação tensa controlada por rodadas de combate (conforme determinado pelo Diretor), você ganha Ferocidade igual às suas vitórias. No começo de cada um dos seus turnos durante o combate, você ganha 1d3 de Ferocidade.
 
-Além disso, na primeira vez em cada ronda de combate que uma criatura adjacente ao seu companheiro sofre dano, você ganha 2 de Ferocidade.
+Além disso, na primeira vez em cada rodada de combate que uma criatura adjacente ao seu companheiro sofre dano, você ganha 2 de Ferocidade.
 
 Você perde qualquer Ferocidade restante ao fim do encontro.
 
@@ -960,7 +960,7 @@ ___
 ___
 ___
 ###### Pastorear (3 de Ferocidade)
-*Seu companheiro ronda o oponente, tirando ele de posição com ataques imprevisíveis e falsas aberturas.*
+*Seu companheiro rodada o oponente, tirando ele de posição com ataques imprevisíveis e falsas aberturas.*
 
 | **Companheiro, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------- | ------------------: |
@@ -1069,7 +1069,7 @@ Você ganha um aprimoramento de exploração, interpessoal ou de intriga à sua 
 
 ### Melhor Amigo de Todos 
 
-Seu companheiro pode não ser muito falante, mas ele tem uma vida inteira de experiência sobrevivendo aos perigos da natureza. Ele pode ajudar em praticamente qualquer circunstância: ajudando viajantes exaustos encontrar o caminho, liderando aldeões em pânico para fora de um prédio em chamas, ou até mesmo com uma fuçada reconfortante no momento certo. Uma vez por ronda durante um teste de montagem, quando você ou outro personagem faz um teste, seu companheiro pode aumentar o resultado do teste em um Grau (ao máximo de Grau 3).
+Seu companheiro pode não ser muito falante, mas ele tem uma vida inteira de experiência sobrevivendo aos perigos da natureza. Ele pode ajudar em praticamente qualquer circunstância: ajudando viajantes exaustos encontrar o caminho, liderando aldeões em pânico para fora de um prédio em chamas, ou até mesmo com uma fuçada reconfortante no momento certo. Uma vez por rodada durante um teste de montagem, quando você ou outro personagem faz um teste, seu companheiro pode aumentar o resultado do teste em um Grau (ao máximo de Grau 3).
 
 ### Recursos de Natureza Selvagem de Nível 2
 
@@ -1146,7 +1146,7 @@ ___
 
 **Efeito:** Uma criatura engolida compartilha o espaço do seu companheiro, está agarrada e imobilizada, e só tem linha de efeito para o seu companheiro. Nada tem linha de efeito para a criatura engolida.
 
-Uma vez por ronda ao início do seu turno, a criatura engolida sofre dano de ácido igual a 1 + o valor de Músculo do companheiro. Se a criatura engolida escapa do agarre, seu companheiro imediatamente a cospe derrubada em um espaço desocupado adjacente ao seu companheiro. Seu companheiro também pode cuspir a criatura engolida com uma manobra livre. Seu companheiro só pode engolir uma criatura por vez.
+Uma vez por rodada ao início do seu turno, a criatura engolida sofre dano de ácido igual a 1 + o valor de Músculo do companheiro. Se a criatura engolida escapa do agarre, seu companheiro imediatamente a cospe derrubada em um espaço desocupado adjacente ao seu companheiro. Seu companheiro também pode cuspir a criatura engolida com uma manobra livre. Seu companheiro só pode engolir uma criatura por vez.
 ___
 #### Habilidade de Predador de Nível 2
 
@@ -1337,7 +1337,7 @@ Você ganha uma perícia à sua escolha.
 
 ### Soltar a Fera 
 
-Na primeira vez em cada ronda de combate que uma criatura adjacente ao seu companheiro sofre dano, você ganha 3 de Ferocidade em vez de 2 de Ferocidade.
+Na primeira vez em cada rodada de combate que uma criatura adjacente ao seu companheiro sofre dano, você ganha 3 de Ferocidade em vez de 2 de Ferocidade.
 
 ## Recursos de Nível 5
 
