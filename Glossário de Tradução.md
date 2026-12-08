@@ -625,7 +625,7 @@
 | Celerity                                                                | Celeridade                                                                        |
 | Celestial Furor                                                         | Furor Celestial                                                                   |
 | Celestine                                                               | Celeste                                                                           |
-| Censor                                                                  | Censurador                                                                        |
+| Censor                                                                  | Censor                                                                            |
 | Censor Order                                                            | Ordem de Censura                                                                  |
 | Censored                                                                | Censurado                                                                         |
 | Centurion                                                               | Centurião                                                                         |
@@ -789,8 +789,8 @@
 | Condition                                                               | Condição                                                                          |
 | Conditioning Spear                                                      | Lança de Condicionamento                                                          |
 | Conductor of Combat                                                     | Condutor de Combate                                                               |
-| Conduit                                                                 | Conduíta                                                                          |
-| Conduit Ward                                                            | Guarda do Conduíta                                                                |
+| Conduit                                                                 | Conduto                                                                           |
+| Conduit Ward                                                            | Guarda do Conduto                                                                 |
 | Conflagration                                                           | Conflagração                                                                      |
 | Conflagration                                                           | Conflagração                                                                      |
 | Congregation                                                            | Congregação                                                                       |

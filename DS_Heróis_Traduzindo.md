@@ -722,7 +722,7 @@ Edges on Tests With Specific Skills
 Certain features and abilities grant a criatura an Vantagem on tests
 made with a specific Perícia. A criatura making a Teste where the
 specific Perícia would apply gains an Vantagem on the Teste even if
-they don’t have the Perícia. For example, the Conduíta’s Blessing
+they don’t have the Perícia. For example, the Conduto’s Blessing
 of Fortunate Weather can create Tempo Enevoado weather that grants
 criaturas who make tests using the Esconder-se Perícia an Vantagem on those
 tests. qualquer criatura who attempts to Esconder-se in the Névoa gains an
@@ -990,7 +990,7 @@ armed guards outside._
 **James (playing Korvo, a Sombra):** _Let’s Mover to the side of the Parede
 opposite the gate and make our ascent there._
 
-**Grace (playing Val, a Conduíta):** _Agreed._
+**Grace (playing Val, a Conduto):** _Agreed._
 
 **Diretor:** _Okay. It’ll be a Músculo Teste to get up to the top of the Parede._
 
@@ -1603,7 +1603,7 @@ Diretor decides to gain an additional 2 Malícia no começo of the next
 Combate Encontro as a consequence, but the group now has 2 successes
 and 1 Falha on the Teste de Montagem.
 
-Val, a Conduíta, offers to Batedor ahead for the group with an Intuição
+Val, a Conduto, offers to Batedor ahead for the group with an Intuição
 Teste, using the Navegação Perícia to find the best path forward and avoid
 hazards such as chasms and Areia Movediça. The Diretor thinks that acting
 as Vigia in a vast desert is an easy task. Val smashes it with a 21—a
@@ -1651,7 +1651,7 @@ Val attempts to Recolher lore about the Khem-hor, wanting to know if she
 can remember qualquer of their travel from her studies of the História of the
 region. The Diretor has her make a hard Razão Teste with an Vantagem,
 thanks to Karrel’s input on the current state of Khem-hor Cultura. Val
-gets a 17, and the Diretor decides that the Conduíta recalls a shortcut
+gets a 17, and the Diretor decides that the Conduto recalls a shortcut
 through a canyon tunnel that leads directly to Ahset, avoiding a vast
 lake of Areia Movediça. The heroes get their sixth Sucesso in the montage
 Teste, achieving Sucesso Total, and earn 2 Victories.
@@ -2378,7 +2378,7 @@ Deslizar X: The criatura moves the alvo up to X squares in qualquer Direção,
 except for vertically. Unlike a Empurrar or a Puxar, a Deslizar doesn’t need to
 be a straight Linha.
 When you force Mover a alvo, you can always Mover that alvo fewer
-squares than the number indicated. For example, when the Conduíta
+squares than the number indicated. For example, when the Conduto
 obtains a Grau 3 “Empurrar 3” outcome with their Invocar o Trovão
 Habilidade, they can Empurrar alvos qualquer Distância up to 3 squares, including
 choosing to not Mover certain alvos at all.
@@ -2470,7 +2470,7 @@ still had 4 squares remaining when the commandos collided.
 
 ```
 Movimento Forçado
-The Fúria pushes a Cão de Guerra Comando 2 squares. The Censurador
+The Fúria pushes a Cão de Guerra Comando 2 squares. The Censor
 pulls a Comando 2 squares. The Elementalista slides a
 Comando 2 squares. Each Comando can end up anywhere
 in the indicated Área of their Movimento Forçado on the diagram.
@@ -2949,7 +2949,7 @@ make an Ataque de Oportunidade against the Crucibita.
 ```
 Opportunity Attacks: Moving With Banes
 The Cão de Guerra eviservite has a Desvantagem on strikes against the
-Adjacente Censurador, so the Censurador can freely Mover away from the
+Adjacente Censor, so the Censor can freely Mover away from the
 evisercite without worrying about the Cão de Guerra making an
 Ataque de Oportunidade.
 ```
@@ -2977,7 +2977,7 @@ Flanqueando
 The tacitician flanks the Cão de Guerra Amalgamita with the
 Elementalista and Talento, since they are on directly opposite
 sides of their inimigo. No heroes flank the other Amalgamita.
-The Censurador, using an Habilidade with a Distância of Corpo-a-corpo 2, isn’t
+The Censor, using an Habilidade with a Distância of Corpo-a-corpo 2, isn’t
 Adjacente to the Amalgamita and so can’t flank with the Sombra.
 The Fúria and Nulo aren’t on directly opposite sides of the
 Amalgamita, and so they aren’t Flanqueando their inimigo either.
@@ -2985,11 +2985,11 @@ Amalgamita, and so they aren’t Flanqueando their inimigo either.
 
 ```
 Flanqueando
-The Censurador flanks the Cão de Guerra Comando with the Fúria,
+The Censor flanks the Cão de Guerra Comando with the Fúria,
 since they are on directly opposite sides of their inimigo. The
-Trovador isn’t Flanqueando the criatura with the Censurador though,
+Trovador isn’t Flanqueando the criatura with the Censor though,
 since they aren’t on directly opposite sides. The Sombra can’t
-flank the Crucibita with the Conduíta because the Conduíta is
+flank the Crucibita with the Conduto because the Conduto is
 Atordoado, which prevents them from taking triggered actions.
 ```
 
@@ -3973,7 +3973,7 @@ Neste cenário, todos os heróis têm Renome de 2, exceto por Jorn, que tem Reno
 
 **Alyssa**: Ah! Então ela ao menos ouviu falar de mim! Obrigada, Renome.
 
-**Grace (como Val, uma Conduíta)**: “Não temos. Mas temos Lorde Edmund — o verdadeiro herdeiro do trono de Bedegar.”
+**Grace (como Val, um Conduto)**: “Não temos. Mas temos Lorde Edmund — o verdadeiro herdeiro do trono de Bedegar.”
 
 **Diretor**: Zola acena, impressionada. “Fico feliz que o garoto esteja seguro, mas ele é só isso - um garoto, não um exército.”
 
@@ -6596,7 +6596,7 @@ personagem can’t take steps to undo this strife, they take a Desvantagem on th
 ```
 After the roll, a saint blesses the Herói’s work. The Herói feels supernaturally
 rejuvenated, increasing their Recoveries by 1 until the end of their next Descanso. If
-the personagem is a Conduíta, they also gain an automatic Avanço on the project.
+the personagem is a Conduto, they also gain an automatic Avanço on the project.
 ```
 
 ```
@@ -7116,7 +7116,7 @@ Adoradores anywhere in the timescape and even small cities can have
 
 ```
 temples to distant gods of other peoples and regions. All it takes is um
-dedicated Conduíta to establish a church of their saint or Herói in some
+dedicated Conduto to establish a church of their saint or Herói in some
 distant land.
 ```
 
@@ -7198,7 +7198,7 @@ real. The people in Orden aren’t qualquer more religious than the
 people of Terra were in the premodern era. It is a factor in their
 lives, but not the only factor—and for some people, not a very
 important um.
-Obviously, Conduíta and Censurador jogadores can use this chapter
+Obviously, Conduto and Censor jogadores can use this chapter
 to choose a saint, each saint’s entry also lists which domains
 they represent. But each god also has a list of domains, so
 an enterprising jogador could just invent a new saint, Herói, or
@@ -7246,16 +7246,16 @@ Hakaan is more of an Atitude, an assumption, than a Religião.
 
 Conduits and Censors
 
-“Conduíta” and “Censurador” are not a titles within qualquer church—they are jobs
+“Conduto” and “Censor” are not a titles within qualquer church—they are jobs
 or ranks. An abbot, rector, even a bishop may be, or may have been, a
-Conduíta or a Censurador. Conduits and censors are those members of the
+Conduto or a Censor. Conduits and censors are those members of the
 church expected to go out into the world and actively, sometimes very
 actively, represent their saint’s ethos. It is for this purpose conduits and
 censors are given access to powerful prayers.
 
 qualquer sufficiently large Organização has conduits and censors just like
 they have shadows and wizards. The thieves’ guild needs healers, just as
-the church needs spies! A Conduíta who works for the thieves’ guild still
+the church needs spies! A Conduto who works for the thieves’ guild still
 serves their saint which implicitly means the church approves of the
 guild’s activities and the dois organizations are at least pointing in the
 same Direção if not actively allied.
@@ -7265,7 +7265,7 @@ prelates, abbots, bishops, or hierarchs are conduits, many are not. They
 are normal people who serve the church in administrative, political,
 or Burocrática roles. While they know the same minor orisons every
 Acólito and abbot know, they do not go out into the world righting
-wrongs, and so do not gain access to the powers of the Conduíta or Censurador.
+wrongs, and so do not gain access to the powers of the Conduto or Censor.
 
 The prayers Acólitos perform in churches are little more than magical
 rituals. They say the right words, make the right gestures, touch the
@@ -7276,19 +7276,19 @@ Acólito can expect to find their prayers fall on deaf ears if they fail to
 uphold the tenets of their faith.
 
 Should the Acólito continue in their studies and deeds and earn the
-rank of Conduíta or Censurador, they gain access to greater prayers granted
+rank of Conduto or Censor, they gain access to greater prayers granted
 them by their saint. As they Avançar in their faith they call upon their
 saint more directly, and they begin to form a personal relationship with
-their saint. It is a feeling that develops whereby the Conduíta learns the ...
+their saint. It is a feeling that develops whereby the Conduto learns the ...
 mood, for lack of a better term, of their saint or Herói.
 
-As they gain experience, a Conduíta or Censurador may even enter into
+As they gain experience, a Conduto or Censor may even enter into
 dialogue with their saint. When they call upon their saint for Poder in
 battle, their saint personally answers them. They Músculo literally be on
 first-name terms. At even higher levels, conduits begin to get a sense
 of the greater Poder behind the saint or legendary Herói: their god,
 who begins answering prayers directly. They become, in Efeito, little
-mini-saints. The pathway from high-Nível Conduíta or Censurador to saint is
+mini-saints. The pathway from high-Nível Conduto or Censor to saint is
 now obscure, but was once well-known. In earlier ages of the world, it
 
 ```
@@ -8084,7 +8084,7 @@ the appropriate times as akin to paying taxes. Annoying but necessary.
 
 Like Orden, there are dozens of saints in Hell, some obscure. These
 três are some of the most popular and the most likely saints for a
-Conduíta or Censurador to follow.
+Conduto or Censor to follow.
 
 Thellasko the Great Designer
 **Domains:** Conhecimento, Guerra
@@ -8301,7 +8301,7 @@ Like all peoples of Orden, the people of Vasloria are well aware there
 are other gods. They do not particularly think their gods are better ,
 just, “These are the local ones who matter to us.” A priest of Cavall
 who journeyed far from Corwell and found themselves in the distant
-desert land Khemhara could still act as a Conduíta of Saint Llewellyn
+desert land Khemhara could still act as a Conduto of Saint Llewellyn
 the Valiant, but they would look around the Cidade Solar and see the
 animal-headed gods of the Khemharans and the astonishing feats of
 masonry and astronomy the Khemharans achieved and think: “Well.
@@ -8352,7 +8352,7 @@ Domains: Amor, Proteção
 Gaed o Confessor, filho de Malgen, filho de Germoc, was the abbot of a
 small monastery dedicated to Saint Anthony—Escudo of the North—in
 eastern Aendrim during the rule of the tyrant Barão Kaveran. Kaveran
-was a secret Censurador of the church of Saint Pallad, winning the baronial
+was a secret Censor of the church of Saint Pallad, winning the baronial
 throne though a combination of treachery and good strategic battle
 principles. Once on the throne, he threw off the black cloth covering
 the device on his Escudo, revealing himself to be a servant of Pallad,
