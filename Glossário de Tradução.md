@@ -1,17 +1,17 @@
 # Glossário de Tradução
 
-#### Este ficheiro serve de referência para expressões e termos encontrados ao longo do jogo de forma a garantir coerência ao fazer a tradução.|
+#### Este ficheiro serve de referência para expressões e termos encontrados ao longo do jogo de forma a garantir coerência ao fazer a tradução.
 
 ---
 
 | EN                                                                      | PT                                                                                |
-| :---------------------------------------------------------------------- | :-------------------------------------------------------------------------------- | ----------------------------------- | ------------------------------------------------------ | --------------------------- | -------------------------------- | --------------- | ------------------------------------------ | --------------------------------------- |
+| :---------------------------------------------------------------------- | :-------------------------------------------------------------------------------- |
 | (EoT)                                                                   | (FdT)                                                                             |
 | 1L                                                                      | 1G                                                                                |
 | 1M                                                                      | 1M                                                                                |
 | 1S                                                                      | 1P                                                                                |
 | 1T                                                                      | 1PP                                                                               |
-| A Beyonding of Vision                                                   | Visão do Além                                                                     |                                     |
+| A Beyonding of Vision                                                   | Visão do Além                                                                     |
 | A Conversation with Fire                                                | Uma Conversa com o Fogo                                                           |
 | A Heart Trapped In Amber                                                | Um Coração Preso em Âmbar                                                         |
 | A Hero Faces the Void                                                   | Um Herói Enfrenta o Vazio                                                         |
@@ -89,7 +89,7 @@
 | Advanced Tactics                                                        | Táticas Avançadas                                                                 |
 | Adventuring                                                             | Aventurando                                                                       |
 | Aeolyxria the Uncanny                                                   | Aeolyxria a Estranha                                                              |
-| "Aerithyst                                                              | the Sungem"                                                                       | "Aerithyst                          | a Gema Solar"                                          |
+| "Aerithyst, the Sungem"                                                 | "Aerithyst, a Gema Solar"                                                         |
 | Aerocite                                                                | Aerocita                                                                          |
 | Aetherweb                                                               | Teia Etérea                                                                       |
 | Afflict a Bountiful Decay                                               | Inflingir uma Decadência Abundante                                                |
@@ -120,7 +120,7 @@
 | Alchemical Device                                                       | Dispositivo Alquímico                                                             |
 | Alchemy                                                                 | Alquimia                                                                          |
 | Alertness                                                               | Atenção                                                                           |
-| "All Eyes                                                               | All Rise"                                                                         | Reabrir os Olhos                    |
+| "All Eyes, All Rise"                                                    | Reabrir os Olhos                                                                  |
 | All is a Feather                                                        | Leve como uma Pluma                                                               |
 | All Rise                                                                | Todos em Pé                                                                       |
 | All to Cinders                                                          | Tudo em Cinzas                                                                    |
@@ -233,7 +233,7 @@
 | at the end of each of their turns                                       | ao fim de cada um dos seus turnos                                                 |
 | at the start                                                            | no começo                                                                         |
 | at the start of each of their turns                                     | ao início de cada um dos seus turnos                                              |
-| "Atossa                                                                 | the Shepherd"                                                                     | "Atossa                             | a Pastora"                                             |
+| "Atossa, the Shepherd"                                                  | "Atossa, a Pastora"                                                               |
 | Attitude                                                                | Atitude                                                                           |
 | Aura                                                                    | Aura                                                                              |
 | Aura of Souls                                                           | Aura das Almas                                                                    |
@@ -256,7 +256,7 @@
 | Back from the Dead                                                      | Voltar à Vida                                                                     |
 | Back From the Grave                                                     | De Volta do Túmulo                                                                |
 | Back!                                                                   | Pra Trás!                                                                         |
-| "Back                                                                   | Blasphemer!"                                                                      | Vade-retro!                         |
+| "Back, Blasphemer!"                                                     | Vade-retro!                                                                       |
 | Backfire Curse                                                          | Maldição de Culatra                                                               |
 | Background                                                              | Antecedentes                                                                      |
 | Bait and Ambush                                                         | Engodo e Emboscada                                                                |
@@ -695,11 +695,11 @@
 | Chronopathy                                                             | Cronopatia                                                                        |
 | Chronopathy                                                             | Cronopatia                                                                        |
 | Chrysopolis                                                             | Cidade de Ouro                                                                    |
-| Church of Saint Ysabella the Pitiless                                   | "Igreja de Santa Isabella                                                         | a Impiedosa"                        |
+| Church of Saint Ysabella the Pitiless                                   | "Igreja de Santa Isabella, a Impiedosa"                                           |
 | Churning Trunk                                                          | Turbulência de Detritos                                                           |
 | Cinder Step                                                             | Passo de Cinzas                                                                   |
 | Cinderstorm                                                             | Tempestade de Cinzas                                                              |
-| "Cinis the Pale                                                         | the Necromancer"                                                                  | "Cinis o Pálido                     | o Necromante"                                          |
+| "Cinis the Pale, the Necromancer"                                       | "Cinis o Pálido, o Necromante"                                                    |
 | Circle and Strike                                                       | Circular e Atacar                                                                 |
 | City Rat                                                                | Rato de Cidade                                                                    |
 | Claim Them for the Body Banks                                           | Capturem-nos para os Bancos de Corpos                                             |
@@ -915,7 +915,7 @@
 | Cutting Sarcasm                                                         | Sarcasmo Ácido                                                                    |
 | Cyclops                                                                 | Ciclope                                                                           |
 | Cyllinric                                                               | Cyllínrico                                                                        |
-| Cyn; the Father of Men                                                  | "Cyn                                                                              | o Pai dos Humanos"                  |
+| Cyn; the Father of Men                                                  | "Cyn, o Pai dos Humanos"                                                          |
 | Cyrvis the Lich                                                         | Cyrvis o Lich                                                                     |
 | Сharacteristic                                                          | Característica                                                                    |
 | Dagger Dance                                                            | Dança de Adaga                                                                    |
@@ -1007,7 +1007,7 @@
 | Demonwarp Tears                                                         | Lágrimas Distorcentes                                                             |
 | Density Augmentation                                                    | Incremento de Densidade                                                           |
 | Despair Bolt                                                            | Raio de Desespero                                                                 |
-| "Despair                                                                | You Who Faces Death"                                                              | "Desespere-se                       | Tu que Enfrentas a Morte"                              |
+| "Despair, You Who Faces Death"                                          | "Desespere-se, Tu que Enfrentas a Morte"                                          |
 | Desperate Howl                                                          | Uivo Desesperado                                                                  |
 | Destructive Path                                                        | Caminho de Destruição                                                             |
 | Destructive Rollout                                                     | Rolamentos Destrutivos                                                            |
@@ -1153,7 +1153,7 @@
 | Duck!                                                                   | Te Abaixa!                                                                        |
 | Duelist                                                                 | Duelista                                                                          |
 | Duke Marco Vorona                                                       | Duque Marco Vorona                                                                |
-| Duke Melianus of Gant; Melianus the Bright                              | "Duque Melianos de Gant                                                           | Melianus o Astuto"                  |
+| Duke Melianus of Gant; Melianus the Bright                              | "Duque Melianos de Gant, Melianus o Astuto"                                       |
 | Duke Prospero                                                           | Duque Prospero                                                                    |
 | Dulled Mind                                                             | Mente Entorpecida                                                                 |
 | Duplicate                                                               | Duplicar                                                                          |
@@ -1290,7 +1290,7 @@
 | Environment                                                             | Ambiente                                                                          |
 | Epic                                                                    | Épico                                                                             |
 | Equal Billing                                                           | Créditos Iguais                                                                   |
-| "Equinox                                                                | Dusk"                                                                             | "Equinox                            | Crepúsculo"                                            |
+| "Equinox, Dusk"                                                         | "Equinox, Crepúsculo"                                                             |
 | Equipment                                                               | Equipamento                                                                       |
 | Equivite                                                                | Equivita                                                                          |
 | Erase                                                                   | Apagar                                                                            |
@@ -1300,7 +1300,7 @@
 | Escape Artist                                                           | Escapar                                                                           |
 | Escape Grab                                                             | Escapar Agarrão                                                                   |
 | Escort the Prisoners                                                    | Escoltar os Prisioneiros                                                          |
-| "Eseld of the Eye                                                       | the Eye of Hate"                                                                  | "Eseld do Olho                      | o Olho de Ódio"                                        |
+| "Eseld of the Eye, the Eye of Hate"                                     | "Eseld do Olho, o Olho de Ódio"                                                   |
 | Essence                                                                 | Essência                                                                          |
 | Essence of Smoke                                                        | Essência de Fumaça                                                                |
 | Essence of Storms                                                       | Essência de Tempestades                                                           |
@@ -1398,7 +1398,7 @@
 | Far Flung                                                               | Jogar Longe                                                                       |
 | Far Mariners (the marines)                                              | Marinheiros Distantes (Fuzileiros Navais)                                         |
 | Farmer                                                                  | Fazendeiro                                                                        |
-| "Farrier’s Guild                                                        | the Rasp"                                                                         | "Guilda dos Ferradores              | A Lima"                                                |
+| "Farrier’s Guild, the Rasp"                                             | "Guilda dos Ferradores, A Lima"                                                   |
 | Fast Negotiator                                                         | Negociador Rápido                                                                 |
 | Faster than the Eye                                                     | Num Piscar de Olhos                                                               |
 | Fate                                                                    | Destino                                                                           |
@@ -1426,7 +1426,7 @@
 | Fiery Ideal                                                             | Ideal Ardente                                                                     |
 | Fifth Fist                                                              | Quinto Punho                                                                      |
 | Fight Choreography                                                      | Coreografia de Luta                                                               |
-| "Fight Me                                                               | Coward!"                                                                          | "Me Enfrente                        | Covarde!"                                              |
+| "Fight Me, Coward!"                                                     | "Me Enfrente, Covarde!"                                                           |
 | Filliaric                                                               | Filliárico                                                                        |
 | Final Orders                                                            | Ordens Finais                                                                     |
 | Final Warning Fissure                                                   | Alerta de Fenda Final                                                             |
@@ -1554,11 +1554,11 @@
 | Fortification                                                           | Fortificação                                                                      |
 | Fortress of Perfect Thought                                             | Fortaleza de Pensamento Perfeita                                                  |
 | Forward Assault                                                         | Assalto Avançado                                                                  |
-| "Forward Thrust                                                         | Backward Smash"                                                                   | Da Ponta ao Cabo                    |
+| "Forward Thrust, Backward Smash"                                        | Da Ponta ao Cabo                                                                  |
 | Forward!                                                                | Avançar!                                                                          |
 | Fossil Cryptic                                                          | Criptico de Fósseis                                                               |
 | Foul Spew                                                               | Vômito Repugnante                                                                 |
-| "Fountains Roar                                                         | Now Free From The Earth"                                                          | "Fontes Rugem                       | Agora Livres da Terra"                                 |
+| "Fountains Roar, Now Free From The Earth"                               | "Fontes Rugem, Agora Livres da Terra"                                             |
 | Four Swords Swing                                                       | Ataque de Quatro Espadas                                                          |
 | Four-Armed Athletics                                                    | Atleta de Quatro-Braços                                                           |
 | Four-Armed Martial Arts                                                 | Artes Quatro-Braçais                                                              |
@@ -1606,7 +1606,7 @@
 | Fuse-Iron Rocket                                                        | Foguete de Ferro de Fusão                                                         |
 | Fusion Rod                                                              | Bastão de Fusão                                                                   |
 | G’Allios Visiting Card                                                  | Cartão de Visitas de G'Allios                                                     |
-| "Gaed the Confessor                                                     | son of Malgen                                                                     | son of Germoc"                      | "Gaed o Confessor                                      | filho de Malgen             | filho de Germoc"                 |
+| "Gaed the Confessor, son of Malgen, son of Germoc"                      | "Gaed o Confessor, filho de Malgen, filho de Germoc"                              |
 | Galvanic Arc                                                            | Arco Galvânico                                                                    |
 | Galvanic Soul                                                           | Alma Galvânica                                                                    |
 | Gamble                                                                  | Apostar                                                                           |
@@ -1626,7 +1626,7 @@
 | Get In Get Out                                                          | Entrar e Sair                                                                     |
 | Get in Here!                                                            | Venham cá!                                                                        |
 | Get Reckless!                                                           | Ousadia!                                                                          |
-| "“Get them                                                              | you dolts!”"                                                                      | "Peguem Eles                        | Bestas!"                                               |
+| "“Get them, you dolts!”"                                                | "Peguem Eles, Bestas!"                                                            |
 | Getting Inside                                                          | Invadir                                                                           |
 | Getting Too Old for This                                                | Ficando Velho Demais pra Isso                                                     |
 | Geyser                                                                  | Gêiser                                                                            |
@@ -1757,7 +1757,7 @@
 | Griffon                                                                 | Grifo                                                                             |
 | Grifter                                                                 | Vigarista                                                                         |
 | Grim Thrust                                                             | Espetada Sinistra                                                                 |
-| "Grole the One-Handed                                                   | Grole who Slew the Saint of Skulls"                                               | "Grole Uma Mão                      | Grole que Matou o Santo dos Crânios"                   |
+| "Grole the One-Handed, Grole who Slew the Saint of Skulls"              | "Grole Uma Mão, Grole que Matou o Santo dos Crânios"                              |
 | Ground                                                                  | Chão                                                                              |
 | Ground Commander                                                        | Comandante de Infantaria                                                          |
 | Ground Commander Vordokov                                               | Comandante de Infantaria Vordokov                                                 |
@@ -1801,7 +1801,7 @@
 | Halcyon the Moonmaiden                                                  | Halcyon a Donzela da Lua                                                          |
 | Hallucination Field                                                     | Campo de Alucinação                                                               |
 | Hallucinatory                                                           | Alucinógena                                                                       |
-| "Halt                                                                   | Miscreant!"                                                                       | "Parado                             | Herege!"                                               |
+| "Halt, Miscreant!"                                                      | "Parado, Herege!"                                                                 |
 | Hammer and Anvil                                                        | Martelo e Bigorna                                                                 |
 | Hammer and Anvil                                                        | Martelo e Bigorna                                                                 |
 | Hammer of Azdul                                                         | Martelo de Azdul                                                                  |
@@ -1842,7 +1842,7 @@
 | Healing Heat                                                            | Calor Cauterizante                                                                |
 | Healing Potion                                                          | Poção de Cura                                                                     |
 | Hear Me Out                                                             | Escuta Aqui                                                                       |
-| "Hear Ye                                                                | Hear Ye!"                                                                         | "Ouçam                              | Ouçam!"                                                |
+| "Hear Ye, Hear Ye!"                                                     | "Ouçam, Ouçam!"                                                                   |
 | Heart of the Forge                                                      | Calor da Forja                                                                    |
 | Heart of the Wode                                                       | Coração Silvestre                                                                 |
 | Heartpiercer                                                            | Perfurador de Corações                                                            |
@@ -1911,7 +1911,7 @@
 | Hill Giant Clobberer                                                    | Gigante da Colina Espancador                                                      |
 | Hill Giant Mosstooth                                                    | Gigante da Colina Dente de Musgo                                                  |
 | Hill Quake                                                              | Tremor de Colina                                                                  |
-| "His Grace Orsino                                                       | Duke Navarr"                                                                      | "Sua Graça Orsino                   | Duque Navarr"                                          |
+| "His Grace Orsino, Duke Navarr"                                         | "Sua Graça Orsino, Duque Navarr"                                                  |
 | History                                                                 | História                                                                          |
 | Hit and Run                                                             | Bater e Fugir                                                                     |
 | Hit 'Em Hard!                                                           | Batam com Força!                                                                  |
@@ -1929,7 +1929,7 @@
 | Holy Terror                                                             | Terror Sagrado                                                                    |
 | Holy Terror                                                             | Terror Sagrado                                                                    |
 | Holy Weapon                                                             | Arma Sagrada                                                                      |
-| Home is Where the Hurt Is                                               | "Lar                                                                              | Doloroso Lar"                       |
+| Home is Where the Hurt Is                                               | "Lar, Doloroso Lar"                                                               |
 | Homesteader                                                             | Colono                                                                            |
 | Honor Among Thieves                                                     | Honra entre Ladrões                                                               |
 | Hook and Chain                                                          | Gancho e Corrente                                                                 |
@@ -1993,7 +1993,7 @@
 | I Am Law                                                                | Eu Sou a Lei                                                                      |
 | I am the Weapon                                                         | Eu sou a Arma                                                                     |
 | I Am You                                                                | Sou Você                                                                          |
-| I Can Throw My Blade and So Should You!                                 | "Se Consigo Arremessar Minha Espada                                               | Vocês Também Deveriam!"             |
+| I Can Throw My Blade and So Should You!                                 | "Se Consigo Arremessar Minha Espada, Vocês Também Deveriam!"                      |
 | I Have Just the Book                                                    | Eu Tenho Esse Livro                                                               |
 | I Know How to Talk to These People                                      | Eu Sei Lidar com essa Gente                                                       |
 | I Predicted That                                                        | Eu Previ Isso                                                                     |
@@ -2007,7 +2007,7 @@
 | I’ll Just Take the Prize                                                | Só vim pelo Prêmio                                                                |
 | I’ll Open And You’ll Close                                              | Eu Começo e Você Termina                                                          |
 | I’m No Threat                                                           | Não Sou Uma Ameaça                                                                |
-| "I’m Not a Steed                                                        | You’re Equipment"                                                                 | "Não sou Montaria                   | Você é Equipamento"                                    |
+| "I’m Not a Steed, You’re Equipment"                                     | "Não sou Montaria, Você é Equipamento"                                            |
 | I’m Not Done Yet.                                                       | Ainda Não Terminei                                                                |
 | I’m Your Enemy                                                          | Eu Sou Seu Adversário                                                             |
 | I’ve Got You!                                                           | Deixa comigo!                                                                     |
@@ -2020,7 +2020,7 @@
 | Ice Pillars                                                             | Pilares de Gelo                                                                   |
 | Icemaker Maul                                                           | Marreta Congelante                                                                |
 | Icy Water                                                               | Água Gelada                                                                       |
-| "If I Wanted You Dead                                                   | You’d Be Dead"                                                                    | "Se Eu Quisesse Você Morto          | Você Estaria Morto"                                    |
+| "If I Wanted You Dead, You’d Be Dead"                                   | "Se Eu Quisesse Você Morto, Você Estaria Morto"                                   |
 | Illegal                                                                 | Ilegal                                                                            |
 | Illuminated                                                             | Iluminado                                                                         |
 | Illusory Feint                                                          | Finta Ilusória                                                                    |
@@ -2043,7 +2043,7 @@
 | Impede                                                                  | Impedir                                                                           |
 | Imperial Navy                                                           | Marinha Imperial                                                                  |
 | Imperial University                                                     | Universidade Imperial                                                             |
-| "Imperial War College                                                   | the Academy"                                                                      | "Escola de Guerra Imperial          | a Academia"                                            |
+| "Imperial War College, the Academy"                                     | "Escola de Guerra Imperial, a Academia"                                           |
 | Impervious Touch                                                        | Toque Impenetrável                                                                |
 | Implanted                                                               | Infectado                                                                         |
 | Implanted Parasite                                                      | Parasita Implantado                                                               |
@@ -2088,7 +2088,7 @@
 | Inescapable Wrath                                                       | Ira Inescapável                                                                   |
 | Infamous                                                                | Infame                                                                            |
 | Infernal Contract                                                       | Contrato Infernal                                                                 |
-| "Infernal Contract … But                                                | Like                                                                              | Bad"                                | Contrato Infernal Abusivo                              |
+| "Infernal Contract … But, Like, Bad"                                    | Contrato Infernal Abusivo                                                         |
 | Infernal Decree                                                         | Sentença Infernal                                                                 |
 | Infernal Gavotte                                                        | Gavota Infernal                                                                   |
 | Infernal Ichor                                                          | Icor Infernal                                                                     |
@@ -2143,7 +2143,7 @@
 | Invocation of Undoing                                                   | Invocação de Ruína                                                                |
 | Invulnerable                                                            | Invulnerável                                                                      |
 | Iridescent                                                              | Iridescente                                                                       |
-| "Iridoss                                                                | the Prismacore"                                                                   | "Iridoss                            | o Nucleoprismático"                                    |
+| "Iridoss, the Prismacore"                                               | "Iridoss, o Nucleoprismático"                                                     |
 | Iron                                                                    | Ferro                                                                             |
 | Iron Banner                                                             | Bandeira de Ferro                                                                 |
 | Iron Body                                                               | Corpo de Ferro                                                                    |
@@ -2155,7 +2155,7 @@
 | Iron Juggernaut                                                         | Colosso de Ferro                                                                  |
 | Iron Priest                                                             | Padre de Ferro                                                                    |
 | Iron Tower                                                              | Torre de Ferro                                                                    |
-| "Irranys                                                                | the Fallen City"                                                                  | "Irranys                            | a Cidade Caída"                                        |
+| "Irranys, the Fallen City"                                              | "Irranys, a Cidade Caída"                                                         |
 | Is It Now or Is It Then?                                                | É Agora ou Daqui a Pouco?                                                         |
 | Is This What They Taught You?                                           | Foi Isso que te Ensinaram?                                                        |
 | Issue Order                                                             | Dar Ordem                                                                         |
@@ -2203,12 +2203,12 @@
 | Kheltivari                                                              | Kheltivari                                                                        |
 | Khemharic                                                               | Khemhárico                                                                        |
 | Khorsekef the Infinite Pharaoh; the Ultralich                           | Khorsekef o Faraó Infinito; o Ultralich                                           |
-| "Khorvath who Slew a Thousand                                           | the Slayer                                                                        | the Scourge"                        | "Khorvath que Matou Mil                                | a Matadora                  | a Calamidade"                    |
+| "Khorvath who Slew a Thousand, the Slayer, the Scourge"                 | "Khorvath que Matou Mil, a Matadora, a Calamidade"                                |
 | Khoursirian                                                             | Khoursiriano                                                                      |
-| "Khravila who Ran Forty Leagues                                         | The Eternal Runner                                                                | Khravila The Unstoppable"           | "Khravila que Correu Quarenta Léguas                   | a Corredora Eterna          | a Imparável"                     |
+| "Khravila who Ran Forty Leagues, The Eternal Runner, Khravila The Unstoppable" | "Khravila que Correu Quarenta Léguas, a Corredora Eterna, a Imparável"            |
 | Kick                                                                    | Chute                                                                             |
 | Kicking the Nest                                                        | Chutar o Vespeiro                                                                 |
-| "Kill Me Once                                                           | Shame On You"                                                                     | Na Primeira Morre Qualquer          |
+| "Kill Me Once, Shame On You"                                            | Na Primeira Morre Qualquer                                                        |
 | Kill Zone                                                               | Zona de Morte                                                                     |
 | Kill!                                                                   | Matem!                                                                            |
 | Killer Bees                                                             | Abelhas Assassinas                                                                |
@@ -2229,7 +2229,7 @@
 | Kiss of Death                                                           | Beijo da Morte                                                                    |
 | Kites                                                                   | Milhafres                                                                         |
 | Knave                                                                   | Patife                                                                            |
-| "Kneel                                                                  | Peasant!"                                                                         | "Ajoelhe-se                         | Plebeu!"                                               |
+| "Kneel, Peasant!"                                                       | "Ajoelhe-se, Plebeu!"                                                             |
 | Knife in the Dark                                                       | Faca no Escuro                                                                    |
 | Knife of Nine                                                           | Adaga dos Nove                                                                    |
 | Knight                                                                  | Cavaleiro                                                                         |
@@ -2241,13 +2241,13 @@
 | Knockback                                                               | Empurrar                                                                          |
 | Knocking Heads                                                          | Bater Cabeças                                                                     |
 | Knowledge                                                               | Conhecimento                                                                      |
-| "Kollar                                                                 | the Sinmetal"                                                                     | "Kollar                             | o Metal de Pecado"                                     |
+| "Kollar, the Sinmetal"                                                  | "Kollar, o Metal de Pecado"                                                       |
 | Koptourok                                                               | Koptourok                                                                         |
-| "Kul                                                                    | Father of Flames                                                                  | Lord of the Forge                   | the Cleansing Fire; Kul Who Once Spoke"                | "Kul                        | Pai das Chamas                   | Lorde da Forja  | o Fogo Purificador; Kul que Uma Vez Falou" |
+| "Kul, Father of Flames, Lord of the Forge, the Cleansing Fire; Kul Who Once Spoke" | "Kul, Pai das Chamas, Lorde da Forja, o Fogo Purificador; Kul que Uma Vez Falou"  |
 | Kuran’zoi Heraldry                                                      | Heráldica Kuran’zoi                                                               |
 | Kuran’zoi Prismscale                                                    | Escamaprismática Kuran'zoi                                                        |
 | Kuryalka Ploy                                                           | Esquema de Kurialka                                                               |
-| "Kuryalka the False Principle                                           | Soulstealer                                                                       | Audacity                            | Saint of Ambition"                                     | "Kuryalka o Falso Princípio | Ladra de Almas                   | Audácia         | Santa da Ambição"                          |
+| "Kuryalka the False Principle, Soulstealer, Audacity, Saint of Ambition" | "Kuryalka o Falso Princípio, Ladra de Almas, Audácia, Santa da Ambição"           |
 | Labor                                                                   | Operária                                                                          |
 | Laborer                                                                 | Trabalhador                                                                       |
 | Labyrinth of Bone                                                       | Labirinto de Ossos                                                                |
@@ -2310,7 +2310,7 @@
 | Levitation Field                                                        | Campo de Levitação                                                                |
 | Levity and Gravity                                                      | Leveza e Gravidade                                                                |
 | Leyline Walker                                                          | Transladante                                                                      |
-| "Liannar                                                                | the Sunmetal"                                                                     | "Liannar                            | o Metal Solar"                                         |
+| "Liannar, the Sunmetal"                                                 | "Liannar, o Metal Solar"                                                          |
 | Lie                                                                     | Mentir                                                                            |
 | Lie Detector                                                            | Detector de Mentiras                                                              |
 | Life                                                                    | Vida                                                                              |
@@ -2364,7 +2364,7 @@
 | Llewellyn and the Dragon With Seven Eyes                                | Llewellyn e o Dragão com Sete Olhos                                               |
 | Llewellyn and the Onyx Tower                                            | Llewellyn e a Torre de Ônix                                                       |
 | Llewellyn and the Witch of the Fen                                      | Llewellyn e a Bruxa do Pântano                                                    |
-| "Llyander                                                               | the Lightning Strike"                                                             | "Llyander                           | o Golpe Relâmpago"                                     |
+| "Llyander, the Lightning Strike"                                        | "Llyander, o Golpe Relâmpago"                                                     |
 | Local Fame                                                              | Fama Local                                                                        |
 | Local Hero                                                              | Herói Local                                                                       |
 | Lockdown                                                                | Confinamento                                                                      |
@@ -2388,7 +2388,7 @@
 | Lord Kashimir                                                           | Lorde Kashimir                                                                    |
 | Lord Saxton                                                             | Lorde Saxton                                                                      |
 | Lord Syuul                                                              | Lorde Syuul                                                                       |
-| "Lord Syuul                                                             | Architect of Change"                                                              | "Lorde Syuul                        | Arquiteto da Alteração"                                |
+| "Lord Syuul, Architect of Change"                                       | "Lorde Syuul, Arquiteto da Alteração"                                             |
 | Lord’s Bloodthirst                                                      | Sede de Sangue do Lorde                                                           |
 | Lords of Law / Chaos / Balance                                          | Lordes da Lei / do Caos / do Equilíbrio                                           |
 | Lore Perks                                                              | Aprimoramentos de Conhecimento                                                    |
@@ -2611,7 +2611,7 @@
 | Moondancer                                                              | Dançarino do Luar                                                                 |
 | Moonfall                                                                | Superlua                                                                          |
 | Moonlight Sonata                                                        | Sonata ao Luar                                                                    |
-| Morath of Many Tendrils; the Saint of Rot                               | "Morath de Muitos Tentáculos                                                      | o Santo da Podridão"                |
+| Morath of Many Tendrils; the Saint of Rot                               | "Morath de Muitos Tentáculos, o Santo da Podridão"                                |
 | More Swings                                                             | Mais Golpes                                                                       |
 | More… More…                                                             | Mais... Mais...                                                                   |
 | Morning Dew On a Single Leaf Like a Tear from the Sun; Lord Tear        | Orvalho da Manhã Numa Única Folha como uma Lágrima do Sol; Lorde Lágrima          |
@@ -2660,13 +2660,13 @@
 | My Life for Yours                                                       | Minha Vida pela Sua                                                               |
 | My Power Alone                                                          | Apenas Meus Poderes                                                               |
 | My Reputation Precedes Me                                               | Minha Reputação Me Precede                                                        |
-| "My Spear                                                               | My Foe"                                                                           | "Minha Lança                        | Meu Inimigo"                                           |
+| "My Spear, My Foe"                                                      | "Minha Lança, Meu Inimigo"                                                        |
 | My Turn!                                                                | Minha Vez!                                                                        |
-| Mynoth the Way                                                          | "Mynoth                                                                           | o Caminho"                          |
+| Mynoth the Way                                                          | "Mynoth, o Caminho"                                                               |
 | Myriad                                                                  | Miríade                                                                           |
 | Myxovidan the Sintaker                                                  | Myxovidan o Ceifador                                                              |
 | Nab and Stab                                                            | Agarrar e Esfaquear                                                               |
-| "Naraka                                                                 | the City of Blood"                                                                | "Naraka                             | a Cidade de SAngue"                                    |
+| "Naraka, the City of Blood"                                             | "Naraka, a Cidade de SAngue"                                                      |
 | Natural Enemies                                                         | Inimigos Naturais                                                                 |
 | Natural Result                                                          | Resultado Natural                                                                 |
 | Natural Weapon                                                          | Arma Natural                                                                      |
@@ -2677,7 +2677,7 @@
 | Nature’s Knight                                                         | Cavaleiro da Natureza                                                             |
 | Nature's Spirit                                                         | Espírito da Natureza                                                              |
 | Navigate                                                                | Navegação                                                                         |
-| Nebular the Star Mother; The Queen of Suns                              | "Nebular a Mãe Estelar                                                            | A Rainha dos Sóis"                  |
+| Nebular the Star Mother; The Queen of Suns                              | "Nebular a Mãe Estelar, A Rainha dos Sóis"                                        |
 | Neck Snap                                                               | Torcer Pescoço                                                                    |
 | Necklace of the Bayou                                                   | Colar do Bayou                                                                    |
 | Necro Beam                                                              | Feixe Necrótico                                                                   |
@@ -2705,7 +2705,7 @@
 | Night Knife                                                             | Faca Noturna                                                                      |
 | Night Watch                                                             | Guarda da Noite                                                                   |
 | Nightstrike                                                             | Golpe da Noite                                                                    |
-| Nikros the Tyrant                                                       | "Nikros                                                                           | o Tirano"                           |
+| Nikros the Tyrant                                                       | "Nikros, o Tirano"                                                                |
 | Nimble                                                                  | Ligeiro                                                                           |
 | Nimble Escape                                                           | Escapada Ligeira                                                                  |
 | Nimble Step                                                             | Passo Ligeiro                                                                     |
@@ -2716,7 +2716,7 @@
 | No Escape                                                               | Sem Escapatória                                                                   |
 | No Matter The Cost                                                      | A Qualquer Custo                                                                  |
 | No More than a Breeze                                                   | Nada Além De Uma Brisa                                                            |
-| "No                                                                     | You’re Under Arrest!"                                                             | "Não                                | Você que tá Preso!"                                    |
+| "No, You’re Under Arrest!"                                              | "Não, Você que tá Preso!"                                                         |
 | No.                                                                     | Não                                                                               |
 | Noble                                                                   | Nobre                                                                             |
 | Noble Splendor                                                          | Pompa da Nobreza                                                                  |
@@ -2742,7 +2742,7 @@
 | Nullfield Resonator Ring                                                | Anel Resonador de Campo de Anulação                                               |
 | Nullring Strike                                                         | Golpe do Anel Null                                                                |
 | Numb                                                                    | Estontear                                                                         |
-| "O Flower Aid                                                           | O Earth Defend"                                                                   | "Ó Flores                           | Ampara; Ó Terra                                        | Defenda"                    |
+| "O Flower Aid, O Earth Defend"                                          | "Ó Flores, Ampara; Ó Terra, Defenda"                                              |
 | Oathbreaker’s Vengeance                                                 | Vingança do Traidor                                                               |
 | Oaxuatl                                                                 | Oaxuatl                                                                           |
 | object                                                                  | objeto                                                                            |
@@ -2756,7 +2756,7 @@
 | Ogre Goon                                                               | Ogro Valentão                                                                     |
 | Ogre Juggernaut                                                         | Ogro Jamanta                                                                      |
 | Ogre Tantrum                                                            | Ogro Birrento                                                                     |
-| "Oh No                                                                  | You Don’t!"                                                                       | Não vai não!                        |
+| "Oh No, You Don’t!"                                                     | Não vai não!                                                                      |
 | Oil Slick                                                               | Mancha de Óleo                                                                    |
 | Old Class Ring                                                          | Antigo Anel de Formandos                                                          |
 | Old Variac                                                              | Variac Antigo                                                                     |
@@ -2795,16 +2795,16 @@
 | Orchid Court                                                            | Corte da Orquídea                                                                 |
 | Ord; the Maker; the Engineer                                            | Ord; o Criador; o Engenheiro                                                      |
 | Ordained                                                                | Ordenado                                                                          |
-| "Orden                                                                  | the Prime Manifold; the Plane of Gods and Sorcery"                                | "Orden                              | a Variedade Primária; o Plano dos Deuses e Feitiçaria" |
+| "Orden, the Prime Manifold; the Plane of Gods and Sorcery"              | "Orden, a Variedade Primária; o Plano dos Deuses e Feitiçaria"                    |
 | Order                                                                   | Ordem                                                                             |
-| "Order of Desolation                                                    | the illriggers"                                                                   | "Ordem da Desolação                 | os Malfeitores"                                        |
+| "Order of Desolation, the illriggers"                                   | "Ordem da Desolação, os Malfeitores"                                              |
 | Order of Fabrication                                                    | Ordem da Fabricação                                                               |
 | Ordinator                                                               | Ordenador                                                                         |
 | Organization                                                            | Organização                                                                       |
 | Origin Square                                                           | Quadrado de Origem                                                                |
 | Orison of Victory                                                       | Prece da Vitória                                                                  |
-| "Orliath the IXth                                                       | Marquis of Naraka"                                                                | "Orliath IX                         | Marquês de Naraka"                                     |
-| "Or-Mazaar                                                              | the City of the Black Star"                                                       | "Or-Mazaar                          | a Cidade da Estrela Negra"                             |
+| "Orliath the IXth, Marquis of Naraka"                                   | "Orliath IX, Marquês de Naraka"                                                   |
+| "Or-Mazaar, the City of the Black Star"                                 | "Or-Mazaar, a Cidade da Estrela Negra"                                            |
 | Ossuary Assault                                                         | Ataque Ossuário                                                                   |
 | ostrich                                                                 | avestruz                                                                          |
 | Other Corporeal Undead                                                  | Outros Mortos-Vivos Corpóreos                                                     |
@@ -2816,7 +2816,7 @@
 | Outlaw                                                                  | Fora-da-Lei                                                                       |
 | Outside of Combat                                                       | fora de Combate                                                                   |
 | OV the Wave Pilot; OV the Navigator                                     | OV o Piloto de Ondas; OV o Navegador                                              |
-| "Over Here                                                              | Thanks"                                                                           | "Aqui                               | Obrigado"                                              |
+| "Over Here, Thanks"                                                     | "Aqui, Obrigado"                                                                  |
 | Overcast                                                                | Tempo Nublado                                                                     |
 | Overcharge                                                              | Sobrecarga                                                                        |
 | Overflowing Rage                                                        | Cólera Transbordante                                                              |
@@ -2866,13 +2866,13 @@
 | Patient Shot                                                            | Disparo Paciente                                                                  |
 | Patter Song                                                             | Música Acelerada                                                                  |
 | Pavise Shield                                                           | Escudo Pavis                                                                      |
-| PCS Grotenhulk the Evolver                                              | "NCP Grotenhulk                                                                   | o Evoluidor(Nave Capital Proteana)" |
+| PCS Grotenhulk the Evolver                                              | "NCP Grotenhulk, o Evoluidor(Nave Capital Proteana)"                              |
 | Peace                                                                   | Paz                                                                               |
 | Peacebringer                                                            | Pacificador                                                                       |
 | Penalty                                                                 | Penalidade                                                                        |
 | Penance                                                                 | Penitência                                                                        |
 | Penetrating Bolt                                                        | Dardo Penetrante                                                                  |
-| "Pentalion the Paladin                                                  | the Usurper"                                                                      | "Pentalion o Paladino               | o Usurpador"                                           |
+| "Pentalion the Paladin, the Usurper"                                    | "Pentalion o Paladino, o Usurpador"                                               |
 | People Bowling                                                          | Boliche de Pessoas                                                                |
 | Perfect Clarity                                                         | Clareza Perfeita                                                                  |
 | Perfect Protection                                                      | Proteção Perfeita                                                                 |
@@ -3013,7 +3013,7 @@
 | Presumed Dead                                                           | Dado como Morto                                                                   |
 | Previous Life: 1 Point                                                  | Vida Passada: 1 Ponto                                                             |
 | Previous Life: 2 Points                                                 | Vida Passada: 2 Pontos                                                            |
-| "Prexaspes Stargazer                                                    | the Astronomer                                                                    | the Sun-sage"                       | "Prexaspes o Observador de Estrelas                    | o Astrônomo                 | o Sábio Solar"                   |
+| "Prexaspes Stargazer, the Astronomer, the Sun-sage"                     | "Prexaspes o Observador de Estrelas, o Astrônomo, o Sábio Solar"                  |
 | Prey                                                                    | Presas                                                                            |
 | Prickly Situation                                                       | Situação Espinhosa                                                                |
 | Primal Bay                                                              | Uivo Primal                                                                       |
@@ -3060,7 +3060,7 @@
 | Protection                                                              | Proteção                                                                          |
 | Protective Attack                                                       | Ataque Protetor                                                                   |
 | Protective Circle                                                       | Círculo Protetor                                                                  |
-| "Proteus                                                                | the Sea of Eternal Change"                                                        | "Proteus                            | o Mar de Mudança Eterna"                               |
+| "Proteus, the Sea of Eternal Change"                                    | "Proteus, o Mar de Mudança Eterna"                                                |
 | Proto-Ctholl                                                            | Protoctholl                                                                       |
 | Provoking Nettles                                                       | Urtiga Provocante                                                                 |
 | Psi Blade                                                               | Lâmina Psíquica                                                                   |
@@ -3205,7 +3205,7 @@
 | Recovery                                                                | Recuperação                                                                       |
 | Recovery Value                                                          | Valor de Recuperação                                                              |
 | Recruit                                                                 | Recruta                                                                           |
-| Red Blight of Caswyn the Plaguemaster                                   | "Praga Vermelha de Caswyn                                                         | o Mestre da Peste"                  |
+| Red Blight of Caswyn the Plaguemaster                                   | "Praga Vermelha de Caswyn, o Mestre da Peste"                                     |
 | Red Mist Rising                                                         | Névoa Vermelha Subindo                                                            |
 | Red Sun                                                                 | Sol Rubro                                                                         |
 | Red Tide                                                                | Maré Vermelha                                                                     |
@@ -3233,7 +3233,7 @@
 | Relic                                                                   | Relíquia                                                                          |
 | Religion                                                                | Religião                                                                          |
 | Reload                                                                  | Recarregar                                                                        |
-| Remember Growth and Sun and Rain                                        | "Lembre-se do Crescimento                                                         | do Sol e da Chuva"                  |
+| Remember Growth and Sun and Rain                                        | "Lembre-se do Crescimento, do Sol e da Chuva"                                     |
 | Remember Your Oath                                                      | Lembre-se do Juramento                                                            |
 | Remember Your Oath                                                      | Lembre-se do Juramento                                                            |
 | Remote Amplification                                                    | Amplificação Remota                                                               |
@@ -3299,15 +3299,15 @@
 | Ripper Spear                                                            | Lança Estripante                                                                  |
 | Ripping Claws                                                           | Garras Rasgantes                                                                  |
 | Ripples in the Earth                                                    | Marés Terrenas                                                                    |
-| Ripples of Honey on a Shore of Gold; Warkiller; the Diplomat            | "Ondas de Mel em uma Costa de Ouro                                                | Matadora de Guerras                 | a Diplomata"                                           |
+| Ripples of Honey on a Shore of Gold; Warkiller; the Diplomat            | "Ondas de Mel em uma Costa de Ouro, Matadora de Guerras, a Diplomata"             |
 | Rise and Fall                                                           | Altos e Baixos                                                                    |
-| "Rise                                                                   | My Minions"                                                                       | "Levantem                           | Meus Lacaios"                                          |
+| "Rise, My Minions"                                                      | "Levantem, Meus Lacaios"                                                          |
 | Rising Tension                                                          | Tensão Crescente                                                                  |
 | Ritual of Dracogenesis                                                  | Ritual de Dracogênese                                                             |
 | Ritualist                                                               | Ritualista                                                                        |
 | Rival                                                                   | Rival                                                                             |
 | Rivalry                                                                 | Rivalidade                                                                        |
-| Riyalkin the Red Pen                                                    | "Riyalkin                                                                         | a Caneta Vermelha"                  |
+| Riyalkin the Red Pen                                                    | "Riyalkin, a Caneta Vermelha"                                                     |
 | Roar                                                                    | Rugido                                                                            |
 | Roar of the Crowd                                                       | Rugido da Multidão                                                                |
 | Roaring Gambit                                                          | Artimanha Ribombante                                                              |
@@ -3335,7 +3335,7 @@
 | Round                                                                   | Ronda                                                                             |
 | Rout                                                                    | Desordem                                                                          |
 | Routines                                                                | Rotinas                                                                           |
-| "Rovion                                                                 | the Starmetal"                                                                    | "Rovion                             | o Metal Estelar"                                       |
+| "Rovion, the Starmetal"                                                 | "Rovion, o Metal Estelar"                                                         |
 | Royal Authority                                                         | Autoridade Real                                                                   |
 | Royal Fame                                                              | Fama Real                                                                         |
 | Royal Majesty                                                           | Majestade Real                                                                    |
@@ -3365,17 +3365,17 @@
 | Sage                                                                    | Sábio                                                                             |
 | Sagittarion                                                             | Sagitário                                                                         |
 | Sailor                                                                  | Marujo                                                                            |
-| "Saint Anthony                                                          | Shield of the North"                                                              | "Santo Anthony                      | Escudo do Norte"                                       |
-| "Saint Draighen the Warden                                              | the Ranger                                                                        | Draighen of the Wood"               | "Santa Draighen a Guardiã                              | a Patrulheirar              | Draighen da Floresta"            |
-| Saint Elspeth the Blithe; the Summer Breeze                             | "Santa Elspeth a Alegre                                                           | a Brisa de Verão"                   |
+| "Saint Anthony, Shield of the North"                                    | "Santo Anthony, Escudo do Norte"                                                  |
+| "Saint Draighen the Warden, the Ranger, Draighen of the Wood"           | "Santa Draighen a Guardiã, a Patrulheirar, Draighen da Floresta"                  |
+| Saint Elspeth the Blithe; the Summer Breeze                             | "Santa Elspeth a Alegre, a Brisa de Verão"                                        |
 | Saint Gryffyn the Stout                                                 | Santo Gryffyn o Resoluto                                                          |
-| Saint Llewellyn the Valiant; Saint Llewellyn the Charitable             | "Santo Llewellyn o Valente                                                        | o Caridoso"                         |
+| Saint Llewellyn the Valiant; Saint Llewellyn the Charitable             | "Santo Llewellyn o Valente, o Caridoso"                                           |
 | Saint Pallad / Pallas                                                   | Santo Pallad / Pallas                                                             |
 | Saint’s Epiphany                                                        | Epifania dos Santos                                                               |
 | Saint’s Raiment                                                         | Vestes Santas                                                                     |
 | Saint’s Tempest                                                         | Tempestade Santa                                                                  |
 | Saint’s Vigilance                                                       | Vigilância dos Santos                                                             |
-| Salorna the Summer Storm; the Woodland Mistress                         | "Salorna a Tempestade de Verão                                                    | a Senhora da Floresta"              |
+| Salorna the Summer Storm; the Woodland Mistress                         | "Salorna a Tempestade de Verão, a Senhora da Floresta"                            |
 | Salt Wounds                                                             | Salgar Feridas                                                                    |
 | Sanctified Weapon                                                       | Arma Santificada                                                                  |
 | Sanctuary                                                               | Santuário                                                                         |
@@ -3412,7 +3412,7 @@
 | Scrivener                                                               | Escrivão                                                                          |
 | Scroll of Resurrection                                                  | Pergaminho da Ressureição                                                         |
 | Scroll of Shadow Friendship                                             | Pergaminho do Amigo de Sombra                                                     |
-| "‘Scuse Me                                                              | Boss"                                                                             | "Dá Licensa                         | Chefe"                                                 |
+| "‘Scuse Me, Boss"                                                       | "Dá Licensa, Chefe"                                                               |
 | Seance                                                                  | Sessão Espiritual                                                                 |
 | Search                                                                  | Procurar                                                                          |
 | Search For Hidden Creatures                                             | Procurar Criaturas Escondidas                                                     |
@@ -3439,7 +3439,7 @@
 | Seismic Slam                                                            | Pancada Sísmica                                                                   |
 | Seismic Step                                                            | Passo Sísmico                                                                     |
 | Seize the Initiative                                                    | Tomar a Iniciativa                                                                |
-| "Sektahre                                                               | the Boatman"                                                                      | "Sektahre                           | o Barqueiro"                                           |
+| "Sektahre, the Boatman"                                                 | "Sektahre, o Barqueiro"                                                           |
 | Self                                                                    | Personagem                                                                        |
 | self                                                                    | personagem                                                                        |
 | Self-Taught                                                             | Autodidata                                                                        |
@@ -3517,7 +3517,7 @@
 | Shield Smash                                                            | Pancada de Escudo                                                                 |
 | Shield Wall                                                             | Parede de Escudos                                                                 |
 | Shield Warden                                                           | Direcionar Escudos                                                                |
-| "Shield                                                                 | Boss?"                                                                            | "Escudo                             | Chefia?"                                               |
+| "Shield, Boss?"                                                         | "Escudo, Chefia?"                                                                 |
 | Shield? Shield!                                                         | Escudo? Escudo!                                                                   |
 | Shieldbearer                                                            | Escudeiro                                                                         |
 | Shieldbreaker Talisman                                                  | Talismã Quebra-escudos                                                            |
@@ -3568,7 +3568,7 @@
 | Silent Sentinel                                                         | Sentinela Silenciosa                                                              |
 | Silver Shield                                                           | Distintivo Prateado                                                               |
 | Silver Tongue                                                           | Lábia                                                                             |
-| "Silverheart                                                            | Eversteed"                                                                        | "Coração de Prata                   | a Corcel Eterna"                                       |
+| "Silverheart, Eversteed"                                                | "Coração de Prata, a Corcel Eterna"                                               |
 | Simmering Anger                                                         | Ódio Latente                                                                      |
 | Sinkhole                                                                | Sumidouro                                                                         |
 | Sir John of Tor                                                         | Sir John de Tor                                                                   |
@@ -3625,7 +3625,7 @@
 | Snake Bites                                                             | Picadas de Cobra                                                                  |
 | Snaking Entrails                                                        | Entranhas Serpenteantes                                                           |
 | Snap and Toss                                                           | Morder e Jogar                                                                    |
-| "Snap                                                                   | Crackle                                                                           | Pop"                                | Eletrificar                                            |
+| "Snap, Crackle, Pop"                                                    | Eletrificar                                                                       |
 | Snapdragon                                                              | Flor de Dragão                                                                    |
 | Snapjaw                                                                 | Abocanhar                                                                         |
 | Snare                                                                   | Enlaçar                                                                           |
@@ -3645,7 +3645,7 @@
 | Sniper                                                                  | Atirador de Elite                                                                 |
 | So Gullible                                                             | Tão Ingênuo                                                                       |
 | So Long and Goodnight                                                   | Até Logo e Boa Noite                                                              |
-| "So                                                                     | Tell Me …"                                                                        | "Então                              | Me Diga Uma Coisa..."                                  |
+| "So, Tell Me …"                                                         | "Então, Me Diga Uma Coisa..."                                                     |
 | Socialite                                                               | Socialita                                                                         |
 | Society                                                                 | Sociedade                                                                         |
 | Soft Underbelly                                                         | Barriga Mole                                                                      |
@@ -3762,7 +3762,7 @@
 | Staggering Blow                                                         | Golpe Atordoante                                                                  |
 | Staggering Curse                                                        | Maldição Cambaleante                                                              |
 | Stagnant Wyrmscale Aura                                                 | Aura Estagnada de Escamas Dracônicas                                              |
-| "Stakros the Engineer                                                   | the Machine Mind                                                                  | the Operator"                       | "Stakros o Engenheiro                                  | a Mente Máquina             | o Operador"                      |
+| "Stakros the Engineer, the Machine Mind, the Operator"                  | "Stakros o Engenheiro, a Mente Máquina, o Operador"                               |
 | Stalker’s Afterimage                                                    | Imagem Residual de Predador                                                       |
 | Stalwart Guardian                                                       | Guardião Robusto                                                                  |
 | Stalwart Icon                                                           | Ícone Inabalável                                                                  |
@@ -3853,7 +3853,7 @@
 | Strategos Alkestis                                                      | Estrategista Alketis                                                              |
 | Strategy                                                                | Estratégia                                                                        |
 | Street Smart                                                            | Malandragem                                                                       |
-| Strife-Engine; War-Walker                                               | "Máquina de Conflito                                                              | Caminhante de Guerra"               |
+| Strife-Engine; War-Walker                                               | "Máquina de Conflito, Caminhante de Guerra"                                       |
 | Strike                                                                  | Golpe                                                                             |
 | Strike                                                                  | Golpe                                                                             |
 | Strike Now!                                                             | Ataque Agora!                                                                     |
@@ -4052,7 +4052,7 @@
 | The Chasm Engulfs                                                       | A Rachadura Engolfa                                                               |
 | The Chronal Hypercube                                                   | O Hipercubo Temporal                                                              |
 | The Commander’s Watching                                                | O Comandante Está Vendo                                                           |
-| "The Court of Styx                                                      | the City of Lies"                                                                 | "A Corte de Styx                    | a Cidade das Mentiras"                                 |
+| "The Court of Styx, the City of Lies"                                   | "A Corte de Styx, a Cidade das Mentiras"                                          |
 | The Depths Hunger                                                       | Fome das Profundezas                                                              |
 | The Devil’s Chord                                                       | Acorde Diabólico                                                                  |
 | The Earth Accepts Me                                                    | A Terra me Aceita                                                                 |
@@ -4061,16 +4061,16 @@
 | The First Language                                                      | A Primeira Língua                                                                 |
 | The First Psychic War                                                   | Primeira Guerra Psíquica                                                          |
 | The Flame Primordial                                                    | A Chama Primordial                                                                |
-| "The Flesh                                                              | a Crucible"                                                                       | "A Carne                            | Uma Fornalha"                                          |
+| "The Flesh, a Crucible"                                                 | "A Carne, Uma Fornalha"                                                           |
 | The Forest’s Embrace                                                    | O Abraço da Floresta                                                              |
-| "The Free City of Alloy                                                 | the City at the Center of the Timescape; the City of Brass"                       | "A Cidade Livre de Amálgama         | a Cidade no Centro do Temporama                        | a Cidade de Latão"          |
-| The Gods Command You Obey                                               | "Os Deuses Ordenam                                                                | Tu Obedeces"                        |
+| "The Free City of Alloy, the City at the Center of the Timescape; the City of Brass" | "A Cidade Livre de Amálgama, a Cidade no Centro do Temporama, a Cidade de Latão"  |
+| The Gods Command You Obey                                               | "Os Deuses Ordenam, Tu Obedeces"                                                  |
 | The Gods Punish and Defend                                              | Os Deuses Punem e Protegem                                                        |
 | The Gol                                                                 | Os Gol                                                                            |
-| "The Grasping                                                           | the Hungry"                                                                       | "O Sôfrego                          | o Faminto"                                             |
+| "The Grasping, the Hungry"                                              | "O Sôfrego, o Faminto"                                                            |
 | The Great Fire of Chaos 373                                             | Grande Incêndio de 373 da Era do Chaos                                            |
 | The Green Defends its Servants                                          | O Verde Defende os Seus Servos                                                    |
-| "The Green Within                                                       | the Green Without"                                                                | Verde Por Dentro e Por Fora         |
+| "The Green Within, the Green Without"                                   | Verde Por Dentro e Por Fora                                                       |
 | The Hanging City of Kal Kalavar                                         | A Cidade Suspensa de Kal Kalavar                                                  |
 | The Harder They Fall                                                    | Mais Forte Eles Caem                                                              |
 | The Harder They Fall                                                    | Mais Forte Eles Caem                                                              |
@@ -4083,16 +4083,16 @@
 | The Mountain Does Not Move                                              | A Montanha não se Move                                                            |
 | The Nameless                                                            | O Sem-nome                                                                        |
 | The Natural Cycle                                                       | O Ciclo Natural                                                                   |
-| "The Necropolitan Ruin                                                  | the Last City"                                                                    | "A Ruína Necropolitana              | a Última Cidade"                                       |
+| "The Necropolitan Ruin, the Last City"                                  | "A Ruína Necropolitana, a Última Cidade"                                          |
 | The Queen of Dark and Air                                               | A Rainha da Escuridão e do Ar                                                     |
 | The Scarless                                                            | Sem Cicatrizes                                                                    |
-| "The Sea of Stars                                                       | the Sea Between Worlds"                                                           | "Mar de Estrelas                    | o Mar Entre-mundos"                                    |
+| "The Sea of Stars, the Sea Between Worlds"                              | "Mar de Estrelas, o Mar Entre-mundos"                                             |
 | The Seven Cities of Hell                                                | As Sete Cidades do Inferno                                                        |
-| The Shadow Over Two Lover's Hearts; the Queen of Shadows                | "A Sombra Sobre os Corações de Dois Amantes                                       | a Rainha das Sombras"               |
+| The Shadow Over Two Lover's Hearts; the Queen of Shadows                | "A Sombra Sobre os Corações de Dois Amantes, a Rainha das Sombras"                |
 | The Show Must Go On                                                     | O Show Tem Que Continuar                                                          |
 | The Silver Wolf’s Final Stratagem                                       | Último Estratagema da Loba de Prata                                               |
 | The Sword of Agathor                                                    | Espada de Agathor                                                                 |
-| The Taste of Morning; the Librarian                                     | "O Gosto da Manhã                                                                 | o Bibliotecário"                    |
+| The Taste of Morning; the Librarian                                     | "O Gosto da Manhã, o Bibliotecário"                                               |
 | The Thriving Wilds                                                      | Selva Pujante                                                                     |
 | The Throne of A’An                                                      | O Trono de A'An                                                                   |
 | The Voice                                                               | A Voz                                                                             |
@@ -4102,13 +4102,13 @@
 | The Wode Defends                                                        | A Silva Defende                                                                   |
 | The Wode Protects Us                                                    | A Silva nos Protege                                                               |
 | The Wode Remembers and Returns                                          | A Silva Recorda e Retorna                                                         |
-| "The World Below                                                        | the Dark Under All"                                                               | "O Mundo Inferior                   | A Escuridão Abaixo de Tudo"                            |
+| "The World Below, the Dark Under All"                                   | "O Mundo Inferior, A Escuridão Abaixo de Tudo"                                    |
 | The World Consumes                                                      | O Mundo Consome                                                                   |
 | The World Torn Asunder                                                  | O Mundo Despedaçado                                                               |
 | The Writhing Green                                                      | Contorção Verde                                                                   |
 | Their Lack of Focus Is Their Undoing                                    | O Seu Problema é Falta de Foco                                                    |
 | Their Past Revealed                                                     | Revelador de Passados                                                             |
-| "Thellasko the Great Designer                                           | the Game Master                                                                   | Saint of Strategy"                  | "Thellasko o Grande Desenvolvedor                      | o Mestre dos Jogos          | Santo da Estratégia"             |
+| "Thellasko the Great Designer, the Game Master, Saint of Strategy"      | "Thellasko o Grande Desenvolvedor, o Mestre dos Jogos, Santo da Estratégia"       |
 | Then We Light the Net on Fire!                                          | Aí Botamos Fogo na Rede!                                                          |
 | Theoretical Warrior                                                     | Guerreiro Teórico                                                                 |
 | There Is No Space Between                                               | Não Há Espaço no Intermédio                                                       |
@@ -4340,18 +4340,18 @@
 | Upstage                                                                 | Roubar a Cena                                                                     |
 | Urban                                                                   | Urbano                                                                            |
 | Urollialic                                                              | Urolliálico                                                                       |
-| "Uryal the Subtle                                                       | Deception                                                                         | the Hidden Hand                     | Saint of Lies; the Saint of Hell’s Diplomatic Core"    | "Uryal o Sutil              | Enganação                        | a Mão Escondida | Santo das Mentiras                         | Santo do Núcleo Diplomático do Inferno" |
+| "Uryal the Subtle, Deception, the Hidden Hand, Saint of Lies; the Saint of Hell’s Diplomatic Core" | "Uryal o Sutil, Enganação, a Mão Escondida, Santo das Mentiras, Santo do Núcleo Diplomático do Inferno" |
 | Use Consumable                                                          | Usar Consumível                                                                   |
 | Useful Emotion                                                          | Emoções Úteis                                                                     |
 | Uther the Callous                                                       | Uther o Insensível                                                                |
 | Uvalic                                                                  | Uválico                                                                           |
 | Val; the Noble Lord; First Among Equals                                 | Val; o Nobre Lorde; Primeiro Entre Iguais                                         |
-| "Valak-koth the Seeker; the Delver                                      | the Unquenchable Fire                                                             | Koth Who Brought Light to Darkness" | "Valak-koth a Aventureira; a Exploradora               | o Fogo Inextinguível        | Koth que Trouxe Luz à Escuridão" |
+| "Valak-koth the Seeker; the Delver, the Unquenchable Fire, Koth Who Brought Light to Darkness" | "Valak-koth a Aventureira; a Exploradora, o Fogo Inextinguível, Koth que Trouxe Luz à Escuridão" |
 | Valiar Axe                                                              | Machado de Valiar                                                                 |
 | Valiar Cloak                                                            | Capa de Valiar                                                                    |
 | Valiar Might                                                            | Poder de Valiar                                                                   |
 | Valiar Tunneler                                                         | Tunelador de Valiar                                                               |
-| "Valiar                                                                 | the Truemetal"                                                                    | "Valiar                             | o Metal Verdadeiro"                                    |
+| "Valiar, the Truemetal"                                                 | "Valiar, o Metal Verdadeiro"                                                      |
 | Valok                                                                   | Valok                                                                             |
 | Vampire                                                                 | Vampiro                                                                           |
 | Vampire                                                                 | Vampiro                                                                           |
@@ -4400,7 +4400,7 @@
 | Violence Will not Aid Thee                                              | A Violência Não vos Ajudará                                                       |
 | Violent Thrashing                                                       | Surra Violenta                                                                    |
 | Violent Transformation                                                  | Transformação Violenta                                                            |
-| Viras the Lady of Spring                                                | "Viras                                                                            | a Dama da Primavera"                |
+| Viras the Lady of Spring                                                | "Viras, a Dama da Primavera"                                                      |
 | Viridescent Storm                                                       | Tempestade Viridente                                                              |
 | Virtue                                                                  | Virtude                                                                           |
 | Virtuoso                                                                | Virtuoso                                                                          |
@@ -4514,7 +4514,7 @@
 | What Are You Waiting For?                                               | O que Está Esperando?                                                             |
 | What You Deserve                                                        | O Que Você Merece                                                                 |
 | Whelp                                                                   | Filhote                                                                           |
-| Where I End the Woods Begin                                             | "Onde Termino                                                                     | Começa a Floresta"                  |
+| Where I End the Woods Begin                                             | "Onde Termino, Começa a Floresta"                                                 |
 | Where I Want You                                                        | Onde Eu Te Quero                                                                  |
 | Whip                                                                    | Chicote                                                                           |
 | Whip and Magic Longsword                                                | Chicote e Espada Mágica                                                           |
@@ -4602,7 +4602,7 @@
 | Wyrmplate                                                               | Escamas de Dragão                                                                 |
 | Wyvern                                                                  | Wyvern                                                                            |
 | Xorannox the Tyract                                                     | Xorannox o Tyract                                                                 |
-| Xorannox the Tyract                                                     | "Xorannox                                                                         | o Tyract"                           |
+| Xorannox the Tyract                                                     | "Xorannox, o Tyract"                                                              |
 | XXAXX the anti-god                                                      | XXAXX o Anti-Deus                                                                 |
 | Yeoman                                                                  | Miliciano                                                                         |
 | Yllin Dyrvis; the Beast Heart; the Wodespeaker; the Warden              | Yllin Dyrvis; o Coração Feroz; o Porta Voz da Silva; o Guardião                   |
@@ -4634,10 +4634,10 @@
 | Za’hariax                                                               | Za’hariax                                                                         |
 | Zaliac                                                                  | Záliaco                                                                           |
 | Zapper Eye                                                              | Olho Eletrocutador                                                                |
-| Zarok the Lawgiver; Zarok the Teacher; Zarok who is Justice             | "Zarok o Legislador                                                               | Zarok o Professor                   | Zarok que é Justiça"                                   |
+| Zarok the Lawgiver; Zarok the Teacher; Zarok who is Justice             | "Zarok o Legislador, Zarok o Professor, Zarok que é Justiça"                      |
 | Zephyr                                                                  | Zéfiro                                                                            |
 | Zephyr Feint                                                            | Finta de Zéfiro                                                                   |
-| "Zodiakol                                                               | the Bloodmetal"                                                                   | "Zodiakol                           | o Metal de Sangue"                                     |
+| "Zodiakol, the Bloodmetal"                                              | "Zodiakol, o Metal de Sangue"                                                     |
 | Zombie                                                                  | Zumbi                                                                             |
 | Zombie Dust                                                             | Pó de Zumbi                                                                       |
 | Zombie Slayer                                                           | Matador de Zumbis                                                                 |
