@@ -12,13 +12,13 @@ Sua escolha de kit é sempre adaptável, e seu herói nunca está preso a um kit
 Cada kit detalha os equipamentos que provê, como categorias de armas, armaduras e escudos. É importante saber qual equipamento um kit usa, pois isso informa a aparência e história do seu herói. O equipamento afeta os cálculos dos benefícios do seu kit, junto com as técnicas de batalha que ele provê. O equipamento também determina o tipo de tesouros
 Mágicos e Psiônicos que seu personagem pode utilizar.
 
-A descrição do equipamento em seu kit é limitada à categorias amplas, dando liberdade para que decida as especificidades que melhor se alinhem com sua visão para o seu personagem. Por exemplo, o kit Guisarmista provê armadura média e arma de haste. Um jogador usando esse kit poderia poderia vestir camadas de peles pesadas e empunhar uma lança longa, enquanto outro pode usar um peitoral brilhante e carregar uma alabarda em batalha.
+A descrição do equipamento em seu kit é limitada a categorias amplas, dando liberdade para que decida as especificidades que melhor se alinhem com sua visão para o seu personagem. Por exemplo, o kit Guisarmista provê armadura média e arma de haste. Um jogador usando esse kit poderia vestir camadas de peles pesadas e empunhar uma lança longa, enquanto outro pode usar um peitoral brilhante e carregar uma alabarda em batalha.
 
 Você pode usar armaduras e empunhar armas que não fazem parte do seu kit, mas se o fizer, não ganha os benefícios do kit.
 
 >**Personalizando Aparência de Equipamento**
 >
->Você deve ficar à vontade para descrever o equipamento de uma forma que faça sentido para a história do seu jogo e do seu herói. Por exemplo, se a arma concedida pelo kit do seu herói é da categoria "chicote", ele pode usar um chicote de couro, uma corrente com espinhos ou uma adaga amarrada à uma corda com nós. Um herói que usa armadura pesada pode vestir uma cota de malha, armadura de placas ou tábuas pesadas de madeira amarradas. Sua escolha de equipamento não está limitada aos exemplos nesse livro.
+>Você deve ficar à vontade para descrever o equipamento de uma forma que faça sentido para a história do seu jogo e do seu herói. Por exemplo, se a arma concedida pelo kit do seu herói é da categoria "chicote", ele pode usar um chicote de couro, uma corrente com espinhos ou uma adaga amarrada a uma corda com nós. Um herói que usa armadura pesada pode vestir uma cota de malha, armadura de placas ou tábuas pesadas de madeira amarradas. Sua escolha de equipamento não está limitada aos exemplos nesse livro.
 
 #### Categorias de Armaduras de Kit
 
@@ -38,7 +38,7 @@ Se um kit contém armadura média, você pode usar armaduras como gibão de pele
 Se um kit contém armadura pesada, você provavelmente vai usar armadura metálica da cabeça aos pés. Cota de malha, cota de anéis, ou traje de armadura de placas te protegem mais do que qualquer outra defesa mundana.
 ##### Escudo
 
-Se um kit contém um escudo, você pode empunhar qualquer formato de escudo, feito do material mundano que quiser. Os melhores escudos tem um brasão impressionante, então vá pensando no seu!
+Se um kit contém um escudo, você pode empunhar qualquer formato de escudo, feito do material mundano que quiser. Os melhores escudos têm um brasão impressionante, então vá pensando no seu!
 
 #### Categorias de Armas de Kit
 
@@ -52,7 +52,7 @@ Arcos incluem qualquer arma usada para disparar projéteis como flechas e dardos
 Armas de captura incluem boleadeiras, redes e outras armas feitas para capturar inimigos e segurá-los.
 ##### Arma Leve
 
-Armas leves são armas de uma mão que podem ser usadas fazer vários golpes corpo-a-corpo rapidamente. Muitas dessas armas podem ser lançadas, ou usadas como armas secundárias defensivamente. Adagas, espadas curtas, rapieiras, machadinhas e martelos leves são armas leves típicas.
+Armas leves são armas de uma mão que podem ser usadas para fazer vários golpes corpo-a-corpo rapidamente. Muitas dessas armas podem ser lançadas, ou usadas como armas secundárias defensivamente. Adagas, espadas curtas, rapieiras, machadinhas e martelos leves são armas leves típicas.
 
 Se seu kit usa arma leve, você pode usar duas armas leves ao mesmo tempo.
 ##### Arma Média
@@ -74,7 +74,7 @@ Armas classificadas como chicote incluem os chicotes, correntes com espinhos, ma
 #### Kits e Tesouros
 
 Quando você obtém um tesouro sobrenatural como uma espada mágica, você pode usá-la caso esteja incluída em uma das categorias de equipamento do seu kit.
-A Lâmina da Quintessência é uma arma média, então pode usá-la com os kits de Caçador ou de Armadura Brilhante. No entanto, não pode usá-la com os kits Capa e Adaga ou Cajado e Manto, por que não incluem armas médias, de forma que você não fez as preparações necessárias para usar a arma efetivamente. Você pode usar a Lâmina da Quintessência como arma improvisada, mas não obtém nenhum dos seus bônus ou benefícios.
+A Lâmina da Quintessência é uma arma média, então pode usá-la com os kits de Caçador ou de Armadura Brilhante. No entanto, não pode usá-la com os kits Capa e Adaga ou Cajado e Manto, porque não incluem armas médias, de forma que você não fez as preparações necessárias para usar a arma efetivamente. Você pode usar a Lâmina da Quintessência como arma improvisada, mas não obtém nenhum dos seus bônus ou benefícios.
 
 Se encontrar uma peça de equipamento que quer muito usar, mas que não faz parte do seu kit, pode trocar seu kit como uma atividade de descanso.
 
@@ -143,9 +143,9 @@ ___
 | **📏 À Distância 15**               | **🎯 Uma criatura ou objeto** |
 **Lançamento de Poder + Agilidade, Razão, Intuição ou Presença:**
 
-- **≤11:** 5 + A , R , I  ou P de dano de fogo
-- **12-16:** 7 + A , R , I  ou P de dano de fogo
-- **17+:** 10 + A , R , I  ou P de dano de fogo
+- **≤11:** 5 + A, R, I  ou P de dano de fogo
+- **12-16:** 7 + A, R, I  ou P de dano de fogo
+- **17+:** 10 + A, R, I  ou P de dano de fogo
 
 **Efeito**: Uma criatura ou objeto da sua escolha dentro de 2 quadrados de distância do alvo sofre dano de fogo igual ao valor de característica usado para o lançamento de poder dessa habilidade.
 ___
@@ -170,9 +170,9 @@ ___
 | **📏 Corpo-a-corpo 1**                    | **🎯 Uma criatura** |
 **Lançamento de Poder + Músculo, Razão, Intuição ou Presença:**
 
-- **≤11:** 5 + M , R , I  ou P de dano
-- **12-16:** 8 + M , R , I  ou P de dano
-- **17+:** 11 + M , R , I  ou P de dano
+- **≤11:** 5 + M, R, I  ou P de dano
+- **12-16:** 8 + M, R, I  ou P de dano
+- **17+:** 11 + M, R, I  ou P de dano
 
 **Efeito:** Até o fim do próximo turno do alvo, qualquer movimento forçado que afeta o alvo tem a distância aumentada em 2.
 ___
@@ -276,7 +276,7 @@ ___
 - **12-16:** 8 + M ou A de dano; você pode trocar de lugar com o alvo
 - **17+:** 11 + M ou A de dano; você pode trocar de lugar com o alvo
 
-**Efeito:** Se você obtém um Grau 2 ou Grau 3 e não pode trocar de lugar com o alvo por que um de vocês ou ambos são grandes demais para caber no espaço do outro, vocês permanecem nos espaços originais e o alvo sofre 1 de dano adicional.
+**Efeito:** Se você obtém um Grau 2 ou Grau 3 e não pode trocar de lugar com o alvo porque um de vocês ou ambos são grandes demais para caber no espaço do outro, vocês permanecem nos espaços originais e o alvo sofre 1 de dano adicional.
 ___
 #### Montanha
 
@@ -530,9 +530,9 @@ ___
 | **📏 Corpo-a-corpo 1**                | **🎯 Uma criatura ou objeto** |
 **Lançamento de Poder + Músculo, Razão, Intuição ou Presença:**
 
-- **≤11:** 5 + M , R , I  ou P de dano elétrico 
-- **12-16:**  8 + M , R , I  ou P de dano elétrico 
-- **17+:** 11 + M , R , I  ou P de dano elétrico 
+- **≤11:** 5 + M, R, I  ou P de dano elétrico 
+- **12-16:**  8 + M, R, I  ou P de dano elétrico 
+- **17+:** 11 + M, R, I  ou P de dano elétrico 
 
 **Efeito:** Uma criatura ou objeto da sua escolha dentro de 2 quadrados de distância do alvo sofre dano elétrico igual ao valor de característica usado para o lançamento de poder dessa habilidade.
 ___
@@ -631,11 +631,11 @@ ___
 | **📏 Corpo-a-corpo 1**                | **🎯 Uma criatura ou objeto** |
 **Lançamento de Poder + Músculo, Razão, Intuição ou Presença:**
 
-- **≤11:**  3 + M , R , I  ou P de dano sagrado
-- **12-16:**  5 + M , R , I  ou P de dano sagrado
-- **17+:** 8 + M , R , I  ou P de dano sagrado
+- **≤11:**  3 + M, R, I  ou P de dano sagrado
+- **12-16:**  5 + M, R, I  ou P de dano sagrado
+- **17+:** 8 + M, R, I  ou P de dano sagrado
 
-**Efeito:** Até o fim do próximo turno do alvo, eles tem fraqueza a dano igual ao valor da característica usado para o lançamento de poder dessa habilidade.
+**Efeito:** Até o fim do próximo turno do alvo, eles têm fraqueza a dano igual ao valor da característica usado para o lançamento de poder dessa habilidade.
 ___
 #### Redemoinho
 
