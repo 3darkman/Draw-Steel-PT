@@ -289,7 +289,7 @@
 | Bastion Ward                                                            | Proteção de Bastião                                                               |
 | Bat Form                                                                | Forma de Morcego                                                                  |
 | Bat Out Of Hell                                                         | Morcegante                                                                        |
-| Battle Augmentation                                                     | Amplificação de Combate                                                           |
+| Battle Augmentation                                                     | Incremento de Batalha                                                             |
 | Battle Cry                                                              | Grito de Guerra                                                                   |
 | Battle Grace                                                            | Graça de Batalha                                                                  |
 | Battle Plan                                                             | Plano de Batalha                                                                  |
@@ -502,7 +502,7 @@
 | Breaker                                                                 | Quebrador                                                                         |
 | Breaking Palm                                                           | Palma Destruidora                                                                 |
 | Breaking Point                                                          | Ponto Crítico                                                                     |
-| Breakthrough                                                            | Avanço                                                                            |
+| Breakthrough                                                            | Guinada                                                                            |
 | Breath                                                                  | Sopro                                                                             |
 | Breath of Brume                                                         | Sopro de Neblina                                                                  |
 | Breath of Creation                                                      | Sopro da Criação                                                                  |
@@ -1072,7 +1072,7 @@
 | Dissipate                                                               | Dissipar                                                                          |
 | Dissolve                                                                | Dissolver                                                                         |
 | Distance                                                                | Distância                                                                         |
-| Distance Augmentation                                                   | Amplificação de Distância                                                         |
+| Distance Augmentation                                                   | Incremento de Distância                                                         |
 | Distance Is Only Memory                                                 | A Distância é Apenas uma Memória                                                  |
 | Distant Death Frenzy                                                    | Frenesi Mortífero Distante                                                        |
 | Distortion Temporal                                                     | Distorção Temporal                                                                |
