@@ -1,12 +1,12 @@
-> “Eu gosto muito de trabalhar com a MCDM, mas eu quero trabalhar em RPG's originais algum dia" disse eu.
+> “Eu gosto muito de trabalhar com a MCDM, mas eu quero trabalhar em RPGs originais algum dia" disse eu.
 >
-> Eu havia recém recebido uma proposta de trabalho escrevendo e desenvolvendo livros para uma das melhores editoras independentes de RPG's. Eu estava entusiasmado e honrado, mas meu coração sempre esteve decidido a criar jogos do zero, não só expandir jogos de outras pessoas.
+> Eu havia recém recebido uma proposta de trabalho escrevendo e desenvolvendo livros para uma das melhores editoras independentes de RPGs. Eu estava entusiasmado e honrado, mas meu coração sempre esteve decidido a criar jogos do zero, não só expandir jogos de outras pessoas.
 >
 > “Eu também” Matt disse. “Tenho várias coisas que pretendo criar.” Aquilo fechou o negócio pra mim, e é por isso que aceitei o trabalho de Designer de Jogos Principal da MCDM.
 >
-> A ideia para _Draw Steel_ não viria por mais alguns anos, quando Matt e eu tivemos uma reunião presencial e conversamos sobre quais regras fariam um jogo de fantasia explicitamente heroico. Começamos pelos princípios iniciais, com a pergunta: "O que faz um Herói?" Claro, ser poderoso é importante, mas muitas pessoas são poderosas e pouco fazem com isso no que diz respeito a ajudar outras pessoas. O Tio Ben do Homem Aranha tinha algo a dizer sobre isso. Muitas pessoas defendem os demais, mas algumas só o fazem quando tem tempo ou disposição.
+> A ideia para _Draw Steel_ não viria por mais alguns anos, quando Matt e eu tivemos uma reunião presencial e conversamos sobre quais regras fariam um jogo de fantasia explicitamente heroico. Começamos pelos princípios iniciais, com a pergunta: "O que faz um Herói?" Claro, ser poderoso é importante, mas muitas pessoas são poderosas e pouco fazem com isso no que diz respeito a ajudar outras pessoas. O Tio Ben do Homem Aranha tinha algo a dizer sobre isso. Muitas pessoas defendem os demais, mas algumas só o fazem quando têm tempo ou disposição.
 >
-> Heróis defendem as pessoas mesmo quando é difícil, por que eles sabem que ninguém mais o fará. Eles não param para descansar e recuperar espaços de magia antes de enfrentar um vilão, por que vai saber quanta destruição esse vilão pode causar enquanto eles cochilam. Quando a maioria das pessoas jogaria a toalha um Herói se levanta, encara o mal, e diz, “Isso é tudo que você tem?”
+> Heróis defendem as pessoas mesmo quando é difícil, porque eles sabem que ninguém mais o fará. Eles não param para descansar e recuperar espaços de magia antes de enfrentar um vilão, porque vai saber quanta destruição esse vilão pode causar enquanto eles cochilam. Quando a maioria das pessoas jogaria a toalha um Herói se levanta, encara o mal, e diz, “Isso é tudo que você tem?”
 >
 > Heróis seguem em frente.
 >

@@ -71,7 +71,7 @@ Fichas de Personagem: Kelsey Pickinpaugh
 ```
 
 ```
-Diretor de PLaytest: Lars Bakke
+Diretor de Playtest: Lars Bakke
 Consultores de Accessibilidade: Jennifer Kretchmer, Katriel Paige,
 Marilee Talkington
 ```
@@ -145,7 +145,7 @@ Hernandez, DefinitelyNotAnEggAhahaha, Dice, Dojikaan, Domenic
 Vallone, Donald Schepis, Donovan "Blind Mapmaker" Hall, DreadedGM,
 Drew VandeLune, Duncan Guthery, Ellen McLaughlin, Elliott Canada,
 Emerson Call, Emily Pierson, Emma Birch, Eric McClain, Eric Sawchak,
-Evan Miller, Evan Wallenburg, Evelyn Jones, EvenTallerTree , Fernando
+Evan Miller, Evan Wallenburg, Evelyn Jones, EvenTallerTree, Fernando
 Cabana Porto, Finn Pierson, Fìonn Kusnir, Francesco Passero, Fraser
 McCallum, Frederica Teather, Amigável, Gabe Johnson, Gabriel Cardoso,
 Grace Sheldon, Gwendolyn Marshall, Hannah Hendrikx, Harper
@@ -203,7 +203,7 @@ Chowdhury, Zehlanna Day, ZsDante
 Se você quer jogar e conversar com outros gamers interessados em _Draw Steel_, venha até o Discord da MCDM(Em Inglês) em mcdm.gg/discord
 
 **Descrições de Arte**
-Se você conta com textos alternativos e leitores de tela para interpretar arte, por favor visite(Em Inglês) https://mcdm.gg/DS-Resources para baixar um Guia de Descrição de Arte.
+Se você conta com textos alternativos e leitores de tela para interpretar arte, por favor visite (Em Inglês) https://mcdm.gg/DS-Resources para baixar um Guia de Descrição de Arte.
 
 **Cze and Peku**
 Diagramas de Gameplay usam arte de Czepeku. Visite czepeku.com para uma maravilhosa coleção de mapas de Fantasia e Ficção Científica para sua mesa.
