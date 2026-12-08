@@ -62,7 +62,7 @@ Zuzanna Wuzyk
 
 ```
 Cartografia: Francesca Baerald, Angela Gubert, Moreno Paissan
-Diagrams: Robert Djordjevich
+Diagramas: Robert Djordjevich
 ```
 
 ```
@@ -72,7 +72,7 @@ Fichas de Personagem: Kelsey Pickinpaugh
 
 ```
 Diretor de Playtest: Lars Bakke
-Consultores de Accessibilidade: Jennifer Kretchmer, Katriel Paige,
+Consultores de Acessibilidade: Jennifer Kretchmer, Katriel Paige,
 Marilee Talkington
 ```
 
@@ -200,7 +200,7 @@ Chowdhury, Zehlanna Day, ZsDante
 **Agradecimento Especial:** Aos nossos moderadores de comunidade, que trabalham duro para tornar nossos espaços agradáveis.
 
 **Junte-se ao Discord**
-Se você quer jogar e conversar com outros gamers interessados em _Draw Steel_, venha até o Discord da MCDM(Em Inglês) em mcdm.gg/discord
+Se você quer jogar e conversar com outros gamers interessados em _Draw Steel_, venha até o Discord da MCDM (Em Inglês) em mcdm.gg/discord
 
 **Descrições de Arte**
 Se você conta com textos alternativos e leitores de tela para interpretar arte, por favor visite (Em Inglês) https://mcdm.gg/DS-Resources para baixar um Guia de Descrição de Arte.
