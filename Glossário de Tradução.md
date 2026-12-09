@@ -55,7 +55,7 @@
 | Accursed Bindings                                                       | Ataduras Amaldiçoadas                                                             |
 | Accursed Bite                                                           | Mordida Amaldiçoada                                                               |
 | Accursed Mist                                                           | Névoa Amaldiçoada                                                                 |
-| Accursed Rage                                                           | Raiva Almaldiçoada                                                                |
+| Accursed Rage                                                           | Raiva Amaldiçoada                                                                 |
 | Accursed Slam                                                           | Pancada Amaldiçoada                                                               |
 | Acid                                                                    | Ácido                                                                             |
 | Acid and Claws                                                          | Ácido e Garras                                                                    |
@@ -469,7 +469,7 @@
 | Bonecage                                                                | Gaiola de Ossos                                                                   |
 | Bonesplitter                                                            | Racha-ossos                                                                       |
 | Bonesplitter’s Cackletongue                                             | Gargalhada de Racha-ossos                                                         |
-| Bonetrops                                                               | Ósseomiguelitos                                                                   |
+| Bonetrops                                                               | Estrepes de Osso                                                                  |
 | Bonus                                                                   | Bônus                                                                             |
 | Boom Pilum!                                                             | Veruto Explosivo                                                                  |
 | Boost                                                                   | Empurrãozinho                                                                     |
@@ -1147,7 +1147,7 @@
 | Drop Troop                                                              | Tropa Cadente                                                                     |
 | Drop Your Sword                                                         | Abaixe sua Espada                                                                 |
 | Druid                                                                   | Druida                                                                            |
-| Dual Targeting Shot                                                     | A Mirar em Dois                                                                   |
+| Dual Targeting Shot                                                     | Disparo de Mira Dupla                                                             |
 | Dual Wielder                                                            | Dualista                                                                          |
 | Duchess Lenore                                                          | Duquesa Lenore                                                                    |
 | Duck!                                                                   | Te Abaixa!                                                                        |
@@ -2026,7 +2026,7 @@
 | Illusory Feint                                                          | Finta Ilusória                                                                    |
 | Illwyv li Orchiax; the Moonknight; Marshall of the Gloaming; Manslayer  | Illwyv li Orchiax; a Cavaleira da Lua; Marechal do Anoitecer; Matadora de Humanos |
 | Illyvric                                                                | Illyvrico                                                                         |
-| Imbue with Might                                                        | Imbuir com Vigor                                                                  |
+| Imbue with Might                                                        | Imbuir com Força                                                                  |
 | Imbue with Power                                                        | Imbuir com Poder                                                                  |
 | Immolated                                                               | Imolado                                                                           |
 | Immortal Excellence                                                     | Excelência Imortal                                                                |
@@ -2174,7 +2174,7 @@
 | Jaunt                                                                   | Transladar                                                                        |
 | Javelin and Bellow                                                      | Dardo e Urro                                                                      |
 | Jaws and Claws                                                          | Mordidas e Garras                                                                 |
-| Jaws of the Void                                                        | Madíbulas do Vazio                                                                |
+| Jaws of the Void                                                        | Mandíbulas do Vazio                                                               |
 | Jetwing Agility                                                         | Agilidade de Asa de Caça                                                          |
 | Jewelry                                                                 | Joalheiria                                                                        |
 | Joint Lock                                                              | Chave Articular                                                                   |
@@ -2852,7 +2852,7 @@
 | Paper Trappings                                                         | Beca de Papéis                                                                    |
 | Paragon                                                                 | Exemplar                                                                          |
 | Paranormal Activity                                                     | Atividade Paranormal                                                              |
-| Paranormal Fling                                                        | Caso Paranormal                                                                   |
+| Paranormal Fling                                                        | Arremesso Paranormal                                                              |
 | Pardon My Friend                                                        | Desculpe o meu amigo...                                                           |
 | Parkour                                                                 | Parkour                                                                           |
 | Parry                                                                   | Aparar                                                                            |
@@ -3485,7 +3485,7 @@
 | Shake it Off                                                            | Deixa pra Lá                                                                      |
 | Shambling Mound                                                         | Arbusto Cambaleante                                                               |
 | Shambling Mound                                                         | Arbusto Errante                                                                   |
-| Shapechanged                                                            | Achatado                                                                          |
+| Shapechanged                                                            | Deformado                                                                         |
 | Shapeshifter                                                            | Transmorfar                                                                       |
 | Shapeshifter                                                            | Transmorfo                                                                        |
 | Share Head                                                              | Compartilhar Cabeça                                                               |
@@ -3726,7 +3726,7 @@
 | Spirit Stampede                                                         | Debandada Espiritual                                                              |
 | Spirit Sword                                                            | Espada Espiritual                                                                 |
 | Spirit Ward                                                             | Proteção dos Espíritos                                                            |
-| Spirited Away                                                           | Levitação                                                                         |
+| Spirited Away                                                           | Arrebatados                                                                       |
 | Spit                                                                    | Cuspir                                                                            |
 | Spiteful Retort                                                         | Réplica Rancorosa                                                                 |
 | Spitfire                                                                | Cuspir Ácido                                                                      |
@@ -3901,9 +3901,9 @@
 | Sunderbuss                                                              | Bacamarte Sônico                                                                  |
 | Suneater                                                                | Comedor de Sol                                                                    |
 | Supernatural                                                            | Sobrenatural                                                                      |
-| Supernatural Insight                                                    | Entendimento Supernatural                                                         |
+| Supernatural Insight                                                    | Entendimento Sobrenatural                                                         |
 | Supernatural Perks                                                      | Aprimoramentos Sobrenaturais                                                      |
-| Supernatural Resistance                                                 | Resistência Supernatural                                                          |
+| Supernatural Resistance                                                 | Resistência Sobrenatural                                                         |
 | Support                                                                 | Suporte                                                                           |
 | Supporting Player                                                       | Coadjuvante                                                                       |
 | Supporting Volley                                                       | Rajada de Apoio                                                                   |
@@ -3945,7 +3945,7 @@
 | Sword and Board                                                         | Espada e Escudo                                                                   |
 | Sword Lunge                                                             | Estocada de Espada                                                                |
 | Sword Squadron                                                          | Esquadrão Espada                                                                  |
-| Sword Stab                                                              | Espada                                                                            |
+| Sword Stab                                                              | Estocada de Espada                                                                |
 | Swordfall                                                               | Queda de Espada                                                                   |
 | Swordplay                                                               | Esgrima                                                                           |
 | Sworn Hunter                                                            | Juramento de Caçador                                                              |
@@ -4489,7 +4489,7 @@
 | Waxen                                                                   | Ceroso                                                                            |
 | We Can't Be Upstaged!                                                   | Ninguém Vai Roubar Nossa Cena!                                                    |
 | We Have a Quota!                                                        | Temos uma Meta!                                                                   |
-| We Just Do It Better                                                    | Agente Faz Melhor                                                                 |
+| We Just Do It Better                                                    | A Gente Faz Melhor                                                                |
 | We Meet at Last                                                         | Finalmente nos Encontramos                                                        |
 | We Will Won!                                                            | Nós Vamos Ganhamos!                                                               |
 | We’re In This Together                                                  | Estamos Nisso Juntos                                                              |
