@@ -32,16 +32,16 @@ Como um Coração de Fera, você enfrenta os perigos do mundo lado a lado com se
 
 | Nível | Recursos                                                                                                                                                                           | Habilidades              | Habilidades de Natureza Selvagem |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | -------------------------------- |
-| 1     | Natureza Selvagem, Companheiro, Coração Partido, Golpe Feroz, Ferocidade, Rompante, Manobra de Natureza Selvagem, Reação de Natureza Selvagem, Kit, Habilidades de Coração de Fera | Clássica, 3, 5           | —                                |
-| 2     | Aprimoramento, Melhor Amigo de Todos, Recurso de Natureza Selvagem, Habilidade de Natureza Selvagem                                                                                | Clássica, 3, 5           | 5                                |
-| 3     | Recurso de Progressão de Companheiro, Habilidade de 7 de Ferocidade                                                                                                                | Clássica, 3, 5, 7        | 5                                |
-| 4     | Aumento de Característica, Aprimoramento, Rompante Intensificado, Perícia, Soltar a Fera                                                                                           | Clássica, 3, 5, 7        | 5                                |
-| 5     | Recurso de Natureza Selvagem, Habilidade de 9 de Ferocidade                                                                                                                        | Clássica, 3, 5, 7, 9     | 5                                |
-| 6     | Aprimoramento, Virar Fera, Habilidade de Natureza Selvagem                                                                                                                         | Clássica, 3, 5, 7, 9     | 5, 9                             |
-| 7     | Aumento de Característica, Coração Feroz, Rompante Intensificado, Perícia                                                                                                          | Clássica, 3, 5, 7, 9     | 5, 9                             |
-| 8     | Recurso de Natureza Selvagem, Aprimoramento, Habilidade de 11 de Ferocidade                                                                                                        | Clássica, 3, 5, 7, 9, 11 | 5, 9                             |
-| 9     | Avatar do Verde, Habilidade de Natureza Selvagem                                                                                                                                   | Clássica, 3, 5, 7, 9, 11 | 5, 9, 11                         |
-| 10    | Aumento de Característica, Recurso de Progressão de Companheiro, Evolução Final, Aprimoramento, Furor, Rompante Intensificado, Perícia                                             | Clássica, 3, 5, 7, 9, 11 | 5, 9, 11                         |
+| 1     | Natureza Selvagem, Companheiro, Coração Partido, Golpe Feroz, Ferocidade, Rompante, Manobra de Natureza Selvagem, Reação de Natureza Selvagem, Kit, Habilidades de Coração de Fera | Distintiva, 3, 5         | —                                |
+| 2     | Aprimoramento, Melhor Amigo de Todos, Recurso de Natureza Selvagem, Habilidade de Natureza Selvagem                                                                                | Distintiva, 3, 5         | 5                                |
+| 3     | Recurso de Progressão de Companheiro, Habilidade de 7 de Ferocidade                                                                                                                | Distintiva, 3, 5, 7      | 5                                |
+| 4     | Aumento de Característica, Aprimoramento, Rompante Intensificado, Perícia, Soltar a Fera                                                                                           | Distintiva, 3, 5, 7      | 5                                |
+| 5     | Recurso de Natureza Selvagem, Habilidade de 9 de Ferocidade                                                                                                                        | Distintiva, 3, 5, 7, 9   | 5                                |
+| 6     | Aprimoramento, Virar Fera, Habilidade de Natureza Selvagem                                                                                                                         | Distintiva, 3, 5, 7, 9   | 5, 9                             |
+| 7     | Aumento de Característica, Coração Feroz, Rompante Intensificado, Perícia                                                                                                          | Distintiva, 3, 5, 7, 9   | 5, 9                             |
+| 8     | Recurso de Natureza Selvagem, Aprimoramento, Habilidade de 11 de Ferocidade                                                                                                        | Distintiva, 3, 5, 7, 9, 11 | 5, 9                             |
+| 9     | Avatar do Verde, Habilidade de Natureza Selvagem                                                                                                                                   | Distintiva, 3, 5, 7, 9, 11 | 5, 9, 11                         |
+| 10    | Aumento de Característica, Recurso de Progressão de Companheiro, Evolução Final, Aprimoramento, Furor, Rompante Intensificado, Perícia                                             | Distintiva, 3, 5, 7, 9, 11 | 5, 9, 11                         |
 
 ## Recursos de Nível 1
 
@@ -672,7 +672,7 @@ ___
 ___
 ### Golpe Feroz 
 
-Guiado pelos instintos dele, seu companheiro avança na direção da ameaça mais próxima. Seu companheiro pode usar a seguinte habilidade clássica:
+Guiado pelos instintos dele, seu companheiro avança na direção da ameaça mais próxima. Seu companheiro pode usar a seguinte habilidade distintiva:
 
 ___
 **Golpe Feroz**
@@ -850,7 +850,7 @@ Você pode usar e ganha os benefícios de um kit. Veja o Capítulo de Kits em *D
 
 Tanto você quanto seu companheiro ganham os benefícios do kit, com as seguintes exceções:
 
-- Só você pode usar a habilidade clássica do kit, o seu companheiro não.
+- Só você pode usar a habilidade distintiva do kit, o seu companheiro não.
 - Seu companheiro está sempre armado até os dentes. Quando você escolhe ou muda seu kit, seu companheiro pode escolher entre o bônus de dano corpo-a-corpo concedido pelo kit, se houver, ou um bônus de dano corpo-a-corpo de +0/+0/+4.
 
 #### Coração de Fera e Tesouros Mágicos 
@@ -873,9 +873,9 @@ Ainda que seu companheiro não possa empunhar uma espada mágica, ele pode se be
 
 Guiados pelo fluxo da batalha, você e seu companheiro atacam juntos em combinações letais.
 
-#### Habilidade Clássica 
+#### Habilidade Distintiva 
 
-Escolha uma habilidade clássica dentre as opções seguintes. Habilidades clássicas podem ser usadas à vontade. (*Criação Rápida:* Vamos Lá!)
+Escolha uma habilidade distintiva dentre as opções seguintes. Habilidades distintivas podem ser usadas à vontade. (*Criação Rápida:* Vamos Lá!)
 ___
 ##### Troca de Corpos 
 *Você e seu aliado se transformam um no outro, trocando magicamente de lugar.*

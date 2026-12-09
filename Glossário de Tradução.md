@@ -3559,8 +3559,8 @@
 | Siegeworks                                                              | Obras de Cerco                                                                    |
 | Signal Flags                                                            | Sinalização com Bandeiras                                                         |
 | Signal Shell                                                            | Bomba Sinalizadora                                                                |
-| Signature Ability                                                       | Habilidade Clássica                                                               |
-| Signature Trait                                                         | Traço Clássico                                                                    |
+| Signature Ability                                                       | Habilidade Distintiva                                                             |
+| Signature Trait                                                         | Traço Distintivo                                                                  |
 | Signifier                                                               | Porta-Estandarte                                                                  |
 | Signum                                                                  | Estandarte                                                                        |
 | Silencing                                                               | Silenciadora                                                                      |

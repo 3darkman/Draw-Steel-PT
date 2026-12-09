@@ -107,9 +107,9 @@ Um bônus de distância não aumenta o tamanho de nenhuma área de efeito de hab
 #### Bônus de Retirada
 
 Um kit com um bônus de retirada aumenta o número de quadrados que você pode ajustar-se quando usa a ação de movimento Retirar-se (veja Capítulo de Combate).
-#### Habilidade Clássica de Kit
+#### Habilidade Distintiva de Kit
 
-Cada kit concede uma habilidade clássica, **na qual a distância e dano já incluem os bônus do kit**. Por exemplo, a habilidade Da Ponta ao Cabo do kit Guisarmista tem distância corpo-a-corpo 2 e causa 4, 7 ou 9 de dano dependendo do Grau, já com a distância e dano incluindo os bônus do kit.
+Cada kit concede uma habilidade distintiva, **na qual a distância e dano já incluem os bônus do kit**. Por exemplo, a habilidade Da Ponta ao Cabo do kit Guisarmista tem distância corpo-a-corpo 2 e causa 4, 7 ou 9 de dano dependendo do Grau, já com a distância e dano incluindo os bônus do kit.
 
 Para mais detalhes sobre formatação de habilidade, veja Habilidades no Capítulo de Classes.
 
@@ -133,7 +133,7 @@ Você não usa nenhuma armadura e empunha um arco.
 * **Bônus de Dano À Distância:** +2/+2/+2
 * **Bônus de Distância À Distância:** +10
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Flecha Explosiva
 *Sua munição explode com energia mágica.*
@@ -160,7 +160,7 @@ Você usa armadura leve e empunha arma média.
 * **Bônus de Velocidade:** +2
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Desancorar
 *Sua arma libera energia psiônica que reduz o peso do alvo.*
@@ -188,7 +188,7 @@ Você usa armadura leve e empunha uma ou duas armas leves.
 * **Bônus de Dano À Distância:** +1/+1/+1
 * **Bônus de Distância À Distância:** +5
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Desvanecer
 *Uma punhalada e alguns passos rápidos e cuidadosos pra trás.*
@@ -212,7 +212,7 @@ Você usa armadura média e empunha uma arma leve e uma arma média.
 * **Bônus de Velocidade:** +2
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Golpe Duplo
 *Por que golpear uma vez só, se consegue duas?*
@@ -238,7 +238,7 @@ Você usa armadura média e empunha uma arma de haste.
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
 * **Bônus de Distância Corpo-a-corpo:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Da Ponta ao Cabo
 *Nas suas mãos, o cabo é tão bom quanto a ponta.*
@@ -262,7 +262,7 @@ Você não usa nenhuma armadura e luta apenas com golpes desarmados.
 * **Bônus de Velocidade:** +3
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Graça de Batalha
 *Você finta para mover seus inimigos para a posição perfeita.*
@@ -287,7 +287,7 @@ Você usa armadura pesada e empunha uma arma pesada.
 * **Bônus de Vigor:** +9 por Escalão
 * **Bônus de Estabilidade:** +2
 * **Bônus de Dano Corpo-a-corpo:** +0/+0/+4
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Dente por Dente
 *Um inimigo que te acertou vai pagar por isso.*
@@ -313,7 +313,7 @@ Você não usa nenhuma armadura e empunha uma arma pesada.
 * **Bônus de Velocidade:** +1
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:** +0/+0/+4
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Arremetida Devastadora
 *Quanto mais rápido se move, mais forte é o ataque.*
@@ -339,7 +339,7 @@ Você não usa nenhuma armadura e luta apenas com golpes desarmados.
 * **Bônus de Velocidade:** +2
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:**  +1/+1/+1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Vamos Dançar
 *Fazer seus inimigos cambalearem pelo campo de batalha é sua especialidade.*
@@ -367,7 +367,7 @@ Você usa armadura leve e empunha um escudo e uma arma leve.
 * **Bônus de Dano À Distância:** +1/+1/+1
 * **Bônus de Distância À Distância:** +5
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Choque Saqueador
 *Você executa um golpe brutal que deixa o oponente abalado.*
@@ -395,7 +395,7 @@ Você usa armadura média e empunha um arco e uma arma média.
 * **Bônus de Dano À Distância:** +1/+1/+1
 * **Bônus de Distância À Distância:** +5
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Disparo no Tendão
 *Um disparo bem colocado deixa seu inimigo com dificuldade de se mover.*
@@ -420,7 +420,7 @@ Você usa armadura leve e empunha um arco.
 * **Bônus de Dano À Distância:** +2/+2/+2
 * **Bônus de Distância À Distância:** +7
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Disparo Duplo
 *Quando dispara duas flechas uma atrás da outra, ambas acertam os alvos.*
@@ -445,7 +445,7 @@ Você usa armadura leve, carrega várias armas de captura e empunha uma arma de 
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
 * **Bônus de Distância Corpo-a-corpo:** +1
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Rede e Estocada
 *A rede bem jogada que segue seu ataque principal deixa o inimigo exatamente onde você quer.*
@@ -468,7 +468,7 @@ Você usa armadura pesada e empunha um escudo e uma arma média.
 * **Bônus de Vigor:** +12 por Escalão
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Ataque Protetor
 *A força do seu ataque torna impossível para seu oponente ignorá-lo.*
@@ -494,7 +494,7 @@ Você não usa nenhuma armadura e empunha um arco.
 * **Bônus de Dano À Distância:** +0/+0/+4
 * **Bônus de Distância À Distância:** +10
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Disparo Paciente
 *Respire... mire... espere... então dispare!*
@@ -520,7 +520,7 @@ Você usa armadura leve e empunha um escudo e uma arma média.
 * **Bônus de Velocidade:** +1
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Descarga Saltadora
 *Raios saltam da sua arma quando golpeia, para causar dano a oponentes próximos.*
@@ -547,7 +547,7 @@ Você usa armadura leve e empunha uma arma de haste.
 * **Bônus de Dano Corpo-a-corpo:** +1/+1/+1
 * **Bônus de Distância Corpo-a-corpo:** +1
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Onde Eu Te Quero
 *Quando o pau canta, o inimigo dança.*
@@ -571,7 +571,7 @@ Você usa armadura leve e empunha uma arma média.
 * **Bônus de Velocidade:** +3
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Jogo de Pés
 *Todo combate é uma dança—e é você que estará conduzindo.*
@@ -597,7 +597,7 @@ Você usa armadura média e empunha um escudo e uma arma média.
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:** +2/+2/+2
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Golpe de Escudo
 *Nas suas mãos, um escudo não é só para proteção.*
@@ -621,7 +621,7 @@ Você usa armadura pesada e empunha uma arma leve.
 * **Bônus de Velocidade:**  +1
 * **Bônus de Estabilidade:** +1
 * **Bônus de Dano Corpo-a-corpo:** +1/+1/+1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Marca Enfraquecedora
 *O impacto da sua arma marca o alvo para destruição.*
@@ -647,7 +647,7 @@ Você não usa nenhuma armadura e empunha um chicote.
 * **Bônus de Dano Corpo-a-corpo:** +1/+1/+1
 * **Bônus de Distância Corpo-a-corpo:** +1
 * **Bônus de Retirada:** +1
-##### Habilidade Clássica
+##### Habilidade Distintiva
 ___
 ###### Extensão do Meu Braço
 *Quando recolhe seu chicote após um golpe, seu inimigo vem com ele.*
@@ -670,7 +670,7 @@ ___
 - Se seu kit tem arma média ou pesada que não está empunhando, você perde o bônus de dano corpo-a-corpo. 
 - Se seu kit tem arma leve que não está empunhando, você perde os bônus de dano corpo-a-corpo e à distância, e bônus de distância para armas de lançar. Se seu kit também tem um arco, você não perde os bônus para o arco.
 - Se seu kit tem arma de haste ou chicote que não está empunhando, você perde o bônus de dano corpo-a-corpo e bônus de distância corpo-a-corpo.
-- Se seu kit tem arma de captura que não está empunhando, você perde a habilidade clássica do kit.
+- Se seu kit tem arma de captura que não está empunhando, você perde a habilidade distintiva do kit.
 - Se seu kit tem um arco que não está empunhando, você perde o bônus de dano à distância e bônus de distância.
 
 ### Tabela de Kits
