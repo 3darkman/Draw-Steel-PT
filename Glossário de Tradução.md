@@ -1655,7 +1655,7 @@
 | Gladiator                                                               | Gladiador                                                                         |
 | Gladiators                                                              | Gladiadores                                                                       |
 | Gladius                                                                 | Gládio                                                                            |
-| Glaive Rush                                                             | Bisarma Voadora                                                                   |
+| Glaive Rush                                                             | Arremetida de Glaive                                                              |
 | Glamor of Terror                                                        | Glamour Aterrorizante                                                             |
 | Glare of the Old Judgments                                              | Olhar dos Antigos Julgamentos                                                     |
 | Glare of Undeath                                                        | Olhar dos Mortos-vivos                                                            |
