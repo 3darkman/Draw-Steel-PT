@@ -424,7 +424,7 @@
 | Bloodbound Band                                                         | Aliança de Vínculo de Sangue                                                      |
 | Bloodeye                                                                | Olho Rajado                                                                       |
 | Bloodfire Burn                                                          | Sangue Ardente                                                                    |
-| Bloodfire Rush                                                          | Arremetida do Sangue Ardente                                                      |
+| Bloodfire Rush                                                          | Ímpeto do Sangue Ardente                                                          |
 | Bloodfruit                                                              | Fruta-sangue                                                                      |
 | Bloodless                                                               | Sem Sangue                                                                        |
 | Bloodletter                                                             | Sanguinário                                                                       |
