@@ -315,7 +315,7 @@ Você não usa nenhuma armadura e empunha uma arma pesada.
 * **Bônus de Dano Corpo-a-corpo:** +0/+0/+4
 ##### Habilidade Clássica
 ___
-###### Carga Devastadora
+###### Arremetida Devastadora
 *Quanto mais rápido se move, mais forte é o ataque.*
 
 | **Corpo-a-corpo, Golpe, Arma ** |            **Ação Principal** |

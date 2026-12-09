@@ -424,7 +424,7 @@
 | Bloodbound Band                                                         | Aliança de Vínculo de Sangue                                                      |
 | Bloodeye                                                                | Olho Rajado                                                                       |
 | Bloodfire Burn                                                          | Sangue Ardente                                                                    |
-| Bloodfire Rush                                                          | Sangue Quente                                                                     |
+| Bloodfire Rush                                                          | Arremetida do Sangue Ardente                                                      |
 | Bloodfruit                                                              | Fruta-sangue                                                                      |
 | Bloodless                                                               | Sem Sangue                                                                        |
 | Bloodletter                                                             | Sanguinário                                                                       |
@@ -1019,7 +1019,7 @@
 | Detonation                                                              | Detonação                                                                         |
 | Devastate                                                               | Devastar                                                                          |
 | Devastating                                                             | Devastadora                                                                       |
-| Devastating Rush                                                        | Carga Devastadora                                                                 |
+| Devastating Rush                                                        | Arremetida Devastadora                                                            |
 | Devil                                                                   | Diabo                                                                             |
 | Devil Lore                                                              | Conhecimento Diabólico                                                            |
 | Devil’s Opera                                                           | Opera do Diabo                                                                    |
