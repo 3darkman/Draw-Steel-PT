@@ -2252,7 +2252,7 @@
 | Jaws and Claws                                                          | Mordidas e Garras                                                                 |
 | Jaws of the Void                                                        | Mandíbulas do Vazio                                                               |
 | Jetwing Agility                                                         | Agilidade de Asa de Caça                                                          |
-| Jewelry                                                                 | Joalheiria                                                                        |
+| Jewelry                                                                 | Joalheria                                                                         |
 | Joint Lock                                                              | Chave Articular                                                                   |
 | Judge of Character                                                      | Juiz de Carácter                                                                  |
 | Judged                                                                  | Julgado                                                                           |

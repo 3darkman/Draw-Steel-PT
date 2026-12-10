@@ -782,7 +782,7 @@ Carpintaria Create items out of wood
 Culinária Create delicious dishes
 Flecharia Make À Distância weapons and ammunition
 Falsificação Create false badges, documents, and other items
-Joalheiria Create bracelets, crowns, rings, and other Joalheiria
+Joalheria Create bracelets, crowns, rings, and other Joalheria
 Mecânica Build machines and clockwork items
 Alfaiataria Craft clothing of cloth or leather
 ```
@@ -4977,7 +4977,7 @@ Downtime Projects
 ```
 
 Imbue Implementos
-Implements are Joalheiria, spectacles, orbs, staffs, tomes, wands, weapons,
+Implements are Joalheria, spectacles, orbs, staffs, tomes, wands, weapons,
 and other objetos used by those who channel Magia and Psiônica Poder
 to Foco that Poder. You decide what objeto to imbue when you create
 an Implementos Tesouro, but it must be an objeto you can carry or wear.
@@ -5424,7 +5424,7 @@ neuver, granting um of the following benefits of your choice:
 ```
 
 ```
-¥ Concealed: The Arma shrinks to the Tamanho of a piece of Joalheiria and
+¥ Concealed: The Arma shrinks to the Tamanho of a piece of Joalheria and
 can be worn as an earring, necklace, or similar accessory. While in
 this form, the Arma can’t be used for Arma abilities.
 ¥ Large: Abilities using this Arma gain a +1 Corpo-a-corpo Distância Bônus or
