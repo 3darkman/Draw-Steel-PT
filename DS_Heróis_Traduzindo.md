@@ -1305,7 +1305,7 @@ tyrannical Líder, and performing a ritual to Receptivo a magically sealed
 gate can all be accomplished with montage tests.
 
 In a Teste de Montagem, the jogadores take turns making tests as their
-characters Ombrada a task together in a Teste de Montagem Ronda. Each Herói has
+characters Ombrada a task together in a Teste de Montagem Rodada. Each Herói has
 a chance to Fazer um Teste (or to assist another Herói’s Teste; see Auxiliar um Teste
 above) intended to influence the outcome of the task.
 
@@ -1324,7 +1324,7 @@ until each other Herói involved in the Teste de Montagem does so as well. A
 Herói can also choose to do nothing, most often if they have no um to
 assist and fear that their actions Músculo make the situation worse (see
 Teste de Montagem Outcomes below). Once every Herói has had a chance to
-act, the Teste de Montagem Ronda ends and a new um begins.
+act, the Teste de Montagem Rodada ends and a new um begins.
 
 **Time and Stakes**
 
@@ -1485,7 +1485,7 @@ Limite de Falha is 2 as the Teste de Montagem begins.
 ```
 
 ```
-Teste de Montagem Ronda 1
+Teste de Montagem Rodada 1
 When the Teste begins, the Diretor sets the scene. They tell the jogadores
 that the desert has extreme temperatures, sudden sandstorms, high
 dunes to cross, deep sand, chasms, and Areia Movediça lakes. The Diretor
@@ -1527,7 +1527,7 @@ limit, and the heroes suffer Falha Total.
 ```
 A Teste de Montagem should last only 2 Teste de Montagem rounds. If the heroes
 don’t end the Teste de Montagem by achieving the Limite de Sucesso or Falha
-limit, the Teste de Montagem ends when the second Teste de Montagem Ronda is
+limit, the Teste de Montagem ends when the second Teste de Montagem Rodada is
 over. This time limit helps to keep a Teste de Montagem from becoming a
 slog, and prevents heroes from simply using their turns to assist the
 um Herói with the best chance of Sucesso. This can inspire each Herói to
@@ -1609,16 +1609,16 @@ hazards such as chasms and Areia Movediça. The Diretor thinks that acting
 as Vigia in a vast desert is an easy task. Val smashes it with a 21—a
 Sucesso with a Recompensa—and the Diretor decides to get Criativa. Val’s
 Vigia skills grant the next Herói to act in the Teste de Montagem an Vantagem on
-their Teste. At the end of the first Teste de Montagem Ronda, the heroes have 3
+their Teste. At the end of the first Teste de Montagem Rodada, the heroes have 3
 successes and 1 Falha.
 
 Interlude
-Before the next Teste de Montagem Ronda, the Diretor pauses the montage
+Before the next Teste de Montagem Rodada, the Diretor pauses the montage
 Teste to run a battle with a Minhoca das Fendas Real, who attacks the heroes as
 they cross over an ancient ruin partially buried in the sand. After the
 heroes defeat the Minhoca das Fendas Real, the Teste continues.
 
-Teste de Montagem Ronda 2
+Teste de Montagem Rodada 2
 Urdoncara wants to make a Músculo Teste using the Levantar Perícia to carry most
 of the group’s Equipamento as they cross the desert, allowing her aliados
 to Mover more quickly while she keeps up with her superior fortitude.
@@ -1688,10 +1688,10 @@ game’s Combate rules.
 ```
 
 ```
-Combate Ronda
+Combate Rodada
 Combate takes place over a series of Combate rounds. During a Combate
-Ronda, each criatura in the battle takes a Turno. Once every criatura has
-taken a Turno, a new Ronda begins.
+Rodada, each criatura in the battle takes a Turno. Once every criatura has
+taken a Turno, a new Rodada begins.
 ```
 
 **When Does Combate Start?**
@@ -1787,7 +1787,7 @@ Draw Steel
 Determine Surprise
 When battle starts, the Diretor determines which criaturas, if qualquer, are
 caught off Guarda. qualquer criatura who isn’t ready for Combate no começo
-of an Encontro is Surpreso until the end of the first Combate Ronda. A
+of an Encontro is Surpreso until the end of the first Combate Rodada. A
 Surpreso criatura can’t take triggered actions or free triggered actions,
 and Habilidade rolls made against them gain an Vantagem.
 ```
@@ -1824,9 +1824,9 @@ takes their Turno.
 
 ```
 Unless an Habilidade or Especial rule allows them to do so, qualquer criatura who
-has taken a Turno during a Combate Ronda can’t act De Novo until a new
-Ronda begins. To help Rastrear which criaturas have already acted in the
-current Ronda, each criatura can have a coin, token, or card they flip
+has taken a Turno during a Combate Rodada can’t act De Novo until a new
+Rodada begins. To help Rastrear which criaturas have already acted in the
+current Rodada, each criatura can have a coin, token, or card they flip
 over on the table, or some kind of flag they set on their virtual tabletop
 token, once they’ve taken a Turno. That way, all the jogadores know who
 has already acted and who hasn’t.
@@ -1837,7 +1837,7 @@ choose, without turns in between from the other side. For example,
 consider four heroes taking on six inimigos. When all four heroes
 have taken their turns and four of the inimigos have taken theirs,
 the dois inimigos who are left take their turns um after the other to
-end the Ronda.
+end the Rodada.
 ```
 
 ```
@@ -1851,7 +1851,7 @@ erating about what the group should do next is classic roleplaying.
 
 ```
 In general, though, most groups find that it’s usually only um or dois
-jogadores in a given Ronda who think it best if they act next. And as soon
+jogadores in a given Rodada who think it best if they act next. And as soon
 as those jogadores explain why they want to act next and what they plan
 on doing, the issue is quickly resolved.
 ```
@@ -1879,7 +1879,7 @@ Agilidade tests to determine who among the tied criaturas acts
 before the others.
 At the Diretor’s discretion, a Herói can swap their Turno in the
 Ordem with another willing Herói no começo of a new Combate
-Ronda. This allows certain abilities that interact with the
+Rodada. This allows certain abilities that interact with the
 core Turno Ordem system, such as the Sombra’s Hesitation Is
 Weakness Habilidade, to better work with this alternative system.
 ```
@@ -1896,11 +1896,11 @@ to take a Turno. Once that Turno is over, the Diretor chooses another
 criatura in that group to take a Turno, continuing until all members of
 the group have taken their Turno.
 
-**End of Ronda**
+**End of Rodada**
 
 Once all criaturas on both sides of a battle have acted, the Combate
-Ronda ends and a new Combate Ronda begins. The side whose
-members acted first during the initial Combate Ronda goes first in all
+Rodada ends and a new Combate Rodada begins. The side whose
+members acted first during the initial Combate Rodada goes first in all
 subsequent rounds.
 
 Agindo em seu Turno
@@ -1928,18 +1928,18 @@ decides whether such an activity is a Manobra or a Ação Principal.
 
 Your Herói Músculo have um or more unique triggered actions, each of
 which has a specified Gatilho that allows the action to be used. You
-can use um Reação per Ronda, either on your Turno or another
+can use um Reação per Rodada, either on your Turno or another
 criatura’s Turno, but only when the action’s Gatilho occurs. For instance,
 a Fúria Herói can use the Linhas de Força Reação to force Mover a
 alvo, but only after an inimigo has first tried to force Mover the Fúria or
 another nearby criatura.
 
 A Reação Livre follows the same rules as a Reação, but
-it doesn’t count against your limit of um Reação per Ronda. For
+it doesn’t count against your limit of um Reação per Rodada. For
 instance, a Sombra Herói can use their Hesitar é Fraqueza Habilidade to
 take their Turno in response to the Gatilho of another Herói ending their
 Turno. But because that Habilidade is a Reação Livre, the Sombra can
-still use their No Meio da Confusão Reação later in the Ronda.
+still use their No Meio da Confusão Reação later in the Rodada.
 
 If multiple triggered actions occur in response to the same Gatilho, qualquer
 heroes and other jogador-controlled criaturas taking a Reação
@@ -2327,7 +2327,7 @@ on, that criatura is knocked Derrubado.
 ```
 Caindo Far
 When a criatura first falls from a great height, they fall 100 squares in
-the first Ronda. At the end of each subsequent Ronda that they remain
+the first Rodada. At the end of each subsequent Rodada that they remain
 Caindo, they fall another 100 squares.
 ```
 
@@ -2597,8 +2597,8 @@ takes the Montar Ação de Movimento, they cause their Montaria to Mover up to t
 Montaria’s Velocidade, taking the rider with them. Alternatively, a criatura can
 use the Montar Ação de Movimento to have their Montaria use the Retirar-se Mover
 action as a Reação Livre. A criatura can use the Montar Ação de Movimento
-only once per Ronda. A mounted criatura can only have this Mover
-action applied to them once per Ronda. This Movimento can be broken
+only once per Rodada. A mounted criatura can only have this Mover
+action applied to them once per Rodada. This Movimento can be broken
 up with the rider’s Manobra and Ação Principal however they wish.
 ```
 
@@ -3277,7 +3277,7 @@ while moving, their Poder rolls take a Desvantagem.
 Sufocando
 During Combate or under similarly stressful circumstances, you can hold
 your Sopro for a number of Combate rounds equal to your Músculo score
-(minimum 1 Ronda). At the end of each Combate Ronda after that, you
+(minimum 1 Rodada). At the end of each Combate Rodada after that, you
 take 1d6 dano while holding your Sopro.
 ```
 
@@ -3298,7 +3298,7 @@ _Draw Steel: Monsters_ ) can serve as your Montaria as long as their Tamanho
 is greater than yours. You can Escalar onto your Montaria freely (see
 Escalador Other criaturas above). You determine which space you
 occupy. While mounted, you can take the Montar Ação de Movimento, but a
-Montaria can only be ridden this way once per Ronda. Both Montaria and
+Montaria can only be ridden this way once per Rodada. Both Montaria and
 rider each take a Turno during Combate.
 
 If a criatura riding a Montaria is force moved, they are knocked off
@@ -4176,7 +4176,7 @@ When you make a Lançamento de Projeto, the total—no matter how low—becomes
 project points that are accrued by the project. Even if you have a
 Penalidade on a Lançamento de Projeto, the minimum total for the roll is 1. If you
 obtain a critical Sucesso—a natural 19 or 20—on a Lançamento de Projeto, this is
-called a Avanço , and you can make another Lançamento de Projeto for the
+called a Guinada , and you can make another Lançamento de Projeto for the
 same project as part of the same Descanso activity.
 ```
 
@@ -4326,8 +4326,8 @@ a narrative prompt written for you as the Diretor, and which you can
 change and flesh out as you determine. Each event specifies whether it
 occurs before or after the Lançamento de Projeto is resolved.
 
-Automatic Avanço
-If an event grants an automatic Avanço on a Projeto de Tempo Livre,
+Automatic Guinada
+If an event grants an automatic Guinada on a Projeto de Tempo Livre,
 the project gains 20 project points and the Herói can make another
 Lançamento de Projeto for the same project as part of the same Descanso activity.
 
@@ -4358,7 +4358,7 @@ When the project is completed, you have an airship. You and qualquer
 criaturas you designate can operate the ship by touching the ship’s
 wheel. During Combate, a criatura touching the wheel can use a
 Manobra to make the ship Mover up to 10 squares. The ship can be
-moved only once per Ronda. Out of Combate, the ship has a Velocidade of 130
+moved only once per Rodada. Out of Combate, the ship has a Velocidade of 130
 miles per day.
 
 An airship is an objeto (giving it Imunidade a Dano all to Veneno and
@@ -4409,7 +4409,7 @@ d10 Event
 ```
 Before the roll, crews uncover an ancient road following the intended route,
 crafted with remarkable techniques that make it a sturdy base on which to build.
-The project gains an automatic Avanço and the Objetivo de Projeto is halved if it
+The project gains an automatic Guinada and the Objetivo de Projeto is halved if it
 was not already halved.
 ```
 
@@ -4489,7 +4489,7 @@ Before the roll, a new engineer arrives with Especialista experience such as bui
 sturdy wooden bridges, using bilge pumps to keep rainwater from slowing the
 work, and so forth. They want to work on the project, but insist on receiving
 a Consumível Tesouro first. If they are hired, the project gains an automatic
-Avanço.
+Guinada.
 ```
 
 ```
@@ -5772,7 +5772,7 @@ De Novo to worse Efeito if not discovered.
 
 ```
 Before the roll, the Origem do Projeto is found to hold additional information,
-letting the Herói treat the Lançamento de Projeto as an automatic Avanço. The note
+letting the Herói treat the Lançamento de Projeto as an automatic Guinada. The note
 could have been left by a helpful visitor, or by someone who wants the Herói’s
 work to be finished for their own gain.
 ```
@@ -5795,7 +5795,7 @@ goals of the Diretor’s Determinação.
 ```
 Before the roll, the Herói stumbles upon a tool, expert, or book that helps
 them with the project, letting them treat the Lançamento de Projeto as an automatic
-Avanço.
+Guinada.
 ```
 
 ```
@@ -6141,7 +6141,7 @@ After the roll, the Herói suddenly no longer understands or comprehends the
 Origem do Projeto after focusing on those materials for too long. If they continue
 with the project, they take a Desvantagem on its project rolls for the next dois respites.
 If they leave the project alone for the next dois respites, they’ll be able to
-comprehend the research De Novo, gaining an automatic Avanço before the
+comprehend the research De Novo, gaining an automatic Guinada before the
 next Lançamento de Projeto.
 ```
 
@@ -6443,7 +6443,7 @@ anomaly.
 
 ```
 Before the roll, the Herói stumbles upon an old memento from when they worked
-their former Carreira. They can choose between gaining an automatic Avanço
+their former Carreira. They can choose between gaining an automatic Guinada
 on the Lançamento de Projeto or gaining a Herói token.
 ```
 
@@ -6560,7 +6560,7 @@ Before the roll, a mysterious force hinders the work in an unfortunate way, with
 tools going missing, tutoring materials vanishing, cleaning supplies turning up
 already filthy, and so forth. The Herói can’t continue the project until the culprit—a
 maligned Diabo or spirit connected to the Herói’s past—is identified and dealt with.
-3 Before the roll, the community is so excited by the project that they join in to lend a hand. The project gains an automatic Avanço.
+3 Before the roll, the community is so excited by the project that they join in to lend a hand. The project gains an automatic Guinada.
 ```
 
 ```
@@ -6596,7 +6596,7 @@ personagem can’t take steps to undo this strife, they take a Desvantagem on th
 ```
 After the roll, a saint blesses the Herói’s work. The Herói feels supernaturally
 rejuvenated, increasing their Recoveries by 1 until the end of their next Descanso. If
-the personagem is a Conduto, they also gain an automatic Avanço on the project.
+the personagem is a Conduto, they also gain an automatic Guinada on the project.
 ```
 
 ```
@@ -6745,8 +6745,8 @@ alvo a number of squares equal to your Agilidade, Razão, or Intuição score
 
 ```
 While fishing, the Herói engages in relaxing meditation that grants an
-automatic Avanço on another project they’re working on. Alternatively,
-they gain Discernimento that grants an automatic Avanço on another Herói’s
+automatic Guinada on another project they’re working on. Alternatively,
+they gain Discernimento that grants an automatic Guinada on another Herói’s
 project of their choice.
 ```
 
@@ -6842,8 +6842,8 @@ project has the following changes:
 the peixe (or some other fishlike criatura) you catch.
 ¥ During each Descanso when you undertake this activity, you continue
 making project rolls until you obtain a Grau 1 outcome (indicating
-that a peixe got away, earning you no points) or a Avanço.
-¥ When you obtain a Avanço, the Diretor rolls on the Fishing
+that a peixe got away, earning you no points) or a Guinada.
+¥ When you obtain a Guinada, the Diretor rolls on the Fishing
 Events table rather than you gaining points from the roll and making
 another Lançamento de Projeto.
 ¥ When you’ve made your last Fishing Lançamento de Projeto for the Descanso,
@@ -9949,7 +9949,7 @@ Alguns exemplos de consequências e recompensas para Testes estão detalhadas em
 
 ### Criando e Dirigindo Perigos
 
-Perigos incluem armadilhas e perigos naturais como areia movediça e avalanches, mas também perigos sobrenaturais, como ruínas com radiação mágica ou nuvens de energia psiônica instável. Perigos podem aparecer em cenas de combate e exploração como perigos que um herói precisa lidar enquanto resolve outros problemas. Um perigo elaborado pode ser uma cena por si só também, seja resolvido em um Teste de Montagem, seja com rondas como se fosse um combate.
+Perigos incluem armadilhas e perigos naturais como areia movediça e avalanches, mas também perigos sobrenaturais, como ruínas com radiação mágica ou nuvens de energia psiônica instável. Perigos podem aparecer em cenas de combate e exploração como perigos que um herói precisa lidar enquanto resolve outros problemas. Um perigo elaborado pode ser uma cena por si só também, seja resolvido em um Teste de Montagem, seja com rodadas como se fosse um combate.
 
 Um bom perigo representa uma ameaça real aos heróis e fica no caminho de algo que querem. Atravessar um lago de lava não é um problema se os heróis puderem simplesmente andar ao redor. Mas se o lago for grande demais para isso ou o Tesouro que o grupo procura estiver no fundo do lago, agora ele é algo que não pode ser ignorado facilmente.
 
@@ -10396,7 +10396,7 @@ No fim do Teste de Montagem, narre o resultado para os jogadores e descreva o su
 
 #### Reviravolta de Montagem!
 
-Você pode separar os Testes individuais em um Teste de Montagem ao introduzir um encontro de Combate rápido, Negociação, armadilha ou mais desafios a superar na cena. Monitore os sucessos e fracassos dos heróis para decidir quantos Testes precisam fazer antes de introduzir sua reviravolta. Geralmente, uma única reviravolta em um Teste de Montagem pode ser introduzida ao final da primeira ronda de Teste de Montagem. Confirme que os jogadores entendam que o Teste de Montagem está em pausa, mas não foi finalizado. Depois que a reviravolta estiver estabelecida e resolvida, continue com o Teste de Montagem.
+Você pode separar os Testes individuais em um Teste de Montagem ao introduzir um encontro de Combate rápido, Negociação, armadilha ou mais desafios a superar na cena. Monitore os sucessos e fracassos dos heróis para decidir quantos Testes precisam fazer antes de introduzir sua reviravolta. Geralmente, uma única reviravolta em um Teste de Montagem pode ser introduzida ao final da primeira rodada de Teste de Montagem. Confirme que os jogadores entendam que o Teste de Montagem está em pausa, mas não foi finalizado. Depois que a reviravolta estiver estabelecida e resolvida, continue com o Teste de Montagem.
 
 ### Exemplos de Testes de Montagem
 
@@ -10430,11 +10430,11 @@ Os seguintes desafios podem ser parte do Teste de Montagem:
 
 ##### **Reviravoltas Opcionais**
 
-Ao final da primeira ronda do Teste de Montagem, surge uma emergência. Um ou mais heróis, escolhidos pelos jogadores, devem lidar com a situação até o fim da ronda. Se os heróis lidarem com a reviravolta com sucesso, eles ganham um sucesso no Teste de Montagem. Caso contrário, eles ganham uma falha.
+Ao final da primeira rodada do Teste de Montagem, surge uma emergência. Um ou mais heróis, escolhidos pelos jogadores, devem lidar com a situação até o fim da rodada. Se os heróis lidarem com a reviravolta com sucesso, eles ganham um sucesso no Teste de Montagem. Caso contrário, eles ganham uma falha.
 
 **Colapso de Construção:** enquanto um herói está dentro ou próximo de uma construção, ela começa a ruir. O herói precisa escapar antes que a construção seja destruída. _Características sugeridas:_ Agilidade, Intuição. _Perícias sugeridas:_ Escalar, Ginástica, Pular.
 
-**Causa do Fogo:** ao final da primeira ronda do Teste de Montagem, surge a causa hostil do fogo - um esquadrão de um exército invasor, um dragão, um grupo de arsonistas, etc. Os personagens devem iniciar um Encontro Padrão ou Difícil contra esta ameaça.
+**Causa do Fogo:** ao final da primeira rodada do Teste de Montagem, surge a causa hostil do fogo - um esquadrão de um exército invasor, um dragão, um grupo de arsonistas, etc. Os personagens devem iniciar um Encontro Padrão ou Difícil contra esta ameaça.
 
 **Socorro!** Aldeões estão prestes a entrar em uma construção em chamas para salvar um parente preso. Esta reviravolta requer dois Testes, cada um dando um sucesso ou falha para o Teste de Montagem. Um herói pode tentar evitar que as pessoas entrem na construção enquanto outro herói resgata o parente. _Características sugeridas:_ Músculo, Presença. _Perícias sugeridas:_ Levantar, Persuadir.
 
@@ -10458,7 +10458,7 @@ O palácio é bem protegido, com patrulhas externas sempre em alerta. As poucas 
 
 ##### Desafios de Montagem
 
-Metade do trabalho de qualquer infiltração bem-sucedida é feito antes de entrar no lugar. Os jogadores podem escolher que os heróis façam Testes individuais como parte do Teste de Montagem antes de tentarem entrar no palácio. Uma ronda de Testes pode ser feita desta maneira, sem que nenhum desses Testes influencie o nível de alarme do palácio (veja a seguir).
+Metade do trabalho de qualquer infiltração bem-sucedida é feito antes de entrar no lugar. Os jogadores podem escolher que os heróis façam Testes individuais como parte do Teste de Montagem antes de tentarem entrar no palácio. Uma rodada de Testes pode ser feita desta maneira, sem que nenhum desses Testes influencie o nível de alarme do palácio (veja a seguir).
 
 Os seguintes desafios podem ser parte deste preparo inicial:
 
@@ -10534,7 +10534,7 @@ Os seguintes desafios podem ser parte do Teste de Montagem:
 
 ##### Reviravoltas Opcionais
 
-No final da primeira ronda do Teste de Montagem, uma vanguarda rápida do inimigo ataca antes que os defensores do povoado estejam prontos. Os heróis devem enfrentar um encontro de combate fácil.
+No final da primeira rodada do Teste de Montagem, uma vanguarda rápida do inimigo ataca antes que os defensores do povoado estejam prontos. Os heróis devem enfrentar um encontro de combate fácil.
 
 ##### Resultados do Teste de Montagem
 
@@ -10570,7 +10570,7 @@ Os seguintes desafios podem ser parte do Teste de Montagem:
 
 ##### Reviravoltas Opcionais
 
-Ao final da primeira ronda do Teste de Montagem, os heróis encontram uma armadilha ou problema deixado pelo alvo. Isto pode incluir coisas como um poço com estacas envenenadas, um grupo de nativos irados que foram informados de que os personagens são criminosos ou um incêndio provocado. Os heróis precisam lidar com a armadilha ou problema antes que possam seguir com o Teste de Montagem.
+Ao final da primeira rodada do Teste de Montagem, os heróis encontram uma armadilha ou problema deixado pelo alvo. Isto pode incluir coisas como um poço com estacas envenenadas, um grupo de nativos irados que foram informados de que os personagens são criminosos ou um incêndio provocado. Os heróis precisam lidar com a armadilha ou problema antes que possam seguir com o Teste de Montagem.
 
 ##### Resultados do Teste de Montagem
 
@@ -10610,7 +10610,7 @@ Os desafios a seguir podem ser parte do Teste de Montagem:
 
 ###### Reviravoltas Opcionais
 
-Ao final da primeira ronda do Teste de Montagem, a jornada os personagens é interrompida por uma das seguintes ameaças:
+Ao final da primeira rodada do Teste de Montagem, a jornada os personagens é interrompida por uma das seguintes ameaças:
 
 **Monstro Predatório:** os personagens encontram ou são perseguidos por um predador monstruoso, devendo iniciar um encontro de combate padrão para superar a ameaça ou afugentá-la. Se algum personagem teve sucesso no desafio de Bater Terreno, você pode permitir que os personagens façam um Teste em Grupo para passar furtivamente pelo monstro ou preparar uma emboscada.
 
@@ -10662,7 +10662,7 @@ No final das contas, os jogadores, não o Diretor, decidem quando os heróis rea
 
 #### Regra Opcional: Lançamento Médio
 
-Quando os jogadores fizerem uma longa série de descansos, pode não ser divertido para que os jogadores façam vários lançamentos de dados cobrindo muitos projetos. Em vez disso, você pode calcular o progresso de cada descanso como se o herói tivesse obtido um 11 Natural no seu lançamento de progresso, para então adicionar os bônus adequados. Embora lançar muitos dados e torcer por Avanços possa ser bem divertido, obter a média do lançamento de 2d10 permite que jogadores passem por muito tempo livre com apenas o mínimo de matemática.
+Quando os jogadores fizerem uma longa série de descansos, pode não ser divertido para que os jogadores façam vários lançamentos de dados cobrindo muitos projetos. Em vez disso, você pode calcular o progresso de cada descanso como se o herói tivesse obtido um 11 Natural no seu lançamento de progresso, para então adicionar os bônus adequados. Embora lançar muitos dados e torcer por Guinadas possa ser bem divertido, obter a média do lançamento de 2d10 permite que jogadores passem por muito tempo livre com apenas o mínimo de matemática.
 
 #### Regra Opcional: Criação Mais Fácil
 
