@@ -133,6 +133,7 @@
 | Ambuscade                                                               | Emboscada                                                                         |
 | Ambusher                                                                | Emboscador                                                                        |
 | Amnesia                                                                 | Amnésia                                                                           |
+| Amorphous                                                               | Amorfo                                                                            |
 | An Army From Blood                                                      | Um Exército de Sangue                                                             |
 | Anabatic Wind                                                           | Vento Anabático                                                                   |
 | Anamorphic Larva                                                        | Larva Anamórfica                                                                  |
@@ -147,6 +148,7 @@
 | Angry Beehive                                                           | Colméia Agitada                                                                   |
 | Animal Form                                                             | Forma Animal                                                                      |
 | Animal Rally                                                            | Apoio de Montaria                                                                 |
+| Animal Remains                                                          | Restos de Animais                                                                 |
 | Animapathy                                                              | Animapatia                                                                        |
 | Animapathy                                                              | Animapatia                                                                        |
 | Anjali                                                                  | Anjali                                                                            |
@@ -197,6 +199,7 @@
 | Armor of Corpses                                                        | Armadura de Corpos                                                                |
 | Armor of the Ancients                                                   | Armadura dos Ancestrais                                                           |
 | Armor-Piercing Shell                                                    | Bomba Penetrante                                                                  |
+| Armored Soulwight                                                       | Alma Desencarnada Blindada                                                        |
 | Arms of Necrosis                                                        | Braços da Necrose                                                                 |
 | Army of Night                                                           | Exército da Noite                                                                 |
 | Arrest                                                                  | Prisão                                                                            |
@@ -291,6 +294,7 @@
 | Bat Out Of Hell                                                         | Morcegante                                                                        |
 | Battle Augmentation                                                     | Incremento de Batalha                                                             |
 | Battle Cry                                                              | Grito de Guerra                                                                   |
+| Battle Flurry                                                           | Turbilhão de Batalha                                                              |
 | Battle Grace                                                            | Graça de Batalha                                                                  |
 | Battle Plan                                                             | Plano de Batalha                                                                  |
 | Battle Ready                                                            | Prontidão                                                                         |
@@ -346,6 +350,8 @@
 | Biokinetic Ballista                                                     | Balista Biocinética                                                               |
 | bird                                                                    | pássaro                                                                           |
 | Bite                                                                    | Mordida                                                                           |
+| Bite and Drag                                                           | Morder e Arrastar                                                                 |
+| Bite and Throw                                                          | Morder e Arremessar                                                               |
 | Bitter Bones                                                            | Ossos Rancorosos                                                                  |
 | Black Ash Dart                                                          | Dardo de Cinza Negra                                                              |
 | Black Ash Eruption                                                      | Erupção de Cinza Negra                                                            |
@@ -354,6 +360,7 @@
 | Black Flag                                                              | Bandeira Negra                                                                    |
 | Black Flame                                                             | Chama Negra                                                                       |
 | Black Hole Star                                                         | Estrela do Vazio                                                                  |
+| Black Ichor                                                             | Icor Negro                                                                        |
 | Black Iron Pact                                                         | Pacto do Ferro Preto                                                              |
 | Black Shield’s Curse                                                    | Maldição do Escudo Negro                                                          |
 | Black Skies                                                             | Céu Escuro                                                                        |
@@ -481,6 +488,7 @@
 | Bound Ahead                                                             | Seguindo em Frente                                                                |
 | Bounder                                                                 | Saltador                                                                          |
 | Bow                                                                     | Arco                                                                              |
+| Bowl                                                                    | Boliche                                                                           |
 | Brace and Break                                                         | Preparar e Partir                                                                 |
 | Bracers of Strife                                                       | Braçadeira de Conflito                                                            |
 | Brag                                                                    | Gabar-se                                                                          |
@@ -494,6 +502,8 @@
 | Brawler                                                                 | Arruaceiro                                                                        |
 | Brawny                                                                  | Musculoso                                                                         |
 | Brawny Buffer                                                           | Protetor Musculoso                                                                |
+| Brazier                                                                 | Braseiro                                                                          |
+| Braziers                                                                | Braseiros                                                                         |
 | Breach of Nihility                                                      | Fenda do Vazio                                                                    |
 | Breacher                                                                | Despontador                                                                       |
 | Breaching Charge                                                        | Carga Explosiva                                                                   |
@@ -516,6 +526,7 @@
 | Brittle Revenge                                                         | Vingança Frágil                                                                   |
 | Brittlebreaker                                                          | Quebrafrágil                                                                      |
 | "Broadsheet Guild, the Font"                                            | "Guilda do Jornal, a Fonte"                                                       |
+| Broken Pillars                                                          | Pilares Quebrados                                                                 |
 | Brush Stalker                                                           | Perseguidor do Mato                                                               |
 | Brutal Flail                                                            | Mangual Brutal                                                                    |
 | Brutal Impact                                                           | Impacto Brutal                                                                    |
@@ -527,7 +538,10 @@
 | Buckler Bash                                                            | Bater Broquel                                                                     |
 | Bug Bag                                                                 | Sacola de Insetos                                                                 |
 | Bugbear                                                                 | Bugbear                                                                           |
+| Bugbear Channeler                                                       | Bugbear Canalizador                                                               |
+| Bugbear Commander                                                       | Bugbear Comandante                                                                |
 | Build Wall                                                              | Erguer Muralhas                                                                   |
+| Buildings on Fire                                                       | Construções em Chamas                                                             |
 | Bull Rush                                                               | Corrida de Touro                                                                  |
 | Bull Rush                                                               | Investida Bovina                                                                  |
 | Bull Shot                                                               | Dose de Touro                                                                     |
@@ -549,16 +563,19 @@
 | Burning Legion                                                          | Legião Ardente                                                                    |
 | Burning Maw                                                             | Mandíbula Ardente                                                                 |
 | Burning Oil                                                             | Óleo em Chamas                                                                    |
+| Burning Spray                                                           | Borrifo Ardente                                                                   |
 | Burning Witch                                                           | Bruxa Ardente                                                                     |
 | Burrow                                                                  | Escavar                                                                           |
 | Burrow Bond                                                             | Cova Coletiva                                                                     |
 | Burrowing                                                               | Escavador                                                                         |
 | Burst                                                                   | Explosão                                                                          |
+| Burst of Glass                                                          | Explosão de Vidro                                                                 |
 | Bury the Point                                                          | Enterre a Ponta                                                                   |
 | Buss Buffer                                                             | Proteção Sônica                                                                   |
 | But I Know Who Does                                                     | Mas Eu Sei Quem Sabe...                                                           |
 | But We Will Change Her Mind.                                            | Mas Vamos Fazê-la Mudar de Ideia                                                  |
 | Butcher                                                                 | Carniceiro                                                                        |
+| Butcher Knife                                                           | Faca de Açougueiro                                                                |
 | Buzz Balm                                                               | Bálsamo Estimulante                                                               |
 | Buzz Off!                                                               | Zumbido Atordoante                                                                |
 | Bye-Bye                                                                 | Tchauzinho                                                                        |
@@ -647,6 +664,7 @@
 | Challenge                                                               | Desafio                                                                           |
 | Champion Competitor                                                     | Competidor Campeão                                                                |
 | Champion’s Loyalty Collar                                               | Coleira de Lealdade do Campeão                                                    |
+| Change Course                                                           | Mudar o Curso                                                                     |
 | Changeship                                                              | Navemutante                                                                       |
 | Channeler                                                               | Canalizador                                                                       |
 | Chaos Incarnate                                                         | Caos Encarnado                                                                    |
@@ -918,6 +936,17 @@
 | Cyn; the Father of Men                                                  | "Cyn, o Pai dos Humanos"                                                          |
 | Cyrvis the Lich                                                         | Cyrvis o Lich                                                                     |
 | Сharacteristic                                                          | Característica                                                                    |
+| Choking Thread                                                          | Fio Sufocante                                                                     |
+| Civilian                                                                | Civil                                                                             |
+| Collapse!                                                               | Desabamento!                                                                      |
+| Congeal                                                                 | Coagular                                                                          |
+| Cookfire                                                                | Fogueira de Cozinha                                                               |
+| Corrode                                                                 | Corroer                                                                           |
+| Creeper                                                                 | Trepadeira                                                                        |
+| Creeping Darkness                                                       | Escuridão Rastejante                                                              |
+| Creeping Sludge                                                         | Lodo Rastejante                                                                   |
+| Cunning                                                                 | Astuto                                                                            |
+| Curse for the Defilers                                                  | Maldição para os Profanadores                                                     |
 | Dagger Dance                                                            | Dança de Adaga                                                                    |
 | Dagger Feint                                                            | Finta de Adaga                                                                    |
 | Dagger Storm                                                            | Tempestade de Adagas                                                              |
@@ -933,6 +962,7 @@
 | Dance of Blows                                                          | Dança de Golpes                                                                   |
 | Dancer                                                                  | Dançarino                                                                         |
 | Danger Sense                                                            | Sentido de Perigo                                                                 |
+| Dangerous Compounds                                                     | Compostos Perigosos                                                               |
 | Dark Longbow                                                            | Arco Longo Sombrio                                                                |
 | Darkling Shades                                                         | Sombras Obscuras                                                                  |
 | Dart                                                                    | Dardista                                                                          |
@@ -944,6 +974,7 @@
 | Dazzler                                                                 | Deslumbrante                                                                      |
 | Deactivate                                                              | Desativar                                                                         |
 | Deactivated                                                             | Desativado                                                                        |
+| Dead End                                                                | Beco sem Saída                                                                    |
 | Deaden                                                                  | Entorpecer                                                                        |
 | Deadly and Big                                                          | Grande e Mortal                                                                   |
 | Deadweight                                                              | Peso Morto                                                                        |
@@ -972,6 +1003,7 @@
 | Death Tax                                                               | Imposto de Morte                                                                  |
 | Death to Death                                                          | Morte à Morte                                                                     |
 | Death... Death!                                                         | Morte... Morte!                                                                   |
+| Death Void                                                              | Vazio da Morte                                                                    |
 | Deathcount                                                              | Contagem de Mortos                                                                |
 | Deathrex                                                                | Rex                                                                               |
 | Deathtouch                                                              | Toque Mortífero                                                                   |
@@ -1169,6 +1201,9 @@
 | Dwarf                                                                   | Anão                                                                              |
 | Dwarf                                                                   | Anão                                                                              |
 | Dwarf Legionnaire                                                       | Legionário Anão                                                                   |
+| Dwarf Stone Whisperer                                                   | Anão Encantador de Pedras                                                         |
+| Dwarf Trapper                                                           | Anão Sapador                                                                      |
+| Dwarf Warden                                                            | Anão Guardião                                                                     |
 | Dweomer Plume                                                           | Sopro Mágico                                                                      |
 | Dying                                                                   | Morrendo                                                                          |
 | Dynamic Power                                                           | Poder Dinâmico                                                                    |
@@ -1177,6 +1212,7 @@
 | Earth                                                                   | Terra                                                                             |
 | Earth Breach                                                            | Romper a Terra                                                                    |
 | Earth Breaking Jump                                                     | Pulo Rompe-Terra                                                                  |
+| Earth-Breaking Jump                                                     | Pulo Rompe-Terra                                                                  |
 | Earth Bump                                                              | Calombo na Terra                                                                  |
 | Earth Pillar                                                            | Pilares de Terra                                                                  |
 | Earth Sink                                                              | Deslizamento de Terra                                                             |
@@ -1263,6 +1299,7 @@
 | enemy                                                                   | inimigo                                                                           |
 | Energy Conservation                                                     | Conservação de Energia                                                            |
 | Enervating Curse                                                        | Maldição Debilitante                                                              |
+| Enervating Horror                                                       | Horror Enervante                                                                  |
 | Enflame                                                                 | Inflamar                                                                          |
 | Engine of Law                                                           | Motor da Lei                                                                      |
 | Engreen                                                                 | Enverdecer                                                                        |
@@ -1302,6 +1339,7 @@
 | Escort the Prisoners                                                    | Escoltar os Prisioneiros                                                          |
 | "Eseld of the Eye, the Eye of Hate"                                     | "Eseld do Olho, o Olho de Ódio"                                                   |
 | Essence                                                                 | Essência                                                                          |
+| Essence of Change                                                       | Essência da Mudança                                                               |
 | Essence of Smoke                                                        | Essência de Fumaça                                                                |
 | Essence of Storms                                                       | Essência de Tempestades                                                           |
 | Essence of Tides                                                        | Essência da Maré                                                                  |
@@ -1398,6 +1436,7 @@
 | Far Flung                                                               | Jogar Longe                                                                       |
 | Far Mariners (the marines)                                              | Marinheiros Distantes (Fuzileiros Navais)                                         |
 | Farmer                                                                  | Fazendeiro                                                                        |
+| Farmer Run                                                              | Corrida dos Fazendeiros                                                           |
 | "Farrier’s Guild, the Rasp"                                             | "Guilda dos Ferradores, A Lima"                                                   |
 | Fast Negotiator                                                         | Negociador Rápido                                                                 |
 | Faster than the Eye                                                     | Num Piscar de Olhos                                                               |
@@ -1495,6 +1534,7 @@
 | Floodgates Open                                                         | Comportas Abertas                                                                 |
 | Floor Mosaic                                                            | Chão de Mosaico                                                                   |
 | Floor to Flesh                                                          | Chão de Carne                                                                     |
+| Flow of the River                                                       | Fluxo do Rio                                                                      |
 | Flower of Frost                                                         | Flor de Geada                                                                     |
 | Flowering Bed                                                           | Canteiro de Flores                                                                |
 | flung through time                                                      | arremessado pelo tempo                                                            |
@@ -1551,6 +1591,7 @@
 | Formal Introductions                                                    | Apresentações Formais                                                             |
 | Former Life                                                             | Vida Anterior                                                                     |
 | Forsaken                                                                | Abandonado                                                                        |
+| Fort Door                                                               | Porta do Forte                                                                    |
 | Fortification                                                           | Fortificação                                                                      |
 | Fortress of Perfect Thought                                             | Fortaleza de Pensamento Perfeita                                                  |
 | Forward Assault                                                         | Assalto Avançado                                                                  |
@@ -1617,6 +1658,7 @@
 | Gatling Blaster                                                         | Pistola Metralhadora                                                              |
 | Gatling Bolt Gun                                                        | Metralhadora Pneumática                                                           |
 | Gatling Darts                                                           | Metralhadora de Dardos                                                            |
+| Gaze of Surlach                                                         | Olhar de Surlach                                                                  |
 | Gear                                                                    | Equipamento                                                                       |
 | Gecko Gloves                                                            | Luvas de Lagartixa                                                                |
 | Gelatinosis                                                             | Gelatinose                                                                        |
@@ -1625,6 +1667,7 @@
 | Geometric Manipulator                                                   | Manipulador Geométrico                                                            |
 | Get In Get Out                                                          | Entrar e Sair                                                                     |
 | Get in Here!                                                            | Venham cá!                                                                        |
+| Get Out There!                                                          | Vá Lá!                                                                            |
 | Get Reckless!                                                           | Ousadia!                                                                          |
 | "“Get them, you dolts!”"                                                | "Peguem Eles, Bestas!"                                                            |
 | Getting Inside                                                          | Invadir                                                                           |
@@ -1656,11 +1699,14 @@
 | Gladiators                                                              | Gladiadores                                                                       |
 | Gladius                                                                 | Gládio                                                                            |
 | Glaive Rush                                                             | Arremetida de Glaive                                                              |
+| Glaive Swing                                                            | Golpe de Glaive                                                                   |
 | Glamor of Terror                                                        | Glamour Aterrorizante                                                             |
 | Glare of the Old Judgments                                              | Olhar dos Antigos Julgamentos                                                     |
 | Glare of Undeath                                                        | Olhar dos Mortos-vivos                                                            |
+| Glass Spider                                                            | Aranha de Vidro                                                                   |
 | Glider                                                                  | Planador                                                                          |
 | Gloaming Wyrmscale Aura                                                 | Aura Crepuscular de Escamas Dracônicas                                            |
+| Globes, Spiders, and Mirrors                                            | Globos, Aranhas e Espelhos                                                        |
 | Gloom Bolt                                                              | Raio de Melancolia                                                                |
 | Gloom Dagger                                                            | Punhal de Penumbra                                                                |
 | Gloom Dragon                                                            | Dragão de Trevas                                                                  |
@@ -1680,10 +1726,25 @@
 | Go for the Jugular                                                      | Degolar                                                                           |
 | Go Now and Speed Well                                                   | Vá Agora e Bom Trabalho                                                           |
 | Go.                                                                     | Vão.                                                                              |
+| Goad                                                                    | Atiçar                                                                            |
 | Goaded                                                                  | Instigado                                                                         |
 | Goblin                                                                  | Goblin                                                                            |
+| Goblin Assassin                                                         | Goblin Assassino                                                                  |
+| Goblin Battleborn                                                       | Goblin Nascido-da-Batalha                                                         |
+| Goblin Cursespitter                                                     | Goblin Cuspidor de Maldições                                                      |
+| Goblin Deathtongue                                                      | Goblin Língua-da-Morte                                                            |
 | Goblin Malice Features                                                  | Opções de Malícia Goblin                                                          |
+| Goblin Mastermind                                                       | Goblin Regente                                                                    |
 | Goblin Mode                                                             | Modo Goblin                                                                       |
+| Goblin Monarch                                                          | Goblin Monarca                                                                    |
+| Goblin Runner                                                           | Goblin Mensageiro                                                                 |
+| Goblin Shadowknife                                                      | Goblin Faca-Sombria                                                               |
+| Goblin Sniper                                                           | Goblin Atirador de Elite                                                          |
+| Goblin Spinecleaver                                                     | Goblin Corta-Espinhas                                                             |
+| Goblin Stinker                                                          | Goblin Fedorento                                                                  |
+| Goblin Toxinaut                                                         | Goblin Toxinauta                                                                  |
+| Goblin Underboss                                                        | Goblin Subchefe                                                                   |
+| Goblin Warrior                                                          | Goblin Guerreiro                                                                  |
 | Godcaller                                                               | Chama-Deus                                                                        |
 | Gods Grant Thee Strength                                                | Que os Deuses te Fortaleçam                                                       |
 | Gods' Machine                                                           | Máquina Divina                                                                    |
@@ -1717,6 +1778,7 @@
 | Grasp of Beyond                                                         | Aperto do Além                                                                    |
 | Grasping Claws                                                          | Agarradores                                                                       |
 | Grasping Depths                                                         | Agarrar das Profundezas                                                           |
+| Grasping Ivy                                                            | Hera Agarradora                                                                   |
 | Grasping Jaws                                                           | Aperto de Mandíbula                                                               |
 | Grasping Shadow                                                         | Alcance Sombrio                                                                   |
 | Grasping Tendons                                                        | Tendões Puxantes                                                                  |
@@ -1787,7 +1849,9 @@
 | Guisarmier                                                              | Guisarmista                                                                       |
 | Guise                                                                   | Disfarce                                                                          |
 | Gum Up the Works                                                        | Travar as Engrenagens                                                             |
+| Gummy Ball                                                              | Bola de Gosma                                                                     |
 | Gunner                                                                  | Artilheiro                                                                        |
+| Gush                                                                    | Jorro                                                                             |
 | Gust of Wind                                                            | Rajada de Vento                                                                   |
 | Gweiadur                                                                | Gweiadur                                                                          |
 | Gymnastics                                                              | Ginástica                                                                         |
@@ -1809,6 +1873,7 @@
 | Hamstring Shot                                                          | Disparo no Tendão                                                                 |
 | Hamstring Slice                                                         | Cortar Tendão                                                                     |
 | Hand of the Gods                                                        | Mão dos Deuses                                                                    |
+| Hand on the Reins                                                       | Mão nas Rédeas                                                                    |
 | Handaxe                                                                 | Machado de Mão                                                                    |
 | Handaxes                                                                | Machados de Mão                                                                   |
 | Handle Animals                                                          | Trato Animal                                                                      |
@@ -1892,6 +1957,7 @@
 | Hide                                                                    | Esconder-se                                                                       |
 | Hide                                                                    | Esconder-se                                                                       |
 | Hide of Tenfold Shields                                                 | Couraça de Dezenas de Escudos                                                     |
+| Hide While Observed                                                     | Esconder-se Sob Observação                                                        |
 | Hidey-hole                                                              | Esconderijo                                                                       |
 | Higaran                                                                 | Higarano                                                                          |
 | High Elf                                                                | Alto Elfo                                                                         |
@@ -1970,6 +2036,15 @@
 | Hrraaaaaagh!                                                            | Hrraaaaaagh!                                                                      |
 | Hulking Brain                                                           | Cérebro Corpulento                                                                |
 | Human                                                                   | Humano                                                                            |
+| Human Archer                                                            | Humano Arqueiro                                                                   |
+| Human Bandit Chief                                                      | Humano Chefe de Quadrilha                                                         |
+| Human Brawler                                                           | Humano Arruaceiro                                                                 |
+| Human Guard                                                             | Humano Guarda                                                                     |
+| Human Knave                                                             | Humano Patife                                                                     |
+| Human Raider                                                            | Humano Saqueador                                                                  |
+| Human Rogue                                                             | Humano Ladino                                                                     |
+| Human Scoundrel                                                         | Humano Bandido                                                                    |
+| Human Trickshot                                                         | Humano Atirador                                                                   |
 | Humanoid                                                                | Humanóide                                                                         |
 | Hunger                                                                  | Fome                                                                              |
 | Hunted                                                                  | Caçado                                                                            |
@@ -2028,6 +2103,7 @@
 | Illyvric                                                                | Illyvrico                                                                         |
 | Imbue with Might                                                        | Imbuir com Força                                                                  |
 | Imbue with Power                                                        | Imbuir com Poder                                                                  |
+| Imit Putty                                                              | Massa Imitadora                                                                   |
 | Immolated                                                               | Imolado                                                                           |
 | Immortal Excellence                                                     | Excelência Imortal                                                                |
 | Immortal Flare                                                          | Labareda Imortal                                                                  |
@@ -2211,6 +2287,8 @@
 | "Kill Me Once, Shame On You"                                            | Na Primeira Morre Qualquer                                                        |
 | Kill Zone                                                               | Zona de Morte                                                                     |
 | Kill!                                                                   | Matem!                                                                            |
+| Kill                                                                    | Matem!                                                                            |
+| Kill Them All!                                                          | Matem Todos!                                                                      |
 | Killer Bees                                                             | Abelhas Assassinas                                                                |
 | Killer Claws                                                            | Garras Assassinas                                                                 |
 | Kinetic Amplifier                                                       | Amplificador Cinético                                                             |
@@ -2264,6 +2342,7 @@
 | Last Stand                                                              | Última Defesa                                                                     |
 | Last Stand                                                              | Confronto Final                                                                   |
 | Last-Ditch Prayer                                                       | Oração de Último Recurso                                                          |
+| Latch Hook                                                              | Gancho de Engate                                                                  |
 | Latest Goss                                                             | Fofocas Mais Recentes                                                             |
 | Lauded by God                                                           | Louvado por Deus                                                                  |
 | Laugh it Off                                                            | Rir da Situação                                                                   |
@@ -2279,6 +2358,7 @@
 | Leader                                                                  | Líder                                                                             |
 | Leading                                                                 | Conduzindo                                                                        |
 | Leap                                                                    | Pulo                                                                              |
+| Leap Upon                                                               | Pular em Cima                                                                     |
 | Leapfrog                                                                | Pulo de Sapo                                                                      |
 | Leapfrog                                                                | Pulo de Sapo                                                                      |
 | Leaping                                                                 | Saltador                                                                          |
@@ -2352,12 +2432,14 @@
 | Lingering Hunger                                                        | Fome Persistente                                                                  |
 | Linguist                                                                | Linguista                                                                         |
 | Lion’s Toss                                                             | Lançamento de Leão                                                                |
+| Liquefy                                                                 | Liquefazer                                                                        |
 | Liquid Hot Magma                                                        | Magma Líquido                                                                     |
 | Liquify                                                                 | Liquificar                                                                        |
 | Lithgekh                                                                | Lithgekh                                                                          |
 | Litigation                                                              | Litígio                                                                           |
 | Living Backpack                                                         | Mochila Viva                                                                      |
 | Living Blaze                                                            | Chama Viva                                                                        |
+| Living Labyrinth                                                        | Labirinto Vivo                                                                    |
 | Living Logistics Network                                                | Rede Logística Viva                                                               |
 | Lizardfolk                                                              | Reptiliano                                                                        |
 | lizardfolk                                                              | reptiliano                                                                        |
@@ -2431,6 +2513,7 @@
 | Magic Resistance                                                        | Resistência Mágica                                                                |
 | Magic Siphon                                                            | Sifão de Magia                                                                    |
 | Magic Terror                                                            | Terror Mágico                                                                     |
+| Magical Hole                                                            | Buraco Mágico                                                                     |
 | Magistrate                                                              | Magistrado                                                                        |
 | Magma Diver                                                             | Mergulhador de Magma                                                              |
 | Magma Flow                                                              | Fluxo de Magma                                                                    |
@@ -2447,6 +2530,7 @@
 | Make an Example of Them                                                 | Faça Deles Exemplo                                                                |
 | Make Peace With Your God!                                               | Faça as Pazes com Seu Deus!                                                       |
 | Malice                                                                  | Malícia                                                                           |
+| Malice Emitter                                                          | Emissor de Malícia                                                                |
 | Malign Thicket                                                          | Matagal Maligno                                                                   |
 | Maneuver                                                                | Manobra                                                                           |
 | Manifold                                                                | Variedade                                                                         |
@@ -2517,6 +2601,7 @@
 | Melodrama                                                               | Melodrama                                                                         |
 | Melt Their Faces                                                        | Arrasar com Eles                                                                  |
 | Meltdown                                                                | Derretimento                                                                      |
+| Memorial Ivy                                                            | Hera Memorial                                                                     |
 | Memories of the Beyond                                                  | Memórias do Além                                                                  |
 | Memory of Chaos                                                         | Memória do Caos                                                                   |
 | Memory Thief                                                            | Ladrão de Memória                                                                 |
@@ -2592,6 +2677,7 @@
 | Mobile Prison Harness                                                   | Arnês de Prisão Móvel                                                             |
 | Moderate Test                                                           | Teste Médio                                                                       |
 | Modifier                                                                | Modificador                                                                       |
+| Mohler Cage                                                             | Jaula de Mohler                                                                   |
 | Mohler Cavity                                                           | Buraco de Mohler                                                                  |
 | Mohler Trench                                                           | Trincheira de Mohler                                                              |
 | Moisturizing End Effect                                                 | Terminar Efeito Hidratante                                                        |
@@ -2686,6 +2772,7 @@
 | Necrotic Form                                                           | Forma Necrótica                                                                   |
 | Necrotic Rupture                                                        | Ruptura Necrótica                                                                 |
 | Needle-Knife                                                            | Facagulha                                                                         |
+| Needlefoot                                                              | Pés de Agulha                                                                     |
 | Needler                                                                 | Agulheiro                                                                         |
 | Negative Nerves                                                         | Nervos Negativos                                                                  |
 | Negotiation                                                             | Negociação                                                                        |
@@ -2773,6 +2860,7 @@
 | One with the Crowd                                                      | Um com a Multidão                                                                 |
 | Onerous Bow                                                             | Arco Molesto                                                                      |
 | Ooze                                                                    | Gosma                                                                             |
+| Oozen Grasp                                                             | Aperto Gosmento                                                                   |
 | Oozing Transformation                                                   | Transformação Gosmenta                                                            |
 | Open                                                                    | Receptivo                                                                         |
 | Open Book                                                               | Livro Aberto                                                                      |
@@ -2828,6 +2916,7 @@
 | Overpower                                                               | Sobrepujar                                                                        |
 | Overpower                                                               | Sobrepujar                                                                        |
 | Override                                                                | Contra-ordenar                                                                    |
+| Oversurge                                                               | Sobrecarga                                                                        |
 | Overture                                                                | Abertura                                                                          |
 | Overture of Destruction                                                 | Abertura Destrutivas                                                              |
 | Overwatch                                                               | Cobertura                                                                         |
@@ -2838,6 +2927,8 @@
 | Owed a Favor                                                            | Te Devem Uma                                                                      |
 | Pacifier Shell                                                          | Bomba Pacificante                                                                 |
 | Pack                                                                    | Bando                                                                             |
+| Pack Formation                                                          | Formação de Matilha                                                               |
+| Pack Strong                                                             | Força da Matilha                                                                  |
 | Page from the Infinite Library: Solaris                                 | Página da Biblioteca Infinita: Solaris                                            |
 | Pain Absorption                                                         | Absorção de Dor                                                                   |
 | Pain for Pain                                                           | Dente por Dente                                                                   |
@@ -2862,6 +2953,7 @@
 | Parting Gift                                                            | Presente de Despedida                                                             |
 | Pass Through                                                            | Intangibilidade                                                                   |
 | Passionate Artisan                                                      | Artesão Apaixonado                                                                |
+| Passwall                                                                | Atravessar Paredes                                                                |
 | Patience                                                                | Paciência                                                                         |
 | Patient Shot                                                            | Disparo Paciente                                                                  |
 | Patter Song                                                             | Música Acelerada                                                                  |
@@ -2978,6 +3070,7 @@
 | Pouncer                                                                 | Bote                                                                              |
 | Power                                                                   | Poder                                                                             |
 | Power                                                                   | Poder                                                                             |
+| Power Axe                                                               | Machado Poderoso                                                                  |
 | Power Ballad                                                            | Balada Poderosa                                                                   |
 | Power Burst                                                             | Explosão de Energia                                                               |
 | Power Chord                                                             | Acorde Poderoso                                                                   |
@@ -3025,6 +3118,7 @@
 | Primordial Ferocity                                                     | Ferocidade Primordial                                                             |
 | Primordial Flare                                                        | Labareda Primordial                                                               |
 | Primordial Mind                                                         | Mente Primordial                                                                  |
+| Primordial Pools                                                        | Poças Primordiais                                                                 |
 | Primordial Portal                                                       | Portal Primordial                                                                 |
 | Primordial Power                                                        | Poder Primordial                                                                  |
 | Primordial Rage                                                         | Raiva Primordial                                                                  |
@@ -3109,11 +3203,13 @@
 | Purified Jelly                                                          | Geléia Purificada                                                                 |
 | Purifying Fire                                                          | Fogo Purificante                                                                  |
 | Push                                                                    | Empurrar                                                                          |
+| Pushed Into the Gauntlet                                                | Empurrado para o Corredor de Armadilhas                                           |
 | Put It Out!                                                             | Apague Isso!                                                                      |
 | Put Your Back Into It!                                                  | Se Esforce!                                                                       |
 | Pyrokinesis                                                             | Pirocinese                                                                        |
 | Pyrokinesis                                                             | Pirocinese                                                                        |
 | quadrakanga                                                             | quadrakanga                                                                       |
+| Quake                                                                   | Tremor                                                                            |
 | Quaking Earth                                                           | Tremor de Terra                                                                   |
 | Quantum Satchel                                                         | Sacola Quântica                                                                   |
 | Quasax the Ultra Nova                                                   | Quasax a Ultranova                                                                |
@@ -3147,6 +3243,7 @@
 | Raining Cinders                                                         | Chuva de Brasas                                                                   |
 | Raised by Beasts                                                        | Criado por Feras                                                                  |
 | Rallarian                                                               | Rallariano                                                                        |
+| Rally Howl                                                              | Uivo Mobilizador                                                                  |
 | Rally the Rodents                                                       | Reúna os Roedores                                                                 |
 | Rallying Ostinato                                                       | Ostinato Mobilizante                                                              |
 | Ram                                                                     | Aríete                                                                            |
@@ -3211,6 +3308,7 @@
 | Red Tide                                                                | Maré Vermelha                                                                     |
 | Redeye                                                                  | Olhos Vermelhos                                                                   |
 | Redglare                                                                | Vista-vermelha                                                                    |
+| Redirect Motion                                                         | Redirecionar Movimento                                                            |
 | Redirected Charm                                                        | Encanto Redirecionado                                                             |
 | Reel Them In                                                            | Puxar pra Perto                                                                   |
 | Reel Winch                                                              | Içador                                                                            |
@@ -3219,6 +3317,7 @@
 | Refugee                                                                 | Refugiado                                                                         |
 | Refulgent Beams                                                         | Feixes Refulgentes                                                                |
 | Regenerative Field                                                      | Campo Regenerativo                                                                |
+| Reinforcements                                                          | Reforços                                                                          |
 | Rejuvenate                                                              | Rejuvenescer                                                                      |
 | Rejuvenating                                                            | Rejuvenescedora                                                                   |
 | Rejuvenation                                                            | Revitalização                                                                     |
@@ -3307,6 +3406,7 @@
 | Ritualist                                                               | Ritualista                                                                        |
 | Rival                                                                   | Rival                                                                             |
 | Rivalry                                                                 | Rivalidade                                                                        |
+| River                                                                   | Rio                                                                               |
 | Riyalkin the Red Pen                                                    | "Riyalkin, a Caneta Vermelha"                                                     |
 | Roar                                                                    | Rugido                                                                            |
 | Roar of the Crowd                                                       | Rugido da Multidão                                                                |
@@ -3319,6 +3419,7 @@
 | Roiling Fist                                                            | Punho Fervilhante                                                                 |
 | Roll the Wheel                                                          | Roda a Roda                                                                       |
 | Rolled Damage                                                           | Dano Lançado                                                                      |
+| Rolling                                                                 | Rolante                                                                           |
 | Rondo of Rat                                                            | Rondó de Rato                                                                     |
 | Roots Run Deep                                                          | Raízes Profundas                                                                  |
 | Rose Thorn Lash                                                         | Espinhos de Rosa                                                                  |
@@ -3342,6 +3443,7 @@
 | Royal Retinue                                                           | Comitiva Real                                                                     |
 | Royal Wealth                                                            | Riqueza Real                                                                      |
 | Ruinant                                                                 | Ruinante                                                                          |
+| Ruinous Grasp                                                           | Aperto Ruinoso                                                                    |
 | Ruinous Temptation                                                      | Tentação Ruinosa                                                                  |
 | Rumors                                                                  | Boatos                                                                            |
 | Runaway                                                                 | Fugitivo                                                                          |
@@ -3392,6 +3494,7 @@
 | Saving Throw                                                            | Teste de Resistência                                                              |
 | Saviors                                                                 | Salvadores                                                                        |
 | Savoring Bite                                                           | Mordida Saboreada                                                                 |
+| Saw You Coming                                                          | Vi Você Chegando                                                                  |
 | Scalar Assault                                                          | Ataque Escalar                                                                    |
 | Scaleshatter Burst                                                      | Estouro de Escamas                                                                |
 | Scaletooth                                                              | Dente Escamado                                                                    |
@@ -3428,6 +3531,7 @@
 | Secret Twin                                                             | Gêmeo Secreto                                                                     |
 | Sedating Stinger                                                        | Ferrão Sedativo                                                                   |
 | See Only Me                                                             | Olhos Só Para Mim                                                                 |
+| See Through                                                             | Transparente                                                                      |
 | See Through Your Tricks                                                 | Vejo Através dos Seus Truques                                                     |
 | See Your Enemies Driven Before You                                      | Veja Seus Inimigos Recuarem Perante Ti                                            |
 | Seek and Destroy                                                        | Procurar e Destruir                                                               |
@@ -3474,6 +3578,7 @@
 | Shadow Jump                                                             | Pulo de Sombra                                                                    |
 | Shadow Phasing                                                          | Faseamento de Sombra                                                              |
 | Shadow Skulk                                                            | Esgueirada Sombria                                                                |
+| Shadow Stab                                                             | Estocada Sombria                                                                  |
 | Shadow Step                                                             | Passo Sombrio                                                                     |
 | Shadow Stockade                                                         | Guilhotina de Sombras                                                             |
 | Shadow Veil                                                             | Véu de Sombra                                                                     |
@@ -3490,6 +3595,7 @@
 | Shapeshifter                                                            | Transmorfo                                                                        |
 | Share Head                                                              | Compartilhar Cabeça                                                               |
 | Shared Crafty                                                           | Matreirice Compartilhada                                                          |
+| Shared Ferocity                                                         | Ferocidade Compartilhada                                                          |
 | Shared Glamor                                                           | Glamour Compartilhado                                                             |
 | Shared Momentum                                                         | Aceleração Compartilhada                                                          |
 | Shared Otherworldly Grace                                               | Graça Sobrenatural Partilhada                                                     |
@@ -3538,6 +3644,7 @@
 | Shoot!                                                                  | Atirem!                                                                           |
 | Show Me Who You Are                                                     | Mostre-me Quem És                                                                 |
 | Show Them the Great Fear                                                | Revele o Grande Medo                                                              |
+| Show Them Your Might!                                                   | Mostre a Eles a Sua Força!                                                        |
 | Shower of Blades                                                        | Chuva de Lâminas                                                                  |
 | Shower of Blood                                                         | Chuva de Sangue                                                                   |
 | Showstopper                                                             | Digno de Aplauso                                                                  |
@@ -3584,6 +3691,7 @@
 | Skin Like Castle Walls                                                  | Pele como Muralhas de Castelo                                                     |
 | Skitter                                                                 | Rastejar                                                                          |
 | Skitterling                                                             | Farfalhinho                                                                       |
+| Skull Sigil                                                             | Símbolo da Caveira                                                                |
 | Skulls Abound                                                           | Crânios em Abundância                                                             |
 | sky elf                                                                 | elfo celeste                                                                      |
 | Skyterror                                                               | Terror Alado                                                                      |
@@ -3591,6 +3699,7 @@
 | Slag Spew                                                               | Vômito de Escória                                                                 |
 | Slagged                                                                 | Escoriado                                                                         |
 | Slam Into Dirt                                                          | Jogar no Chão                                                                     |
+| Slashing Leg                                                            | Perna Cortante                                                                    |
 | Slaughter Demon                                                         | Demônio de Matança                                                                |
 | Sleep Grenade                                                           | Granada Sonífera                                                                  |
 | Sleep Spores                                                            | Esporos Soníferos                                                                 |
@@ -3708,6 +3817,7 @@
 | Spend                                                                   | Gastar                                                                            |
 | Spew Death                                                              | Despejar Morte                                                                    |
 | Spew Slide                                                              | Vômito Propulsor                                                                  |
+| Spider Senses                                                           | Sentidos de Aranha                                                                |
 | Spike Trap                                                              | Armadilha de Espinhos                                                             |
 | Spike Trap                                                              | Armadilha de Espinhos                                                             |
 | Spiked Flails                                                           | Maguais Pontiagudos                                                               |
@@ -3762,6 +3872,9 @@
 | Staggering Blow                                                         | Golpe Atordoante                                                                  |
 | Staggering Curse                                                        | Maldição Cambaleante                                                              |
 | Stagnant Wyrmscale Aura                                                 | Aura Estagnada de Escamas Dracônicas                                              |
+| Stained-Glass Brilliance                                                | Brilho de Vitral                                                                  |
+| Stair Ward                                                              | Barreira Mágica da Escada                                                         |
+| Stairs                                                                  | Escadas                                                                           |
 | "Stakros the Engineer, the Machine Mind, the Operator"                  | "Stakros o Engenheiro, a Mente Máquina, o Operador"                               |
 | Stalker’s Afterimage                                                    | Imagem Residual de Predador                                                       |
 | Stalwart Guardian                                                       | Guardião Robusto                                                                  |
@@ -3778,6 +3891,7 @@
 | Star-Engine                                                             | Motor Estelar                                                                     |
 | Starfall                                                                | Chuva de Estrelas                                                                 |
 | Star-Hunter                                                             | Caçadora de Estrelas                                                              |
+| Stargazers                                                              | Observadores de Estrelas                                                          |
 | Starskimmer                                                             | Talhaestrelas                                                                     |
 | Starslayers                                                             | Matadores de Estrelas                                                             |
 | start of the encounter                                                  | começo do encontro                                                                |
@@ -3804,6 +3918,7 @@
 | Stench                                                                  | Fedido                                                                            |
 | Stench of Death                                                         | Fedor da Morte                                                                    |
 | Step and Swap                                                           | Passo Permutante                                                                  |
+| Step of the Mist                                                        | Passo da Névoa                                                                    |
 | Stick and Poke                                                          | Espetar e Cutucar                                                                 |
 | Stick and Robe                                                          | Cajado e Manto                                                                    |
 | Stick To The Plan!                                                      | Siga o plano!                                                                     |
@@ -3884,6 +3999,7 @@
 | Success With A Consequence                                              | Sucesso com Consequência                                                          |
 | Success with Reward                                                     | Sucesso com Recompensa                                                            |
 | Sucker Punch                                                            | Golpe Baixo                                                                       |
+| Sudden Downpour                                                         | Aguaceiro Repentino                                                               |
 | Suffocating                                                             | Sufocando                                                                         |
 | Suffocating Dark                                                        | Escuridão Sufocante                                                               |
 | Suffusing Strike                                                        | Golpe Sufocante                                                                   |
@@ -3922,6 +4038,7 @@
 | Sussurus Codex                                                          | Códice Sussurante                                                                 |
 | Swallowed                                                               | Engolido                                                                          |
 | Swamp                                                                   | Pântano                                                                           |
+| Swamp Fumes                                                             | Vapores do Pântano                                                                |
 | Swamp Gas                                                               | Gás do Pântano                                                                    |
 | Swamp Stink                                                             | Fedor do Pântano                                                                  |
 | Swarm                                                                   | Enxame                                                                            |
@@ -3970,6 +4087,7 @@
 | Tactical Reposition                                                     | Reposicionamento Tático                                                           |
 | Tactical Stance                                                         | Postura Tática                                                                    |
 | Tactician                                                               | Tático                                                                            |
+| Tactics                                                                 | Táticas                                                                           |
 | Tail Bite                                                               | Cauda Dentada                                                                     |
 | Tail Spike                                                              | Ferroar                                                                           |
 | Tail Stinger                                                            | Ferroada de Cauda                                                                 |
@@ -3992,6 +4110,7 @@
 | Targeting Beam                                                          | Feixe de Mira                                                                     |
 | targets                                                                 | alvos                                                                             |
 | Targets of Opportunity                                                  | Alvos de Oportunidade                                                             |
+| Targon Appears                                                          | Targon Aparece                                                                    |
 | Taste                                                                   | Provar                                                                            |
 | Taunted                                                                 | Provocado                                                                         |
 | Taxiarch                                                                | Taxiarca                                                                          |
@@ -4097,6 +4216,7 @@
 | The Throne of A’An                                                      | O Trono de A'An                                                                   |
 | The Voice                                                               | A Voz                                                                             |
 | the voiceless talker                                                    | o falante sem voz                                                                 |
+| The Wall Sees All                                                       | A Parede Tudo Vê                                                                  |
 | the Watchmaker                                                          | o Relojoeiro                                                                      |
 | The Wode                                                                | A Silva                                                                           |
 | The Wode Defends                                                        | A Silva Defende                                                                   |
@@ -4131,6 +4251,7 @@
 | Thorned Armor                                                           | Armadura de Espinhos                                                              |
 | Thorny Scales                                                           | Escamas Espinhosas                                                                |
 | Thought Sending                                                         | Telepática                                                                        |
+| Thread Whip                                                             | Chicote de Fio                                                                    |
 | three                                                                   | três                                                                              |
 | Three Sisters Below                                                     | Três Irmãs do Inferior                                                            |
 | Three-Poison Dart                                                       | Dardo de Três Venenos                                                             |
@@ -4154,7 +4275,9 @@
 | Thyll Hylacae; the Forestal; Apothachron; the Sacrifice                 | Thyll Hylacae; a Florestal; Apothachron; o Sacrifício                             |
 | Tide of Death                                                           | Maré de Morte                                                                     |
 | Tier                                                                    | Grau                                                                              |
+| Tightwire                                                               | Corda Bamba                                                                       |
 | Tile Slide                                                              | Bloco Deslizante                                                                  |
+| Tilted Towers                                                           | Torres Inclinadas                                                                 |
 | Time Bomb                                                               | Bomba Temporizada                                                                 |
 | Time Is Money                                                           | Tempo é Dinheiro                                                                  |
 | Time Loop                                                               | Ciclo Temporal                                                                    |
@@ -4177,6 +4300,7 @@
 | To the Death!                                                           | Até a Morte!                                                                      |
 | To The Stars                                                            | Jornada às Estrelas                                                               |
 | To the Uttermost End                                                    | Até o Fim Absoluto                                                                |
+| Tomb Horror                                                             | Horror Tumular                                                                    |
 | Tomb of Ashrya                                                          | Tumba de Ashrya                                                                   |
 | Tome of Boiling Hate                                                    | Tomo de Ódio Fervente                                                             |
 | Tongue Grab                                                             | Agarrão de Língua                                                                 |
@@ -4218,6 +4342,7 @@
 | Trained Crewmember                                                      | Tripulante Treinado                                                               |
 | Trained Gummy Brick                                                     | Bloco Gosmento Amestrado                                                          |
 | Trained Tracker                                                         | Rastreador Treinado                                                               |
+| Training Grounds                                                        | Campo de Treinamento                                                              |
 | Trait                                                                   | Traço                                                                             |
 | Trample                                                                 | Atropelar                                                                         |
 | Transformed                                                             | Transformado                                                                      |
@@ -4290,6 +4415,7 @@
 | Unbending                                                               | Inflexível                                                                        |
 | Unbinder Boots                                                          | Botas Libertadoras                                                                |
 | Unbound Horrors                                                         | Horrores Desatados                                                                |
+| Uncanny Impression                                                      | Imitação Assombrosa                                                               |
 | Uncanny Mimicry                                                         | Mimetismo Inquietante                                                             |
 | Unchained                                                               | Livre                                                                             |
 | Unconscious                                                             | Inconsciente                                                                      |
@@ -4395,6 +4521,7 @@
 | Vigbordh                                                                | Mesa de Guerra                                                                    |
 | Villain                                                                 | Vilão                                                                             |
 | Villain Action                                                          | Ação de Vilão                                                                     |
+| Vine Horrors                                                            | Horrores de Cipó                                                                  |
 | Vine Lash                                                               | Chicotada de Cipó                                                                 |
 | Vines Everywhere                                                        | Vinhas por Toda Parte                                                             |
 | Violence Will not Aid Thee                                              | A Violência Não vos Ajudará                                                       |
@@ -4440,7 +4567,10 @@
 | Wall of Flesh                                                           | Parede de Carne                                                                   |
 | Wall of Ice                                                             | Parede de Gelo                                                                    |
 | Wall of Roses                                                           | Parede de Rosas                                                                   |
+| Wall Redirect                                                           | Redirecionamento de Parede                                                        |
+| Wall Slam                                                               | Pancada de Parede                                                                 |
 | Walleye                                                                 | Espelhar                                                                          |
+| Wallmaster                                                              | Mestre-Muralha                                                                    |
 | Wanted Dead or Alive                                                    | Procurado Vivo ou Morto                                                           |
 | War                                                                     | Guerra                                                                            |
 | War Doc                                                                 | Médico de Cãobate                                                                 |
@@ -4480,6 +4610,7 @@
 | Water                                                                   | Água                                                                              |
 | Water Glide                                                             | Planador Aquático                                                                 |
 | Water Pit                                                               | Fosso D'Água                                                                      |
+| Water Weird                                                             | Estranheza Aquática                                                               |
 | Water Wing                                                              | Braço d'Água                                                                      |
 | Waterborn                                                               | Renascido nas Águas                                                               |
 | Wave                                                                    | Ondulante                                                                         |
@@ -4495,6 +4626,7 @@
 | We’re In This Together                                                  | Estamos Nisso Juntos                                                              |
 | Weak                                                                    | Fraca                                                                             |
 | Weakened                                                                | Enfraquecido                                                                      |
+| Weakened Floor                                                          | Piso Enfraquecido                                                                 |
 | Weakening Brand                                                         | Marca Enfraquecedora                                                              |
 | Weakening Glare                                                         | Olhar Enfraquecedor                                                               |
 | Wealth                                                                  | Riqueza                                                                           |
@@ -4505,6 +4637,8 @@
 | Web                                                                     | Teia                                                                              |
 | Web of All That’s Come Before                                           | Teia de Tudo que Veio Antes                                                       |
 | Web Vial                                                                | Frasco de Teia                                                                    |
+| Webbing                                                                 | Teias                                                                             |
+| Well                                                                    | Poço                                                                              |
 | Wellness Tonic                                                          | Tônico Rejuvenescedor                                                             |
 | Wellspring of Grace                                                     | Manancial da Graças                                                               |
 | Werebeast                                                               | Homem-Fera                                                                        |
@@ -4568,6 +4702,7 @@
 | Wodenelg                                                                | Alsilvestre                                                                       |
 | Wodewalker                                                              | Pele de Árvore                                                                    |
 | Wolf                                                                    | Lobo                                                                              |
+| Wolf Stream                                                             | Corrente Lupina                                                                   |
 | Wood Wise                                                               | Sábio da Floresta                                                                 |
 | Word of Death Deferred                                                  | Promessa de Morte Adiada                                                          |
 | Word of Fate Denied                                                     | Promessa de Destino Negado                                                        |
