@@ -216,7 +216,7 @@
 | Artisan                                                                 | Artesão                                                                           |
 | Artisan                                                                 | Artesão                                                                           |
 | Ash Clones                                                              | Clones de Cinzas                                                                  |
-| Ashen Cloud                                                             | Núvem de Fumaça                                                                   |
+| Ashen Cloud                                                             | Nuvem de Fumaça                                                                   |
 | Ashen Clouds                                                            | Nuvens Cinzentas                                                                  |
 | Ashen Hoarder                                                           | Acumulador de Corpos                                                              |
 | Ashes to Ashes                                                          | Das Cinzas às Cinzas                                                              |
@@ -345,7 +345,7 @@
 | Binding Curse                                                           | Maldição de Amarras                                                               |
 | Biokinetic Ballista                                                     | Balista Biocinética                                                               |
 | bird                                                                    | pássaro                                                                           |
-| Bite                                                                    | Morder                                                                            |
+| Bite                                                                    | Mordida                                                                           |
 | Bitter Bones                                                            | Ossos Rancorosos                                                                  |
 | Black Ash Dart                                                          | Dardo de Cinza Negra                                                              |
 | Black Ash Eruption                                                      | Erupção de Cinza Negra                                                            |
@@ -1164,7 +1164,7 @@
 | Dusk Mage                                                               | Mago do Crepúsculo                                                                |
 | Duskcaller                                                              | Arauto do Crepúsculo                                                              |
 | Duskfall                                                                | Escurecer                                                                         |
-| Dust Cloud                                                              | Núvem de Poeira                                                                   |
+| Dust Cloud                                                              | Nuvem de Poeira                                                                   |
 | Dust Cloud                                                              | Nuvem de Poeira                                                                   |
 | Dwarf                                                                   | Anão                                                                              |
 | Dwarf                                                                   | Anão                                                                              |
@@ -1993,7 +1993,7 @@
 | I Am Law                                                                | Eu Sou a Lei                                                                      |
 | I am the Weapon                                                         | Eu sou a Arma                                                                     |
 | I Am You                                                                | Sou Você                                                                          |
-| I Can Throw My Blade and So Should You!                                 | "Se Consigo Arremessar Minha Espada, Vocês Também Deveriam!"                      |
+| I Can Throw My Blade and So Should You!                                 | "Se Consigo Arremessar Minha Lâmina, Vocês Também Deveriam!"                      |
 | I Have Just the Book                                                    | Eu Tenho Esse Livro                                                               |
 | I Know How to Talk to These People                                      | Eu Sei Lidar com essa Gente                                                       |
 | I Predicted That                                                        | Eu Previ Isso                                                                     |
@@ -2616,7 +2616,7 @@
 | More… More…                                                             | Mais... Mais...                                                                   |
 | Morning Dew On a Single Leaf Like a Tear from the Sun; Lord Tear        | Orvalho da Manhã Numa Única Folha como uma Lágrima do Sol; Lorde Lágrima          |
 | Morning Light                                                           | Luz da Manhã                                                                      |
-| Morningstar and Javelin                                                 | Chicote de Roldão e Dardos                                                        |
+| Morningstar and Javelin                                                 | Maça-Estrela e Dardo                                                              |
 | Mortal Coil                                                             | Invólucro Mortal                                                                  |
 | Mortar                                                                  | Morteiro                                                                          |
 | Most Pious                                                              | O Mais Devoto                                                                     |
@@ -2966,7 +2966,7 @@
 | Polymath                                                                | Multidisciplinar                                                                  |
 | Poor Compensation                                                       | Baixa Remuneração                                                                 |
 | Portable Ballista                                                       | Balista Portátil                                                                  |
-| Portable Cloud                                                          | Núvem Portátil                                                                    |
+| Portable Cloud                                                          | Nuvem Portátil                                                                    |
 | Portal to the Firing Line                                               | Portal para a Linha de Frente                                                     |
 | Portal to the Mantle                                                    | Portal para o Manto                                                               |
 | Portal to the Sky                                                       | Portal para o Céu                                                                 |
@@ -3744,7 +3744,7 @@
 | Spring’s Rebirth                                                        | Renascimento Primaveril                                                           |
 | Spring’s Rebirth                                                        | Renascimento Primaveril                                                           |
 | Sprint                                                                  | Correria                                                                          |
-| Sputter                                                                 | Concretar                                                                         |
+| Sputter                                                                 | Espirrar                                                                          |
 | Spy Faction                                                             | Facção de Espionagem                                                              |
 | Spy Ring                                                                | Anel de Espião                                                                    |
 | Spyglass                                                                | Luneta                                                                            |
