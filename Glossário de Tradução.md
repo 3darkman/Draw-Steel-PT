@@ -27,7 +27,7 @@
 | A Step Ahead                                                            | Um Passo à Frente                                                                 |
 | A Subtle Relocation                                                     | Uma Realocação Súbita                                                             |
 | Ability                                                                 | Habilidade                                                                        |
-| Ability Roll                                                            | Lançamento de Habilidade                                                          |
+| Ability Roll                                                            | Rolagem de Habilidade                                                             |
 | Abjurer’s Bastion                                                       | Bastião do Abjurador                                                              |
 | Above It All                                                            | Acima de Tudo                                                                     |
 | Absence of All Light                                                    | Ausência de Luz                                                                   |
@@ -2871,7 +2871,7 @@
 | Operation Tactical Swarm                                                | Operação Tropel Tático                                                            |
 | Operator                                                                | Operador                                                                          |
 | Opportunity Attack                                                      | Ataque de Oportunidade                                                            |
-| Opposed Power Roll                                                      | Lançamento Oposto                                                                 |
+| Opposed Power Roll                                                      | Rolagem Oposta                                                                    |
 | Optic Blast                                                             | Explosão Ótica                                                                    |
 | Optical Collusion                                                       | Colusão Ótica                                                                     |
 | Optical Flare                                                           | Fulgor Ótico                                                                      |
@@ -3076,7 +3076,7 @@
 | Power Chord                                                             | Acorde Poderoso                                                                   |
 | Power Chord                                                             | Acorde Poderoso                                                                   |
 | Power Player                                                            | Diplomacia Muscular                                                               |
-| Power Roll                                                              | Lançamento de Poder                                                               |
+| Power Roll                                                              | Rolagem de Poder                                                                  |
 | Power Wing Buffet                                                       | Bofetada de Asas Poderosas                                                        |
 | Practical Magic                                                         | Magia Prática                                                                     |
 | Praetorian Buzzing                                                      | Zumbido de Zangão                                                                 |
@@ -3142,7 +3142,7 @@
 | Project Event                                                           | Evento de Projeto                                                                 |
 | Project Goal                                                            | Objetivo de Projeto                                                               |
 | Project Point                                                           | Ponto de Projeto                                                                  |
-| Project Roll                                                            | Lançamento de Projeto                                                             |
+| Project Roll                                                            | Rolagem de Projeto                                                                |
 | Project Source                                                          | Origem do Projeto                                                                 |
 | Projectile                                                              | Projétil                                                                          |
 | Promising Apprentice                                                    | Aprendiz Promissor                                                                |
@@ -3418,7 +3418,7 @@
 | Rogue Wave                                                              | Chama-Onda                                                                        |
 | Roiling Fist                                                            | Punho Fervilhante                                                                 |
 | Roll the Wheel                                                          | Roda a Roda                                                                       |
-| Rolled Damage                                                           | Dano Lançado                                                                      |
+| Rolled Damage                                                           | Dano Rolado                                                                       |
 | Rolling                                                                 | Rolante                                                                           |
 | Rondo of Rat                                                            | Rondó de Rato                                                                     |
 | Roots Run Deep                                                          | Raízes Profundas                                                                  |

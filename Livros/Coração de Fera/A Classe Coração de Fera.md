@@ -108,7 +108,7 @@ Sempre que o basilisco dá um golpe contra uma criatura durante um rompante, o a
 
 #### Quebrarochas 
 
-Sempre que você causa dano lançado a uma criatura empedrada enquanto o basilisco está em rompante, você causa dano adicional igual ao dobro do seu valor de Músculo.
+Sempre que você causa dano rolado a uma criatura empedrada enquanto o basilisco está em rompante, você causa dano adicional igual ao dobro do seu valor de Músculo.
 
 ### Recurso de Progressão de Basilisco de Nível 10
 
@@ -264,7 +264,7 @@ Sempre que o deinonico dá um golpe contra uma criatura durante um rompante, a c
 
 #### Saciar Sede de Sangue 
 
-Sempre que você usa uma habilidade que cause dano lançado a uma criatura sangrando enquanto o deinonico está em rompante, você ganha 2 impulsos.
+Sempre que você usa uma habilidade que cause dano rolado a uma criatura sangrando enquanto o deinonico está em rompante, você ganha 2 impulsos.
 
 ### Recurso de Progressão de Deinonico de Nível 10
 
@@ -681,9 +681,9 @@ ___
 | **Área, Companheiro, Golpe, Arma, Corpo-a-corpo,** |           **Ação Principal** |
 | -------------------------------------------------- | ---------------------------: |
 | **📏 1 Explosão**                                  | **🎯 Cada criatura na área** |
-**Efeito:** Seu companheiro se move diretamente até um número de quadrados igual ao valor de Intuição dele na direção do inimigo mais próximo do qual ele tem conhecimento, evitando terreno danoso e terminando esse movimento quando fica adjacente ao inimigo. Seu companheiro então faz o seguinte lançamento de poder:
+**Efeito:** Seu companheiro se move diretamente até um número de quadrados igual ao valor de Intuição dele na direção do inimigo mais próximo do qual ele tem conhecimento, evitando terreno danoso e terminando esse movimento quando fica adjacente ao inimigo. Seu companheiro então faz a seguinte rolagem de poder:
 
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 1 + M de dano
 - **12-16:** 3 + M de dano
@@ -726,11 +726,11 @@ Seu companheiro não gasta Brabeza para ativar habilidades. Em vez disso, quando
 
 | Brabeza       | Efeito                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 8             | Ao fim de cada um dos seus turnos, seu companheiro deve usar a habilidade Golpe Feroz dele com uma manobra livre. Você não pode voluntariamente diminuir o resultado desse lançamento de poder para um Grau inferior. Para cada aliado que sofra dano dessa maneira, você ganha 2 impulsos, que você pode gastar nesse golpe.                                                                                                                                                                                              |
+| 8             | Ao fim de cada um dos seus turnos, seu companheiro deve usar a habilidade Golpe Feroz dele com uma manobra livre. Você não pode voluntariamente diminuir o resultado dessa rolagem de poder para um Grau inferior. Para cada aliado que sofra dano dessa maneira, você ganha 2 impulsos, que você pode gastar nesse golpe.                                                                                                                                                                                              |
 | 12            | Seu companheiro tem imunidade a dano igual ao valor de Intuição dele.                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | 16 (Nível 4)  | Quando seu companheiro usa a habilidade Golpe Feroz dele, ele causa dano adicional igual ao valor de Intuição dele a cada alvo. Você ganha 1 impulso adicional para aliado que sofra dano dessa maneira.                                                                                                                                                                                                                                                                                                                   |
 | 20 (Nível 7)  | Com uma manobra livre, seu companheiro pode aumentar o tamanho dele até tamanho 2, ou aumentar o tamanho dele em 1 se o tamanho original dele já era 2 ou maior. Esse aumento de tamanho dura até o rompante do seu companheiro terminar ou até ele usar uma manobra livre para terminá-lo. Enquanto o tamanho do seu companheiro está aumentado, ele ganha +2 de bônus de velocidade e estabilidade, as potências das habilidades dele aumentam em 1 e o tamanho da explosão da habilidade Golpe Feroz dele aumenta em 1. |
-| 24 (Nível 10) | Quando seu companheiro aumenta de tamanho, ele pode aumentá-lo até tamanho 3, ou aumentar o tamanho dele em 1 se o tamanho original dele já era 3 ou maior. Sempre que ele faz um lançamento de poder enquanto o tamanho dele está aumentado dessa maneira, ele pode lançar 3d10 e descartar o dado de menor valor.                                                                                                                                                                                                        |
+| 24 (Nível 10) | Quando seu companheiro aumenta de tamanho, ele pode aumentá-lo até tamanho 3, ou aumentar o tamanho dele em 1 se o tamanho original dele já era 3 ou maior. Sempre que ele faz uma rolagem de poder enquanto o tamanho dele está aumentado dessa maneira, ele pode rolar 3d10 e descartar o dado de menor valor.                                                                                                                                                                                                        |
 
 ### Manobra de Natureza Selvagem
 
@@ -885,7 +885,7 @@ ___
 | **📏 Corpo-a-corpo 1**                                 | **🎯 Uma criatura ou objeto** |
 **Efeito:** Se você e um aliado disposto estão em pé no chão dentro de 10 quadrados de distância um do outro, vocês podem teleportar para trocar de lugar. Se você o fizer, você ganha vantagem nessa habilidade.
 
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 3 + I de dano
 - **12-16:** 5 + I de dano
@@ -898,7 +898,7 @@ ___
 | **Coração de Fera, Corpo-a-corpo, À Distância, Golpe, Arma** |            **Ação Principal** |
 | ------------------------------------------------------------ | ----------------------------: |
 | **📏 Corpo-a-corpo 1 ou À Distância 5**                      | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 2 + M de dano
 - **12-16:** 3 + M de dano
@@ -913,7 +913,7 @@ ___
 | **Coração de Fera, À Distância, Golpe, Arma** |  **Ação Principal** |
 | --------------------------------------------- | ------------------: |
 | **📏 À Distância 5**                          | **🎯 Uma criatura** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 2 + I de dano
 - **12-16:** 4 + I de dano
@@ -928,13 +928,13 @@ ___
 | **Coração de Fera, Magia, Corpo-a-corpo, À Distância, Golpe, Arma** |            **Ação Principal** |
 | ------------------------------------------------------------------- | ----------------------------: |
 | **📏 Corpo-a-corpo 1 ou À Distância 5**                             | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 2 + M de dano de fogo, frio, elétrico ou sônico
 - **12-16:** 4 + M de dano de fogo, frio, elétrico ou sônico
 - **17+:** 6 + M de dano de fogo, frio, elétrico ou sônico
 
-**Efeito:** Você pode gastar 1 impulso sem ganhar benefícios dele. Se o fizer, seu companheiro pode usar essa habilidade com uma reação livre, tendo como alvo uma criatura ou objeto diferente mas usando o mesmo lançamento de poder. Ele não causa esse efeito.
+**Efeito:** Você pode gastar 1 impulso sem ganhar benefícios dele. Se o fizer, seu companheiro pode usar essa habilidade com uma reação livre, tendo como alvo uma criatura ou objeto diferente mas usando a mesma rolagem de poder. Ele não causa esse efeito.
 ___
 #### Habilidades Heroicas
 
@@ -950,7 +950,7 @@ ___
 | **Área, Companheiro, Magia** |              **Ação Principal** |
 | ---------------------------- | ------------------------------: |
 | **📏 2 Explosão**               | **🎯 Cada inimigo na área** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 3 de dano sônico; empurrar 1; P < FRACA provocado (até resistir) 
 - **12-16:** 5 de dano sônico; empurrar 2; P < MÉDIA provocado (até resistir) 
@@ -965,7 +965,7 @@ ___
 | **Companheiro, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1**                      | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 5 + M de dano; deslizar 1; I < FRACA enfraquecido (até resistir) 
 - **12-16:** 8 + M de dano; deslizar 2; I < MÉDIA enfraquecido (até resistir) 
@@ -980,7 +980,7 @@ ___
 | **Companheiro, Magia, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | -------------------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1**                             | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 4 + M de dano; seu companheiro pode gastar uma recuperação.
 - **12-16:** 7 + M de dano; você e seu companheiro podem cada um gastar uma recuperação.
@@ -993,7 +993,7 @@ ___
 | **Companheiro, Corpo-a-corpo, Golpe, Arma** |            **Ação Principal** |
 | ------------------------------------------- | ----------------------------: |
 | **📏 Corpo-a-corpo 1**                      | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 5 + M de dano; empurrar 2
 - **12-16:** 8 + M de dano; empurrar 4
@@ -1021,7 +1021,7 @@ ___
 | **Coração de Fera, Corpo-a-corpo, À Distância, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1 ou À Distância 5**                      | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 8 + M de dano
 - **12-16:** 12 + M de dano
@@ -1036,7 +1036,7 @@ ___
 | **Área, Coração de Fera, Arma** |          **Ação Principal** |
 | ------------------------------- | --------------------------: |
 | **📏 3 Cubo dentro de 5**       | **🎯 Cada inimigo na área** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 3 de dano de fogo
 - **12-16:** 5 de dano de fogo
@@ -1051,7 +1051,7 @@ ___
 | **Coração de Fera, Investida, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ---------------------------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1**                                     | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 8 + M de dano; M < FRACA agarrado
 - **12-16:** 12 + M de dano; M < MÉDIA agarrado
@@ -1119,15 +1119,15 @@ ___
 | **Companheiro, Magia, Corpo-a-corpo, Golpe, Arma** |            **Ação Principal** |
 | -------------------------------------------------- | ----------------------------: |
 | **📏 Corpo-a-corpo 1**                             | **🎯 Uma criatura ou objeto** |
-**Efeito:** Seu companheiro pode se teleportar até 5 quadrados antes e depois do lançamento de poder. Em vez de agarrar uma criatura alvo, o companheiro pode pegar um objeto alvo que seja menor que ele. Você pode escolher não causar dano com essa habilidade.
+**Efeito:** Seu companheiro pode se teleportar até 5 quadrados antes e depois da rolagem de poder. Em vez de agarrar uma criatura alvo, o companheiro pode pegar um objeto alvo que seja menor que ele. Você pode escolher não causar dano com essa habilidade.
 
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 6 + M de dano; M < FRACA agarrado
 - **12-16:** 8 + M de dano; M < MÉDIA agarrado
 - **17+:** 12 + M de dano; M < FORTE agarrado
 
-**Efeito:** Depois do lançamento de poder, seu companheiro pode teleportar com a criatura ou objeto alvo agarrado, desde que o alvo caiba na localização de destino. Você escolhe para quais quadrados adjacentes ao seu companheiro a criatura ou objeto alvo é teleportada.
+**Efeito:** Depois da rolagem de poder, seu companheiro pode teleportar com a criatura ou objeto alvo agarrado, desde que o alvo caiba na localização de destino. Você escolhe para quais quadrados adjacentes ao seu companheiro a criatura ou objeto alvo é teleportada.
 ___
 ___
 ##### Chompchomp (5 de Ferocidade)
@@ -1138,7 +1138,7 @@ ___
 | **📏 Corpo-a-corpo 1**                      | **🎯 Uma criatura** |
 **Especial:** Essa habilidade só pode ter como alvo uma criatura agarrada que seja do tamanho do seu companheiro ou menor.
 
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 6 + M de dano; M < FRACA o alvo é engolido
 - **12-16:** 10 + M de dano; M < MÉDIA o alvo é engolido
@@ -1159,9 +1159,9 @@ ___
 | ---------------------------- | --------------------------: |
 | **📏 2 Explosão**            | **🎯 Cada inimigo na área** |
 **Especial:** Essa habilidade só tem como alvo inimigos com linha de efeito para o companheiro.
-**Efeito:** Seu companheiro se ajusta até um número de quadrados igual ao valor de Intuição dele. Durante esse movimento, ele está invisível. Então ele faz um lançamento de poder:
+**Efeito:** Seu companheiro se ajusta até um número de quadrados igual ao valor de Intuição dele. Durante esse movimento, ele está invisível. Então ele faz uma rolagem de poder:
 
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 4 de dano; P < FRACA assustado (até resistir) 
 - **12-16:** 6 de dano; P < MÉDIA assustado (até resistir) 
@@ -1174,7 +1174,7 @@ ___
 | **Investida, Companheiro, Corpo-a-corpo, Golpe, Arma** |            **Ação Principal** |
 | ------------------------------------------------------ | ----------------------------: |
 | **📏 Corpo-a-corpo 1**                                 | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 5 + M de dano
 - **12-16:** 8 + M de dano
@@ -1192,13 +1192,13 @@ ___
 | **Investida, Companheiro, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**                                 | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 3 + M de dano; empurrar 2; M < FRACA derrubado
 - **12-16:** 5 + M de dano; empurrar 3; M < MÉDIA derrubado
 - **17+:** 8 + M de dano; empurrar 4; M < FORTE derrubado
 
-**Efeito:** Se o alvo é movido forçadamente ao menos 1 quadrado, um inimigo adjacente ao alvo no fim desse movimento forçado se torna alvo do lançamento de poder dessa habilidade. Ele não causa esse efeito.
+**Efeito:** Se o alvo é movido forçadamente ao menos 1 quadrado, um inimigo adjacente ao alvo no fim desse movimento forçado se torna alvo da rolagem de poder dessa habilidade. Ele não causa esse efeito.
 ___
 ___
 ##### Um Rugido e Voltamos à Luta (5 de Ferocidade)
@@ -1219,7 +1219,7 @@ ___
 | **Companheiro, Magia, Corpo-a-corpo, Golpe, Arma** | **Ação Principal** |
 |---------------------------------------------|----------------:|
 | **📏 Corpo-a-corpo 2**                              | **🎯 Uma criatura** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 6 + I de dano de fogo ou elétrico; M < FRACA derrubado
 - **12-16:** 9 + I de dano de fogo ou elétrico; M < MÉDIA derrubado
@@ -1234,7 +1234,7 @@ ___
 | **Área, Companheiro, Magia** |          **Ação Principal** |
 | ---------------------------- | --------------------------: |
 | **📏 3 Cubo dentro de 5**    | **🎯 Cada inimigo na área** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 6 de dano sônico ou frio; deslizar 1
 - **12-16:** 9 de dano sônico ou frio; deslizar 2
@@ -1262,9 +1262,9 @@ ___
 | **📏 À Distância 10**                   | **🎯 Uma criatura** |
 **Gatilho:** Seu companheiro usa uma habilidade que reduza o alvo a 0 de Vigor.
 
-**Efeito:** O alvo morre. Você se teleporta ao espaço do alvo, se ajusta até um número de quadrados igual ao seu valor de Músculo, e pode então dar um golpe simples corpo-a-corpo. Você então faz o seguinte lançamento de poder, tendo como alvo cada inimigo dentro de quadrados do alvo:
+**Efeito:** O alvo morre. Você se teleporta ao espaço do alvo, se ajusta até um número de quadrados igual ao seu valor de Músculo, e pode então dar um golpe simples corpo-a-corpo. Você então faz a seguinte rolagem de poder, tendo como alvo cada inimigo dentro de quadrados do alvo:
 
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** P < FRACA assustado (até resistir) 
 - **12-16:** 4 de dano psíquico; P < MÉDIA assustado (até resistir) 
@@ -1277,13 +1277,13 @@ ___
 | **Coração de Fera, Corpo-a-corpo, Golpe** |  **Ação Principal** |
 | ----------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1**                    | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 13 + M de dano; P < FRACA atordoado (até resistir) 
 - **12-16:** 19 + M de dano; P < MÉDIA atordoado (até resistir) 
 - **17+:** 25 + M de dano; P < FORTE atordoado (até resistir) 
 
-**Efeito:** Você fica sangrando (até resistir). Até o fim do seu próximo turno, seu companheiro ganha vantagem em lançamentos de poder.
+**Efeito:** Você fica sangrando (até resistir). Até o fim do seu próximo turno, seu companheiro ganha vantagem em rolagens de poder.
 ___
 ___
 #### Mandíbulas Mortais (7 de Ferocidade)
@@ -1292,7 +1292,7 @@ ___
 | **Coração de Fera, Magia, Corpo-a-corpo, À Distância** |  **Ação Principal** |
 | ------------------------------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1 ou À Distância 5**                | **🎯 Uma criatura** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 7 + I de dano; P < FRACA enfraquecido (até resistir) 
 - **12-16:** 10 + I de dano; P < MÉDIA enfraquecido (até resistir) 
@@ -1307,7 +1307,7 @@ ___
 | **Coração de Fera, Corpo-a-corpo, À Distância, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1 ou À Distância 5**                      | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 9 + M de dano
 - **12-16:** 14 + M de dano
@@ -1377,7 +1377,7 @@ ___
 | **Coração de Fera, À Distância, Golpe, Arma** |               **Ação Principal** |
 |----------------------------------------|------------------------------:|
 | **📏 À Distância 15**                       | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 12 + I de dano
 - **12-16:** 18 + I de dano
@@ -1392,7 +1392,7 @@ ___
 | **Coração de Fera, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ----------------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1**                          | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 10 + M de dano; M < FRACA agarrado e derrubado
 - **12-16:** 15 + M de dano; M < MÉDIA agarrado e derrubado
@@ -1407,7 +1407,7 @@ ___
 | **Coração de Fera, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ----------------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1**                          | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 10 + M de dano; empurrar 4 vertical; derrubado
 - **12-16:** 15 + M de dano; empurrar 6 vertical; derrubado
@@ -1422,7 +1422,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** | **Ação Principal** |
 |---------------------------|----------------:|
 | **📏 Corpo-a-corpo 1**            | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 11 + M de dano; M < FRACA sangrando (até resistir) 
 - **12-16:** 17 + M de dano; M < MÉDIA sangrando (até resistir) 
@@ -1456,7 +1456,7 @@ ___
 | **Investida, Companheiro, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**                                 | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 11 + M de dano; provocado (até resistir) ; M < FRACA derrubado
 - **12-16:** 16 + M de dano; provocado (até resistir) ; M < MÉDIA derrubado
@@ -1471,9 +1471,9 @@ ___
 | **Companheiro, Magia, À Distância** |        **Manobra** |
 |------------------------------|--------------------:|
 | **📏 À Distância 5**              | **🎯 Uma criatura** |
-**Efeito:** Na primeira vez que o alvo usa uma ação de movimento, ação principal, manobra ou reação antes do início do seu próximo turno, seu companheiro faz o seguinte lançamento de poder antes do alvo agir. Se o alvo não agir antes do início do seu próximo turno, ele fica assustado pelo seu companheiro (até resistir) .
+**Efeito:** Na primeira vez que o alvo usa uma ação de movimento, ação principal, manobra ou reação antes do início do seu próximo turno, seu companheiro faz a seguinte rolagem de poder antes do alvo agir. Se o alvo não agir antes do início do seu próximo turno, ele fica assustado pelo seu companheiro (até resistir) .
 
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 9 + I de dano psíquico; I < FRACA enfraquecido (até resistir) 
 - **12-16:** 13 + I de dano psíquico; I < MÉDIA enfraquecido (até resistir) 
@@ -1489,7 +1489,7 @@ ___
 | **Companheiro, Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 2**                      | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 10 + M de dano; A < FRACA sangrando (até resistir) 
 - **12-16:** 15 + M de dano; A < MÉDIA sangrando (até resistir) 
@@ -1525,15 +1525,15 @@ ___
 | **Companheiro, Magia, Corpo-a-corpo, Golpe** | **Ação Principal** |
 | -------------------------------------------- | -----------------: |
 | **📏 Personagem**                            |  **🎯 Personagem** |
-**Efeito:** Seu companheiro se ajusta até a velocidade dele e faz um lançamento de poder que inclui como alvo cada inimigo do qual ele ficou adjacente durante esse ajuste. Se o seu inimigo tem como alvo dessa habilidade só um inimigo, o lançamento de poder ganha vantagem.
+**Efeito:** Seu companheiro se ajusta até a velocidade dele e faz uma rolagem de poder que inclui como alvo cada inimigo do qual ele ficou adjacente durante esse ajuste. Se o seu inimigo tem como alvo dessa habilidade só um inimigo, a rolagem de poder ganha vantagem.
 
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 9 de dano sônico; M < FRACA derrubado
 - **12-16:** 13 de dano sônico; M < MÉDIA derrubado
 - **17+:** 18 de dano sônico; M < FORTE derrubado
 
-**Gastar 2 de Ferocidade:** Você pode mover-se até a sua velocidade. O lançamento de poder também inclui como alvo cada inimigo do qual você ficou adjacente durante esse movimento.
+**Gastar 2 de Ferocidade:** Você pode mover-se até a sua velocidade. A rolagem de poder também inclui como alvo cada inimigo do qual você ficou adjacente durante esse movimento.
 ___
 ### Habilidade de Faísca de Nível 6
 
@@ -1559,7 +1559,7 @@ ___
 | **Área, Companheiro, Magia** |          **Ação Principal** |
 | ---------------------------- | --------------------------: |
 | **📏 5 Cubo dentro de 1**    | **🎯 Cada inimigo na área** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 5 de dano frio; I < FRACA imobilizado (até resistir) 
 - **12-16:** 7 de dano frio; I < MÉDIA imobilizado (até resistir) 
@@ -1629,7 +1629,7 @@ ___
 | **Coração de Fera, Magia, Corpo-a-corpo, À Distância, Golpe, Arma** | **Ação Principal** |
 |------------------------------------------------------|----------------:|
 | **📏 Corpo-a-corpo 1 ou À Distância 5**                           | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 12 + M de dano
 - **12-16:** 18 + M de dano
@@ -1644,13 +1644,13 @@ ___
 | **Coração de Fera, Corpo-a-corpo, À Distância, Golpe, Arma** | **Ação Principal** |
 |-----------------------------------------------|----------------:|
 | **📏 Corpo-a-corpo 1 ou À Distância 5**                    | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 5 + M de dano
 - **12-16:** 15 + M de dano
 - **17+:** 25 + M de dano
 
-**Efeito:** Seu companheiro pode usar essa habilidade contra um alvo adjacente, fazendo o próprio lançamento de poder. Ambos lançamentos de poder ganham vantagem se qualquer um de vocês está sangrando, morrendo ou ofegante, e o seu lançamento de poder tem vantagem dupla caso seu companheiro esteja morto ou incapaz de agir por outro motivo.
+**Efeito:** Seu companheiro pode usar essa habilidade contra um alvo adjacente, fazendo a própria rolagem de poder. Ambas rolagens de poder ganham vantagem se qualquer um de vocês está sangrando, morrendo ou ofegante, e a sua rolagem de poder tem vantagem dupla caso seu companheiro esteja morto ou incapaz de agir por outro motivo.
 ___
 ___
 #### Parceria (11 de Ferocidade)
@@ -1668,13 +1668,13 @@ ___
 | **Área, Coração de Fera, Magia** |              **Ação Principal** |
 | -------------------------------- | ------------------------------: |
 | **📏 2 Explosão**                | **🎯 Cada inimigo na área** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 10 de dano de fogo, frio, elétrico ou sônico
 - **12-16:** 18 de dano de fogo, frio, elétrico ou sônico
 - **17+:** 26 de dano de fogo, frio, elétrico ou sônico
 
-**Gastar 2+ de Ferocidade:** Você pode gastar até 6 de Ferocidade. Para cada 2 de Ferocidade gastos, o tamanho da Explosão aumenta em 1, você ganha +2 de bônus para o lançamento de poder, e você sofre 5 de dano que não podem ser reduzidos de nenhuma maneira. Você pode escolher quanta Ferocidade que gastar depois de fazer o lançamento de poder.
+**Gastar 2+ de Ferocidade:** Você pode gastar até 6 de Ferocidade. Para cada 2 de Ferocidade gastos, o tamanho da Explosão aumenta em 1, você ganha +2 de bônus para a rolagem de poder, e você sofre 5 de dano que não podem ser reduzidos de nenhuma maneira. Você pode escolher quanta Ferocidade que gastar depois de fazer a rolagem de poder.
 ___
 ## Recursos de Nível 9
 
@@ -1698,7 +1698,7 @@ ___
 | **Área, Companheiro, Magia** |          **Ação Principal** |
 | ---------------------------- | --------------------------: |
 | **📏 3 Explosão**            | **🎯 Cada inimigo na área** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 5 de dano sônico; I < FRACA assustado (até resistir) 
 - **12-16:** 10 de dano sônico; I < MÉDIA assustado (até resistir) 
@@ -1714,7 +1714,7 @@ ___
 | **Investida, Companheiro, Corpo-a-corpo, Golpe, Arma** | **Ação Principal** |
 | ------------------------------------------------------ | -----------------: |
 | **📏 Corpo-a-corpo 1**                                 |  **🎯 Um inimigo** |
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 11 + M de dano; P < FRACA provocado (até resistir) 
 - **12-16:** 17 + M de dano; P < MÉDIA provocado (até resistir) 
@@ -1734,7 +1734,7 @@ ___
 | **📏 Corpo-a-corpo 1**                              | **🎯 Uma criatura** |
 **Efeito:** Seu companheiro se teleporta até a velocidade dele.
 
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 13 + I de dano psíquico; P < FRACA assustado (até resistir) 
 - **12-16:** 20 + I de dano psíquico; P < MÉDIA assustado (até resistir) 
@@ -1765,7 +1765,7 @@ ___
 | **📏 5 Explosão**            |    **🎯 Especial** |
 **Especial:** Essa habilidade tem como alvo apenas criaturas que você escolhe dentro da distância.
 
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** P < FRACA o alvo fica frenético
 - **12-16:** P < MÉDIA o alvo fica frenético
@@ -1782,7 +1782,7 @@ ___
 | **Área, Investida, Companheiro** |   **Ação Principal** |
 | -------------------------------- | -------------------: |
 | **📏 2 Explosão**                | **🎯 Cada criatura** |
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 9 de dano; deslizar 2 vertical; M < FRACA derrubado
 - **12-16:** 13 de dano; deslizar 4 vertical; M < MÉDIA derrubado
@@ -1802,9 +1802,9 @@ ___
 | **📏 Personagem**            | **🎯 Personagem** |
 **Gatilho:** Depois de sofrer dano, seu companheiro está morto ou morrendo.
 
-**Efeito:** Seu companheiro faz um lançamento de poder, que tem como alvo cada inimigo em uma 5 Explosão.
+**Efeito:** Seu companheiro faz uma rolagem de poder, que tem como alvo cada inimigo em uma 5 Explosão.
 
-**Lançamento de Poder + Intuição:**
+**Rolagem de Poder + Intuição:**
 
 - **≤11:** 20 de dano de fogo, frio, elétrico ou sônico
 - **12-16:** 25 de dano de fogo, frio, elétrico ou sônico
@@ -1821,9 +1821,9 @@ ___
 | **📏 5 Cubo dentro de 20**    | **🎯 Cada inimigo na área** |
 **Efeito:** Seu companheiro invoca um bando de criaturas fantasmagóricas que se parecem com ele, enchendo a área. O bando pode aparecer em e se mover através de criaturas, objetos e terreno. Após invocado, o bando se move em linha reta na direção do seu companheiro até estar centralizado no espaço dele, então continua se movendo em linha reta até estar até 20 quadrados de distância.
 
-Cada inimigo dentro da área do bando durante esse movimento é alvo por uma vez do lançamento de poder do seu companheiro. Se uma criatura é morta por essa habilidade, o corpo dela é arrastado para Quintessência, para ser devorado com calma.
+Cada inimigo dentro da área do bando durante esse movimento é alvo por uma vez da rolagem de poder do seu companheiro. Se uma criatura é morta por essa habilidade, o corpo dela é arrastado para Quintessência, para ser devorado com calma.
 
-**Lançamento de Poder + Músculo:**
+**Rolagem de Poder + Músculo:**
 
 - **≤11:** 9 de dano
 - **12-16:** 13 de dano

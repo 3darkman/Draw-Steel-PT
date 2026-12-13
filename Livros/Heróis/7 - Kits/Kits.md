@@ -93,12 +93,12 @@ O bônus de velocidade do seu kit é adicionado a sua velocidade.
 O bônus de estabilidade do seu kit é adicionado a sua estabilidade.
 #### Bônus de Dano
 
-Kits podem conceder bônus ao dano com habilidades de arma, tanto corpo-a-corpo quanto à distância. Se um kit tem bônus de dano corpo-a-corpo, esse bônus é adicionado ao dano lançado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "Corpo-a-corpo". O bônus de dano à distância de um kit é adicionado ao dano lançado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "À Distância".
+Kits podem conceder bônus ao dano com habilidades de arma, tanto corpo-a-corpo quanto à distância. Se um kit tem bônus de dano corpo-a-corpo, esse bônus é adicionado ao dano rolado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "Corpo-a-corpo". O bônus de dano à distância de um kit é adicionado ao dano rolado de qualquer habilidade causadora de dano que tenha ambas as palavras-chaves "Arma" e "À Distância".
 ##### Bônus Em Cada Grau
 
-Bônus de dano dos kits aumentam com base no Grau do lançamento de poder de uma habilidade de arma, e são expressos como “+X/+Y/+Z”. O bônus X é adicionado ao Grau 1, o  bônus Y é adicionado ao Grau 2 e o bônus Z é adicionado ao Grau 3.
+Bônus de dano dos kits aumentam com base no Grau da rolagem de poder de uma habilidade de arma, e são expressos como “+X/+Y/+Z”. O bônus X é adicionado ao Grau 1, o  bônus Y é adicionado ao Grau 2 e o bônus Z é adicionado ao Grau 3.
 
-Por exemplo, o kit de Armadura Brilhante tem bônus de dano corpo-a-corpo +2/+2/+2, aumentando o dano de habilidades de arma corpo-a-corpo em cada Grau. O kit Atirador de Elite tem bônus de dano à distância de +0/+0/+4, não fazendo efeito nos Graus 1 e 2 de um lançamento de habilidade, mas aumentando o dano de habilidades de arma à distância em +4 quando obtém Grau 3.
+Por exemplo, o kit de Armadura Brilhante tem bônus de dano corpo-a-corpo +2/+2/+2, aumentando o dano de habilidades de arma corpo-a-corpo em cada Grau. O kit Atirador de Elite tem bônus de dano à distância de +0/+0/+4, não fazendo efeito nos Graus 1 e 2 de uma rolagem de habilidade, mas aumentando o dano de habilidades de arma à distância em +4 quando obtém Grau 3.
 #### Bônus de Distância
 
 O bônus de distância corpo-a-corpo de um kit aumenta a distância de habilidades com as palavras-chaves "Corpo-a-corpo" e "Arma". O bônus de distância à distância de um kit aumenta a distância de habilidades com as palavras-chaves "À Distância" e "Arma".
@@ -141,13 +141,13 @@ ___
 | **Magia, À Distância, Golpe, Arma** |                Ação Principal |
 | ----------------------------------- | ----------------------------: |
 | **📏 À Distância 15**               | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Agilidade, Razão, Intuição ou Presença:**
+**Rolagem de Poder + Agilidade, Razão, Intuição ou Presença:**
 
 - **≤11:** 5 + A, R, I  ou P de dano de fogo
 - **12-16:** 7 + A, R, I  ou P de dano de fogo
 - **17+:** 10 + A, R, I  ou P de dano de fogo
 
-**Efeito**: Uma criatura ou objeto da sua escolha dentro de 2 quadrados de distância do alvo sofre dano de fogo igual ao valor de característica usado para o lançamento de poder dessa habilidade.
+**Efeito**: Uma criatura ou objeto da sua escolha dentro de 2 quadrados de distância do alvo sofre dano de fogo igual ao valor de característica usado para a rolagem de poder dessa habilidade.
 ___
 
 #### Mentalista
@@ -168,7 +168,7 @@ ___
 | **Corpo-a-corpo, Psiônica, Golpe, Arma ** |  **Ação Principal** |
 | ----------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1**                    | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo, Razão, Intuição ou Presença:**
+**Rolagem de Poder + Músculo, Razão, Intuição ou Presença:**
 
 - **≤11:** 5 + M, R, I  ou P de dano
 - **12-16:** 8 + M, R, I  ou P de dano
@@ -196,7 +196,7 @@ ___
 | **Corpo-a-corpo, À Distância, Golpe, Arma** | **Ação Principal** |
 | ------------------------------------------- | -----------------: |
 | **📏 Corpo-a-corpo 1 ou À Distância 10**    | **🎯Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 3 + M ou A de dano; você pode ajustar-se 1 quadrado
 - **12-16:** 6 + M ou A de dano; você pode ajustar-se até 2 quadrados
@@ -220,13 +220,13 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |               **Ação Principal** |
 | ------------------------------ | -------------------------------: |
 | **📏 Corpo-a-corpo 1**         | **🎯 Duas criaturas ou objetos** |
- **Lançamento de Poder + Músculo ou Agilidade:**
+ **Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 4 de dano
 - **12-16:** 6 de dano
 - **17+:** 8 de dano
 
-**Efeito:** Quando usa essa habilidade durante seu turno, pode usá-la contra um alvo, então usar sua manobra e a ação de movimento do seu turno antes de usar essa habilidade contra um segundo alvo. Você usa o mesmo lançamento de poder para ambos os alvos.
+**Efeito:** Quando usa essa habilidade durante seu turno, pode usá-la contra um alvo, então usar sua manobra e a ação de movimento do seu turno antes de usar essa habilidade contra um segundo alvo. Você usa a mesma rolagem de poder para ambos os alvos.
 ___
 #### Guisarmista
 
@@ -246,7 +246,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |               **Ação Principal** |
 | ------------------------------ | -------------------------------: |
 | **📏 Corpo-a-corpo 2**         | **🎯 Duas criaturas ou objetos** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 4 de dano
 - **12-16:**  7 de dano
@@ -270,7 +270,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**         | **🎯 Uma criatura** |
- **Lançamento de Poder + Músculo ou Agilidade:**
+ **Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**  5 + M ou A de dano
 - **12-16:** 8 + M ou A de dano; você pode trocar de lugar com o alvo
@@ -295,7 +295,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**         | **🎯 Uma criatura** |
- **Lançamento de Poder + Músculo ou Agilidade:**
+ **Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**  3 + M ou A de dano
 - **12-16:** 5 + M ou A de dano
@@ -321,7 +321,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma ** |            **Ação Principal** |
 | ------------------------------- | ----------------------------: |
 | **📏 Corpo-a-corpo 1**          | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 3 + M ou A de dano
 - **12-16:**  6 + M ou A de dano
@@ -347,7 +347,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**         | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 3 + M ou A de dano
 - **12-16:** 6 + M ou A de dano; deslizar 1
@@ -375,13 +375,13 @@ ___
 | **Corpo-a-corpo, À Distância, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------------------- | ------------------: |
 | **📏 Corpo-a-corpo 1 ou À Distância 10**    | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**   3 + M ou A de dano
 - **12-16:** 6 + M ou A de dano
 - **17+:** 8 + M ou A de dano
 
-**Efeito:** O alvo tem desvantagem no seu próximo lançamento de poder feito antes do fim do próximo turno dele.
+**Efeito:** O alvo tem desvantagem na sua próxima rolagem de poder feita antes do fim do próximo turno dele.
 ___
 #### Caçador
 
@@ -403,7 +403,7 @@ ___
 | **À Distância, Golpe, Arma** |  **Ação Principal** |
 | ---------------------------- | ------------------: |
 | **📏 À Distância 10**        | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 3 + M ou A de dano; A < FRACA, lento (até resistir)
 - **12-16:**  5 + M ou A de dano; A < MÉDIA, lento (até resistir)
@@ -428,7 +428,7 @@ ___
 | **À Distância, Golpe, Arma** |               **Ação Principal** |
 | ---------------------------- | -------------------------------: |
 | **📏 À Distância 12**        | **🎯 Duas criaturas ou objetos** |
- **Lançamento de Poder + Músculo ou Agilidade:**
+ **Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 4 de dano
 - **12-16:**  6 de dano
@@ -453,7 +453,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 2**         | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**  4 + M ou A de dano; A < FRACA, lento (FdT)
 - **12-16:** 6 + M ou A de dano; A< MÉDIA, lento (FdT)
@@ -476,7 +476,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**         | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**  5 + M ou A de dano
 - **12-16:** 8 + M ou A de dano
@@ -502,7 +502,7 @@ ___
 | **À Distância, Golpe, Arma** |      Ação Principal |
 | ---------------------------- | ------------------: |
 | **📏 À Distância 15**        | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**  3 + M ou A de dano
 - **12-16:** 6 + M ou A de dano
@@ -528,13 +528,13 @@ ___
 | **Magia, Corpo-a-corpo, Golpe, Arma** |                Ação Principal |
 | ------------------------------------- | ----------------------------: |
 | **📏 Corpo-a-corpo 1**                | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo, Razão, Intuição ou Presença:**
+**Rolagem de Poder + Músculo, Razão, Intuição ou Presença:**
 
 - **≤11:** 5 + M, R, I  ou P de dano elétrico 
 - **12-16:**  8 + M, R, I  ou P de dano elétrico 
 - **17+:** 11 + M, R, I  ou P de dano elétrico 
 
-**Efeito:** Uma criatura ou objeto da sua escolha dentro de 2 quadrados de distância do alvo sofre dano elétrico igual ao valor de característica usado para o lançamento de poder dessa habilidade.
+**Efeito:** Uma criatura ou objeto da sua escolha dentro de 2 quadrados de distância do alvo sofre dano elétrico igual ao valor de característica usado para a rolagem de poder dessa habilidade.
 ___
 #### Cajado e Manto
 
@@ -555,7 +555,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** | ** Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 2**         | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 4 + M ou A de dano
 - **12-16:** 7 + M ou A de dano; deslizar 1
@@ -579,7 +579,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**         | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**  5 + M ou A de dano
 - **12-16:** 7 + M ou A de dano; empurrar 1
@@ -605,7 +605,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** |  **Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 1**         | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:** 4 + M ou A de dano; empurrar 1
 - **12-16:** 7 + M ou A de dano; empurrar 2
@@ -629,13 +629,13 @@ ___
 | **Magia, Corpo-a-corpo, Golpe, Arma** |                Ação Principal |
 | ------------------------------------- | ----------------------------: |
 | **📏 Corpo-a-corpo 1**                | **🎯 Uma criatura ou objeto** |
-**Lançamento de Poder + Músculo, Razão, Intuição ou Presença:**
+**Rolagem de Poder + Músculo, Razão, Intuição ou Presença:**
 
 - **≤11:**  3 + M, R, I  ou P de dano sagrado
 - **12-16:**  5 + M, R, I  ou P de dano sagrado
 - **17+:** 8 + M, R, I  ou P de dano sagrado
 
-**Efeito:** Até o fim do próximo turno do alvo, ele tem fraqueza a dano igual ao valor da característica usado para o lançamento de poder dessa habilidade.
+**Efeito:** Até o fim do próximo turno do alvo, ele tem fraqueza a dano igual ao valor da característica usado para a rolagem de poder dessa habilidade.
 ___
 #### Redemoinho
 
@@ -655,7 +655,7 @@ ___
 | **Corpo-a-corpo, Golpe, Arma** | ** Ação Principal** |
 | ------------------------------ | ------------------: |
 | **📏 Corpo-a-corpo 3**         | **🎯 Uma criatura** |
-**Lançamento de Poder + Músculo ou Agilidade:**
+**Rolagem de Poder + Músculo ou Agilidade:**
 
 - **≤11:**  4 + M ou A de dano; puxar 1 vertical
 - **12-16:** 7 + M ou A de dano; puxar 2 vertical

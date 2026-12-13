@@ -1016,7 +1016,7 @@ a Grau 3 outcome is a Sucesso on a Teste Difícil.
 patrolling atop the opposite side of the Parede in the Distância, but they’re
 looking out at the city right now._
 
-**Alyssa:** _Great! I Lançamento down a rope. Val, you’re next._
+**Alyssa:** _Great! I Rolagem down a rope. Val, you’re next._
 
 **Grace:** _So it’s a Músculo Teste. Would you let me use Resiliência? It’s a lot of
 physical exertion to Escalar._
@@ -3589,7 +3589,7 @@ Se um ou mais heróis envolvidos na Negociação falarem o Idioma nativo do NPC 
 
 ### Motivações
 
-Cada NPC possui pelo menos duas Motivações às quais os heróis podem apelar em seus argumentos. Argumentos que apelam a uma Motivação do NPC fazem um Lançamento de Poder mais fácil para aumentar o Interesse do NPC. Argumentos que não apelam a uma Motivação fazem um Lançamento de Poder mais difícil. Veja Fazendo Argumentos para mais informações.
+Cada NPC possui pelo menos duas Motivações às quais os heróis podem apelar em seus argumentos. Argumentos que apelam a uma Motivação do NPC fazem uma Rolagem de Poder mais fácil para aumentar o Interesse do NPC. Argumentos que não apelam a uma Motivação fazem uma Rolagem de Poder mais difícil. Veja Fazendo Argumentos para mais informações.
 
 Cada Motivação só pode ser utilizada com sucesso uma vez por Negociação. Para apelar com sucesso a uma Motivação, os heróis devem usá-la em um argumento sem mencionar uma Implicância do NPC ou serem pegos mentindo.
 
@@ -3774,7 +3774,7 @@ Se um herói deseja descobrir as Motivações de um NPC, ele pode começar simpl
 
 Se um NPC não for tão aberto ou se os heróis quiserem aprender uma das Implicâncias do NPC, um herói pode fazer um Teste de Razão, Intuição ou Presença enquanto interage com o NPC durante a Negociação, baseado nas táticas usadas para extrair informações do NPC. O Teste tem os seguintes resultados:
 
-**Lançamento de Poder + Razão, Intuição ou Presença**
+**Rolagem de Poder + Razão, Intuição ou Presença**
 
 - **≤11:** O herói não aprende nenhuma informação sobre as Motivações ou Implicâncias do NP, e o NPC percebe que o herói está tentando lê-lo, ficando irritado. Como consequência, a Paciência do NPC diminui em 1.
 - **12-16:** O herói não aprende nenhuma informação sobre as Motivações ou Implicâncias do NPC.
@@ -3800,7 +3800,7 @@ Esse é um bom tema para discussão antes do grupo começar uma Negociação, pa
 
 Se um argumento não incluir uma Implicância e apelar a uma das Motivações do NPC que ainda não foi usada, o herói pode fazer um Teste Fácil para tentar convencer o NPC com esse argumento. Dependendo do argumento, pode ser um Teste de Razão, Intuição ou Presença usando qualquer Perícia aplicável — geralmente uma Perícia do Grupo de Perícias Interpessoais. O Teste tem os seguintes resultados:
 
-**Lançamento de Poder + Razão, Intuição ou Presença**
+**Rolagem de Poder + Razão, Intuição ou Presença**
 
 - **≤11:** A Paciência do NPC diminui em 1 ponto.
 - **12-16:** O Interesse do NPC aumenta em 1 ponto e sua Paciência diminui em 1 ponto.
@@ -3818,7 +3818,7 @@ Se os heróis tentarem apelar a uma Motivação já usada, o Interesse do NPC pe
 
 Se um argumento não incluir nenhuma Motivação ou Implicância do NPC, o herói deve fazer um Teste mais difícil para convencer o NPC. O Teste tem os seguintes resultados:
 
-**Lançamento de Poder + Razão, Intuição ou Presença**
+**Rolagem de Poder + Razão, Intuição ou Presença**
 
 - **≤11:** A Paciência do NPC diminui em 1 ponto e seu Interesse diminui em 1 ponto.
 - **12-16:** A Paciência do NPC diminui em 1 ponto.
@@ -4128,8 +4128,8 @@ Sobrenatural manifestation of the project’s scope and secrets, or qualquer
 other form of the Diretor’s Determinação. This project-focused lore
 is referred to as a Origem do Projeto. Not only do you need project sources
 to start a Projeto de Tempo Livre, but you must have access to those sources
-whenever you make a Lançamento de Projeto for that particular project (see
-Lançamento de Projeto below).
+whenever you make a Rolagem de Projeto for that particular project (see
+Rolagem de Projeto below).
 Some project sources are relatively easy to find. Building a castle doesn’t
 require tomes filled with ancient lore, but it’s also not something
 every stonemason knows how to do. However, the location of the
@@ -4150,7 +4150,7 @@ languages as well.
 Whenever the Diretor determines that a criatura with needed
 Conhecimento can be used as a Origem do Projeto, another Herói can serve as
 this source of Conhecimento. However, they must use a Descanso activity
-to be your Origem do Projeto whenever you make a Lançamento de Projeto related to
+to be your Origem do Projeto whenever you make a Rolagem de Projeto related to
 the project.
 ```
 
@@ -4164,19 +4164,19 @@ a library or access to criaturas with the Conhecimento you seek, you can
 locate the Origem do Projeto you need as a Descanso activity.
 ```
 
-Lançamento de Projeto
+Rolagem de Projeto
 
 ```
 As a Descanso activity (see Descanso in Chapter 1: The Basics), you make a
-Lançamento de Projeto for um of your own projects. Alternatively, you can make a
-Lançamento de Projeto to contribute to another Herói's project. A Lançamento de Projeto is a Teste
+Rolagem de Projeto for um of your own projects. Alternatively, you can make a
+Rolagem de Projeto to contribute to another Herói's project. A Rolagem de Projeto is a Teste
 with a Especial outcome that isn’t divided into tiers. The characteristic
 used in the Teste is determined by the project.
-When you make a Lançamento de Projeto, the total—no matter how low—becomes
+When you make a Rolagem de Projeto, the total—no matter how low—becomes
 project points that are accrued by the project. Even if you have a
-Penalidade on a Lançamento de Projeto, the minimum total for the roll is 1. If you
-obtain a critical Sucesso—a natural 19 or 20—on a Lançamento de Projeto, this is
-called a Guinada , and you can make another Lançamento de Projeto for the
+Penalidade on a Rolagem de Projeto, the minimum total for the roll is 1. If you
+obtain a critical Sucesso—a natural 19 or 20—on a Rolagem de Projeto, this is
+called a Guinada , and you can make another Rolagem de Projeto for the
 same project as part of the same Descanso activity.
 ```
 
@@ -4193,11 +4193,11 @@ information.
 ```
 
 ```
-Lançamento de Projeto Edges and Banes
+Rolagem de Projeto Edges and Banes
 Since project rolls don’t use Sucesso tiers, they don’t follow the usual
 rules for double edges and double banes. If you gain an Vantagem on a
-Lançamento de Projeto, you add 2 to the roll, as usual. But if you have a double Vantagem,
-you add 4 to the roll. Likewise, you subtract 2 from a Lançamento de Projeto that
+Rolagem de Projeto, you add 2 to the roll, as usual. But if you have a double Vantagem,
+you add 4 to the roll. Likewise, you subtract 2 from a Rolagem de Projeto that
 takes a Desvantagem, and you subtract 4 from a roll that has a double Desvantagem.
 ```
 
@@ -4218,8 +4218,8 @@ roll must be directly related to the project.
 idioma and Project Rolls
 If you know the idioma of a Origem do Projeto, you can make a project
 roll without qualquer issues. If you don’t know the idioma of the source
-but you know a related idioma, the Lançamento de Projeto takes a Desvantagem. If you
-don’t know the source’s idioma or a related idioma, the Lançamento de Projeto
+but you know a related idioma, the Rolagem de Projeto takes a Desvantagem. If you
+don’t know the source’s idioma or a related idioma, the Rolagem de Projeto
 has a double Desvantagem.
 ```
 
@@ -4267,7 +4267,7 @@ of research and crafting.
 
 ```
 When To Use Project Events
-Projects don’t need an event every time a Herói makes a Lançamento de Projeto.
+Projects don’t need an event every time a Herói makes a Rolagem de Projeto.
 If they did, the heroes would likely Gastar all their time trying to
 manage their projects and never do qualquer Aventurando. Instead, you as
 the Diretor pick um of the following methods to determine when an
@@ -4280,7 +4280,7 @@ best for the current situation.
 Roll for Event
 If you want events to be a surprise for you as much as for the other
 jogadores, then once during qualquer Descanso when um or more heroes makes a
-Lançamento de Projeto, roll a d6. On a 6, an event occurs. This is a good option if you
+Rolagem de Projeto, roll a d6. On a 6, an event occurs. This is a good option if you
 enjoy coming up with story on the Voar during play.
 ```
 
@@ -4289,7 +4289,7 @@ Event Milestones
 If you want to guarantee that events occur during a Projeto de Tempo Livre,
 use event milestones based on project points. When the project accrues
 a certain number of points, an event occurs the next time a Herói wants
-to make a Lançamento de Projeto. This approach works well if you want to plan
+to make a Rolagem de Projeto. This approach works well if you want to plan
 your event in detail before it occurs.
 You can use the Suggested Event Milestones table to determine when
 an event should occur during a project.
@@ -4319,24 +4319,24 @@ dramatic moment—or even Jogar it in during an Encontro if you’re
 feeling saucy!
 
 Deploying Events
-A Evento de Projeto occurs when a Herói makes a Lançamento de Projeto. You can roll for
+A Evento de Projeto occurs when a Herói makes a Rolagem de Projeto. You can roll for
 or choose an event from the appropriate events prompts table, or use
 the tables to inspire your own events. Each event entry on the table is
 a narrative prompt written for you as the Diretor, and which you can
 change and flesh out as you determine. Each event specifies whether it
-occurs before or after the Lançamento de Projeto is resolved.
+occurs before or after the Rolagem de Projeto is resolved.
 
 Automatic Guinada
 If an event grants an automatic Guinada on a Projeto de Tempo Livre,
 the project gains 20 project points and the Herói can make another
-Lançamento de Projeto for the same project as part of the same Descanso activity.
+Rolagem de Projeto for the same project as part of the same Descanso activity.
 
 Crafting Projects
 
 Crafting projects enable heroes to create vehicles, Sobrenatural
 treasures, and more. When you start a Projeto de Criação, other criaturas
 can also work on the project, using their Descanso activity to contribute a
-Lançamento de Projeto in Ordem to get the work done faster.
+Rolagem de Projeto in Ordem to get the work done faster.
 
 Unless a project has a event table of its own, the Diretor uses the
 Crafting and Research Events table for Projeto de Criação events.
@@ -4345,7 +4345,7 @@ Crafting and Research Events table for Projeto de Criação events.
 
 Item Pré-requisito: Wind Crystal of Quintessência
 Origem do Projeto: Texts or lore in Low Rhyvian
-Lançamento de Projeto Characteristic: Músculo, Razão, or Presença
+Rolagem de Projeto Characteristic: Músculo, Razão, or Presença
 **Objetivo de Projeto:** 3,000
 
 When you start this project, you hire a crew of carpenters, mages, and
@@ -4372,11 +4372,11 @@ Build or Repair Road
 Item Pré-requisito: três writs of approval, from an engineers’ guild, a
 masons’ guild, and a guards’ guild
 Origem do Projeto: Texts or lore in Caeliano
-Lançamento de Projeto Characteristic: Músculo, Razão, or Presença
+Rolagem de Projeto Characteristic: Músculo, Razão, or Presença
 Objetivo de Projeto: Varies
 When you start this project, you hire a crew of masons, engineers, and
 guards who start work at the location where the project begins and build
-or repair the road for you. You can make a Lançamento de Projeto whenever you are
+or repair the road for you. You can make a Rolagem de Projeto whenever you are
 overseeing the project, whether you do so in person or remotely through
 the use of Magia or Psiônica.
 ```
@@ -4419,8 +4419,8 @@ was not already halved.
 
 ```
 After the roll, the local population grows in excitement with each completed
-portion of the road. The name of the Herói making the Lançamento de Projeto spreads as a
-builder of bridges both literal and social. If the Lançamento de Projeto is 12 or higher, the local
+portion of the road. The name of the Herói making the Rolagem de Projeto spreads as a
+builder of bridges both literal and social. If the Rolagem de Projeto is 12 or higher, the local
 community comes together to complete the project alongside the Herói’s hired
 crew. The Herói doubles the Renome earned at the end of the project.
 ```
@@ -4501,7 +4501,7 @@ Before the roll, the proposed road touches on a Sobrenatural intersection—a
 crossing place between multiple worlds that draws Interesse from a powerful Diabo.
 The completion of the project becomes the personal Interesse of this being, who
 offers to increase progress—but demands a future favor from the Herói. If the deal
-is accepted, each Lançamento de Projeto for the project is doubled until its completion.
+is accepted, each Rolagem de Projeto for the project is doubled until its completion.
 ```
 
 ```
@@ -4529,7 +4529,7 @@ Draw Steel
 Craft Teleportation Platform
 Item Pré-requisito: um spatial navigator
 Origem do Projeto: Texts or lore in Voll
-Lançamento de Projeto Characteristic: Razão
+Rolagem de Projeto Characteristic: Razão
 Objetivo de Projeto: 1,500
 ```
 
@@ -4553,7 +4553,7 @@ malfunction as a Descanso activity.
 ```
 Craft Tesouro
 You can craft the items found in Treasures in Chapter 13: Rewards. Each
-Tesouro notes its Item Pré-requisito, Origem do Projeto, Lançamento de Projeto charac-
+Tesouro notes its Item Pré-requisito, Origem do Projeto, Rolagem de Projeto charac-
 teristic, and Objetivo de Projeto.
 ```
 
@@ -4562,7 +4562,7 @@ teristic, and Objetivo de Projeto.
 ```
 Item Pré-requisito: Varies (see description)
 Origem do Projeto: Nenhuma
-Lançamento de Projeto Characteristic: Razão or Intuição
+Rolagem de Projeto Characteristic: Razão or Intuição
 Objetivo de Projeto: Varies
 You research a cure for a disease, curse, or Sobrenatural affliction whose
 text states that it can be ended by the Find a Cure Projeto de Tempo Livre. If
@@ -4638,7 +4638,7 @@ enhancement increases it to +21.
 Item Pré-requisito: Varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Músculo, Razão, or Intuição
+Rolagem de Projeto Characteristic: Músculo, Razão, or Intuição
 **Objetivo de Projeto:** 150
 
 **Espantar :** When you start this project, choose either Charming or Threaten-
@@ -4848,7 +4848,7 @@ Alto Kúrico
 Item Pré-requisito: Armor with a 1st-Nível enhancement; varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Músculo, Razão, or Intuição
+Rolagem de Projeto Characteristic: Músculo, Razão, or Intuição
 Objetivo de Projeto: 150
 Absorção: Whenever you are targeted by a Magia or Psiônica Habilidade
 that alvos only um criatura, you can use a Reação Livre to
@@ -4910,7 +4910,7 @@ squares.
 Item Pré-requisito: Armor with a 5th-Nível enhancement; varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Músculo, Razão, or Intuição
+Rolagem de Projeto Characteristic: Músculo, Razão, or Intuição
 Objetivo de Projeto: 150
 Diabo’s Bargain: You can Voar. Additionally, if an Efeito would make you
 Derrubado while flying, you can choose to not go Derrubado by losing Vigor
@@ -4987,7 +4987,7 @@ you start this project.
 An Implementos imbued with an enhancement grants you Especial
 benefits while it is wielded. Additionally, when an Implementos receives
 its 1st-Nível enhancement, it grants your Magia or Psiônica abilities
-that deal Dano Lançado a +1 dano Bônus. A 5th-Nível enhancement
+that deal Dano Rolado a +1 dano Bônus. A 5th-Nível enhancement
 increases the Bônus to +2, and a 9th-Nível enhancement increases it
 to +3. Censors, conduits, elementalists, nulls, talents, and troubadours
 Benefício from using implements more than the other classes
@@ -4997,7 +4997,7 @@ in this book.
 Item Pré-requisito: Varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Agilidade, Razão, or Intuição
+Rolagem de Projeto Characteristic: Agilidade, Razão, or Intuição
 **Objetivo de Projeto:** 150
 
 **Alucinante:** Whenever you dano a criatura using a Magia or Psiônica
@@ -5113,7 +5113,7 @@ Protetora III Heartwood from a dois-century-old tree Zalíaco
 Item Pré-requisito: An Implementos with a 1st-Nível enhancement; varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Agilidade, Razão, or Intuição
+Rolagem de Projeto Characteristic: Agilidade, Razão, or Intuição
 Objetivo de Projeto: 150
 Celeridade: Immediately after using a Magia or Psiônica Habilidade that
 requires a Ação Principal, you can Ajustar-se up to 3 squares, or you can use
@@ -5169,7 +5169,7 @@ higher for the purpose of resisting potencies.
 Item Pré-requisito: An Implementos with a 5th-Nível enhancement; varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Agilidade, Razão, or Intuição
+Rolagem de Projeto Characteristic: Agilidade, Razão, or Intuição
 Objetivo de Projeto: 150
 Anátema: Whenever you dano a criatura using a Magia or Psiônica
 Habilidade and obtain a Grau 3 outcome, that criatura is also Enfraquecido (save
@@ -5222,7 +5222,7 @@ Downtime Projects
 Imbue Arma
 A Arma imbued with an enhancement grants you Especial benefits
 while it is wielded. Additionally, when a Arma receives its 1st-Nível
-enhancement, it grants your Arma abilities that deal Dano Lançado
+enhancement, it grants your Arma abilities that deal Dano Rolado
 a +1 dano Bônus. A 5th-Nível enhancement increases the dano
 Bônus to +2, and a 9th-Nível enhancement increases it to +3.
 
@@ -5238,7 +5238,7 @@ can also Benefício from such treasures.
 Item Pré-requisito: Varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Músculo, Razão, or Intuição
+Rolagem de Projeto Characteristic: Músculo, Razão, or Intuição
 **Objetivo de Projeto:** 150
 
 **Barganha Sanguínea:** As a Manobra, you can harm yourself with the weap-
@@ -5267,7 +5267,7 @@ criatura wakes, they regain 1 Vigor.
 this Arma and obtain a Grau 3 outcome, that criatura takes 2 Psíquico
 dano.
 
-**Trovejante I:** Whenever you deal Dano Lançado to a criatura using
+**Trovejante I:** Whenever you deal Dano Rolado to a criatura using
 this Arma, you can Empurrar that criatura 1 Quadrado after the other effects
 of the Habilidade resolve.
 
@@ -5389,7 +5389,7 @@ Corta-ventos A feather from a pássaro, once thought extinct, who dwells at the 
 Item Pré-requisito: A Arma with a 1st-Nível enhancement; varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Músculo, Razão, or Intuição
+Rolagem de Projeto Characteristic: Músculo, Razão, or Intuição
 Objetivo de Projeto: 150
 Quebra-Investida: While you wield this Arma, you have the following
 Habilidade.
@@ -5442,7 +5442,7 @@ Assustadora II: Whenever you dano a criatura with an Habilidade using
 this Arma and obtain a Grau 3 outcome, that criatura takes 4 Psíquico
 dano and is Assustado (Até Resistir). This replaces the Benefício of
 Assustadora I.
-Trovejante II: Whenever you deal Dano Lançado to a criatura using
+Trovejante II: Whenever you deal Dano Rolado to a criatura using
 this Arma, you can Empurrar that criatura up to 3 squares after the other
 effects of the Habilidade resolve. If you obtained a Grau 3 outcome, the crea-
 ture is also knocked Derrubado after being pushed. This replaces the Benefício
@@ -5461,7 +5461,7 @@ Benefício of Vingança I.
 Item Pré-requisito: A Arma with a 5th-Nível enhancement; varies
 Origem do Projeto: Texts or lore in a idioma determined by the enhance-
 ment
-Lançamento de Projeto Characteristic: Músculo, Razão, or Intuição
+Rolagem de Projeto Characteristic: Músculo, Razão, or Intuição
 Objetivo de Projeto: 150
 Congelante III: Whenever you dano a criatura with an Habilidade using this
 Arma and obtain a Grau 3 outcome, that criatura takes 9 Frio dano
@@ -5510,7 +5510,7 @@ Assustadora II.
 ```
 
 ```
-Trovejante III: Whenever you deal Dano Lançado to a criatura using
+Trovejante III: Whenever you deal Dano Rolado to a criatura using
 this Arma, you can Vertical Empurrar that criatura up to 5 squares and
 knock them Derrubado after the other effects of the Habilidade resolve. If the
 criatura takes or deals dano as a result of this Movimento, they also
@@ -5548,7 +5548,7 @@ project events.
 **Item Pré-requisito:** Nenhuma
 **Origem do Projeto:** Texts or Conhecimento related to the subject you
 wish to research
-**Lançamento de Projeto Characteristic:** Razão
+**Rolagem de Projeto Characteristic:** Razão
 **Objetivo de Projeto:** Varies (see the table)
 
 If you want to Rastrear the location of a lost Tesouro, decipher a ritual, or
@@ -5640,7 +5640,7 @@ the same project as the Herói.
 Before the roll, a traveler in need of food, shelter, or some other necessity
 happens upon the heroes and asks for their help. If the heroes show kindness,
 the traveler reveals themself to be an Artesão or Sábio who can help with the
-project. The traveler can contribute um Lançamento de Projeto to the project with a +3
+project. The traveler can contribute uma Rolagem de Projeto to the project with a +3
 Modificador.
 ```
 
@@ -5653,7 +5653,7 @@ Before the roll, an NPC who is already Amigável with the characters and has
 helped them before asks the Herói to let them join the project. The NPC
 explains that they need the Origem do Projeto or the objeto being crafted for a
 personal matter of great importance (saving someone’s Vida, righting a great
-wrong, and so forth). The NPC can contribute um Lançamento de Projeto to the project
+wrong, and so forth). The NPC can contribute uma Rolagem de Projeto to the project
 with a +3 Modificador, but the characters must commit to letting the NPC use the
 finished project before they can do so.
 ```
@@ -5772,7 +5772,7 @@ De Novo to worse Efeito if not discovered.
 
 ```
 Before the roll, the Origem do Projeto is found to hold additional information,
-letting the Herói treat the Lançamento de Projeto as an automatic Guinada. The note
+letting the Herói treat the Rolagem de Projeto as an automatic Guinada. The note
 could have been left by a helpful visitor, or by someone who wants the Herói’s
 work to be finished for their own gain.
 ```
@@ -5784,7 +5784,7 @@ work to be finished for their own gain.
 ```
 After the roll, the project draws the attention of a Diabo, who tries to subtly
 change the Origem do Projeto from As Sete Cidades do Inferno. If the Herói doesn’t
-notice, the Diabo is summoned the next time the Herói makes a Lançamento de Projeto, with
+notice, the Diabo is summoned the next time the Herói makes a Rolagem de Projeto, with
 goals of the Diretor’s Determinação.
 ```
 
@@ -5794,7 +5794,7 @@ goals of the Diretor’s Determinação.
 
 ```
 Before the roll, the Herói stumbles upon a tool, expert, or book that helps
-them with the project, letting them treat the Lançamento de Projeto as an automatic
+them with the project, letting them treat the Rolagem de Projeto as an automatic
 Guinada.
 ```
 
@@ -5856,7 +5856,7 @@ After the roll, an otherworldly Espectro appears and warns the Herói not to
 complete the project, explaining that they died attempting the same project
 and are now attached to the Origem do Projeto. If the Herói can convince the
 spirit that they will not die similarly, the criatura shares their Conhecimento,
-contributing um Lançamento de Projeto to the project with a +3 Modificador.
+contributing uma Rolagem de Projeto to the project with a +3 Modificador.
 ```
 
 ```
@@ -5888,7 +5888,7 @@ Withersnipe. The Bruxa appears instantly if the contract is signed.
 
 ```
 After the roll, an unexpected total Eclipse of the Sol occurs, lasting 1 hour.
-Once per Descanso when qualquer criatura makes another Lançamento de Projeto for the project,
+Once per Descanso when qualquer criatura makes another Rolagem de Projeto for the project,
 another Eclipse occurs and lasts twice as long as the previous. Some take this
 phenomenon as a sign of impending Ruína that will descend when the project
 is completed. Others believe that a powerful inimigo is trying to scare the
@@ -6053,7 +6053,7 @@ stops the source of the anomaly, which restores the project’s progress.
 
 ```
 Before the roll, the Herói hears a Voz beckoning them into the nearest wode
-to work on their project. Each time the Herói makes a Lançamento de Projeto in A Silva,
+to work on their project. Each time the Herói makes a Rolagem de Projeto in A Silva,
 they make três times the progress but feel more pressure to stay in A Silva
 forever.
 ```
@@ -6072,7 +6072,7 @@ Guia for another Herói’s project.
 Before the roll, Fogo rips through the Herói’s Origem do Projeto or other materials
 and threatens to destroy the entire project. If the Herói puts out the Fogo before
 everything is lost, they find that the Fogo activated secret notes that double each
-subsequent Lançamento de Projeto for the project.
+subsequent Rolagem de Projeto for the project.
 ```
 
 85–86
@@ -6080,7 +6080,7 @@ subsequent Lançamento de Projeto for the project.
 ```
 After the roll, a Autor NPC approaches the Herói and asks if they would like to
 make the project “a little more exciting.” If the Herói agrees, the Autor narrates
-the Herói’s progress on the project, prompting another Lançamento de Projeto. If the second
+the Herói’s progress on the project, prompting another Rolagem de Projeto. If the second
 roll is lower than the first, the Herói subtracts the second roll from the original
 roll. If it’s equal or higher, the Herói adds the second roll to the original roll.
 ```
@@ -6089,8 +6089,8 @@ roll. If it’s equal or higher, the Herói adds the second roll to the original
 
 ```
 Before the roll, the Herói’s Rival reluctantly comes procurando the Herói’s help on
-their own project. If the Herói agrees, the Herói makes their Lançamento de Projeto toward
-the Rival’s project, and the Diretor makes the Rival’s Lançamento de Projeto toward the
+their own project. If the Herói agrees, the Herói makes their Rolagem de Projeto toward
+the Rival’s project, and the Diretor makes the Rival’s Rolagem de Projeto toward the
 Herói’s project.
 ```
 
@@ -6142,7 +6142,7 @@ Origem do Projeto after focusing on those materials for too long. If they contin
 with the project, they take a Desvantagem on its project rolls for the next dois respites.
 If they leave the project alone for the next dois respites, they’ll be able to
 comprehend the research De Novo, gaining an automatic Guinada before the
-next Lançamento de Projeto.
+next Rolagem de Projeto.
 ```
 
 ```
@@ -6177,7 +6177,7 @@ Draw Steel
 ```
 Item Pré-requisito: Especial
 Origem do Projeto: Nenhuma
-Lançamento de Projeto Characteristic: Intuição or Presença
+Rolagem de Projeto Characteristic: Intuição or Presença
 Objetivo de Projeto: 15
 Going undercover to spy on a group of people is a cheap and easy way
 to find information you’re looking for. Choose an Organização when
@@ -6254,7 +6254,7 @@ additional 50 project points to complete.
 ```
 Before the roll, the master requires the Herói’s aid with manual Operária before their
 training can begin. The Herói must Gastar this Descanso completing that Operária,
-earning a Herói token for their efforts instead of making a Lançamento de Projeto.
+earning a Herói token for their efforts instead of making a Rolagem de Projeto.
 ```
 
 ```
@@ -6263,7 +6263,7 @@ earning a Herói token for their efforts instead of making a Lançamento de Proj
 
 ```
 Before the roll, the Herói must undertake the master’s grueling training regimen.
-The Herói rolls an additional d10 for the Lançamento de Projeto during this Descanso, but at the
+The Herói rolls an additional d10 for the Rolagem de Projeto during this Descanso, but at the
 end of the Descanso, they regain 1 fewer Recoveries than usual.
 ```
 
@@ -6313,7 +6313,7 @@ goal is halved.
 
 Item Pré-requisito: Nenhuma
 Origem do Projeto: Nenhuma
-Lançamento de Projeto Characteristic: Intuição
+Rolagem de Projeto Characteristic: Intuição
 **Objetivo de Projeto:** 240 if your Carreira granted you dois skills, or 360 if your
 Carreira granted you três skills
 
@@ -6326,7 +6326,7 @@ made using the skills provided by your Carreira.
 Item Pré-requisito: Nenhuma
 Origem do Projeto: An NPC of a higher Nível, or records of such an NPC’s
 teachings in a idioma you know
-Lançamento de Projeto Characteristic: Your highest characteristic
+Rolagem de Projeto Characteristic: Your highest characteristic
 **Objetivo de Projeto:** Varies
 
 When you seek to learn from a master, you choose the goal you wish to
@@ -6381,7 +6381,7 @@ their old colleague refuses to help them.
 
 ```
 Before the roll, the Herói stumbles upon an individual procurando guidance about
-entering the same Carreira as the Herói. If the Herói forgoes their Lançamento de Projeto to help
+entering the same Carreira as the Herói. If the Herói forgoes their Rolagem de Projeto to help
 this NPC, the individual becomes um of the Herói’s followers, which they gain in
 addition to qualquer followers acquired through Renome or other means. The Seguidor
 is an Artesão or a Sábio depending on the Herói’s Carreira, as the Diretor determines.
@@ -6394,12 +6394,12 @@ is an Artesão or a Sábio depending on the Herói’s Carreira, as the Diretor 
 ```
 After the roll, the Herói finds inspiration from their old Vida that helps out with
 a different project they or another Herói are currently working on. The Herói
-working on the second project can immediately make a Lançamento de Projeto for that
+working on the second project can immediately make a Rolagem de Projeto for that
 project.
 ```
 
 ```
-5 Before the roll, the Herói stumbles into a negative aspect of their Carreira that they forgot was particularly grueling. If the Lançamento de Projeto is 11 or lower, it is halved.
+5 Before the roll, the Herói stumbles into a negative aspect of their Carreira that they forgot was particularly grueling. If the Rolagem de Projeto is 11 or lower, it is halved.
 ```
 
 ```
@@ -6420,7 +6420,7 @@ be found when they complete their project.
 ```
 Before the roll, a vaguely Familiar stranger in the same Carreira asks if they can work
 with the Herói on their project. If the Herói accepts their help, the stranger makes
-um Lançamento de Projeto for the project with a +2 Modificador. Only afterward does the Herói
+uma Rolagem de Projeto for the project with a +2 Modificador. Only afterward does the Herói
 learn whether the stranger supports their Motivação for working on the project
 or whether they work for the campaign’s Vilão.
 ```
@@ -6444,7 +6444,7 @@ anomaly.
 ```
 Before the roll, the Herói stumbles upon an old memento from when they worked
 their former Carreira. They can choose between gaining an automatic Guinada
-on the Lançamento de Projeto or gaining a Herói token.
+on the Rolagem de Projeto or gaining a Herói token.
 ```
 
 ```
@@ -6480,7 +6480,7 @@ Learn New idioma
 Item Pré-requisito: Nenhuma
 Origem do Projeto: Texts or instruction that teaches the idioma you want
 to learn
-Lançamento de Projeto Characteristic: Razão or Intuição
+Rolagem de Projeto Characteristic: Razão or Intuição
 Objetivo de Projeto: 120
 ```
 
@@ -6494,7 +6494,7 @@ Learn New Perícia
 Item Pré-requisito: Nenhuma
 Origem do Projeto: Texts or instruction that teaches the Perícia you want to
 learn
-Lançamento de Projeto Characteristic: Razão or Intuição
+Rolagem de Projeto Characteristic: Razão or Intuição
 Objetivo de Projeto: 120
 ```
 
@@ -6508,7 +6508,7 @@ Perfect New Recipe
 Item Pré-requisito: Varies
 Origem do Projeto: A recipe in a idioma you know, or someone who can
 tutor you in that recipe
-Lançamento de Projeto Characteristic: Razão or Intuição
+Rolagem de Projeto Characteristic: Razão or Intuição
 Objetivo de Projeto: 100
 ```
 
@@ -6517,7 +6517,7 @@ When you start this project, you choose a recipe for a specific Tipo of
 dish. The Item Pré-requisito for the project is the ingredients required,
 which depend on the recipe and which Músculo be difficult to acquire
 depending on the recipe and its place of origin. You gain a +3 Bônus to
-the Lançamento de Projeto if the recipe is um from your Cultura.
+the Rolagem de Projeto if the recipe is um from your Cultura.
 When you complete the project, you can make five servings of food
 from the recipe as a Descanso activity whenever you have access to the
 ingredients. You and other criaturas taking a Descanso with you can eat a
@@ -6570,7 +6570,7 @@ maligned Diabo or spirit connected to the Herói’s past—is identified and de
 ```
 Before the roll, a sympathetic NPC—perhaps a friend or aliado from the community
 or from the Herói’s past—offers to assist with the project. The Herói gains a +3 Bônus
-to the Lançamento de Projeto.
+to the Rolagem de Projeto.
 ```
 
 ```
@@ -6582,7 +6582,7 @@ Before the roll, work on the project unearths a previously lost detail of the
 community—a lost or Escondida section of a settlement, a surprising historical detail,
 a secret regarding a prominent local, and so forth. The locals take a keen Interesse in
 the development, but the revelation threatens to tear the community apart. If the
-personagem can’t take steps to undo this strife, they take a Desvantagem on the Lançamento de Projeto.
+personagem can’t take steps to undo this strife, they take a Desvantagem on the Rolagem de Projeto.
 ```
 
 ```
@@ -6608,7 +6608,7 @@ Before the roll, the Herói becomes aware of a previously unknown radenwight
 warren within the community, which has the potential to become a point of
 tension and conflict. The Herói must engage with the radenwights and other locals
 to create understanding between the dois communities or take a Desvantagem on the
-Lançamento de Projeto.
+Rolagem de Projeto.
 ```
 
 ```
@@ -6642,19 +6642,19 @@ family or friends, or just go fishing.
 
 Item Pré-requisito: Nenhuma
 Origem do Projeto: Nenhuma
-Lançamento de Projeto Characteristic: Varies
+Rolagem de Projeto Characteristic: Varies
 **Objetivo de Projeto:** 75
 
 When you start this project, you must be in a settlement or other
 location where people gather, and you must be in that same place each
-time you make a Lançamento de Projeto for the project. You can undertake several
+time you make a Rolagem de Projeto for the project. You can undertake several
 Community Service projects at the same time, but each um must be in
 a different community.
 
 While undertaking this project, you provide help to people in need,
 doing odd jobs, tutoring Vida skills, cleaning streets or public spaces,
 finding lost valuables, and the like. The Diretor determines the
-characteristic that applies to the Lançamento de Projeto based on the activities
+characteristic that applies to the Rolagem de Projeto based on the activities
 you undertake. When you complete this project, you receive a random
 Consumível Tesouro of the Diretor’s choice from someone in the
 community as thanks for your hard work.
@@ -6822,7 +6822,7 @@ Legendary fisher 300
 ```
 You gain the following Título and Benefício.
 Goldenrod: Each time you undertake the Fishing project,
-you can reroll um Lançamento de Projeto.
+you can reroll uma Rolagem de Projeto.
 ```
 
 **Fishing**
@@ -6830,10 +6830,10 @@ you can reroll um Lançamento de Projeto.
 ```
 Item Pré-requisito: Nenhuma
 Origem do Projeto: Nenhuma
-Lançamento de Projeto Characteristic: Agilidade, Razão, or Intuição
+Rolagem de Projeto Characteristic: Agilidade, Razão, or Intuição
 Objetivo de Projeto: Varies
 Whether for sustenance, relaxation, or bragging rights, you’ve gone
-fishing, provided you are near a body of Água. The Lançamento de Projeto for this
+fishing, provided you are near a body of Água. The Rolagem de Projeto for this
 project has the following changes:
 ```
 
@@ -6845,8 +6845,8 @@ making project rolls until you obtain a Grau 1 outcome (indicating
 that a peixe got away, earning you no points) or a Guinada.
 ¥ When you obtain a Guinada, the Diretor rolls on the Fishing
 Events table rather than you gaining points from the roll and making
-another Lançamento de Projeto.
-¥ When you’ve made your last Fishing Lançamento de Projeto for the Descanso,
+another Rolagem de Projeto.
+¥ When you’ve made your last Fishing Rolagem de Projeto for the Descanso,
 you can Gastar the project points you accrued on a Recompensa from
 the Ombrada table. qualquer points you don’t Gastar during the current
 Descanso are lost.
@@ -6868,7 +6868,7 @@ d10 Event
 ```
 Before the roll, the Herói is presented with an heirloom, Artefacto, or secret that aids
 another project they’ve undertaken or want to undertake. They can immediately
-make a Lançamento de Projeto for that project as well as for this um.
+make a Rolagem de Projeto for that project as well as for this um.
 ```
 
 ```
@@ -6877,9 +6877,9 @@ make a Lançamento de Projeto for that project as well as for this um.
 
 ```
 Before the roll, the Herói’s people embrace their loved um’s companions as their
-own. Additional party members can make um Lançamento de Projeto each for this project
+own. Additional party members can make uma Rolagem de Projeto each for this project
 without doing so as a Descanso activity. When the project is completed, each
-personagem who contributed a Lançamento de Projeto gains the Benefício of completion.
+personagem who contributed a Rolagem de Projeto gains the Benefício of completion.
 ```
 
 ```
@@ -6948,7 +6948,7 @@ project points thanks to difficult friends or relatives.
 
 ```
 Before the roll, the Herói’s loved ones ask if the Herói would like to cook with
-them. If the Herói accepts, they can apply their Lançamento de Projeto both to this project and
+them. If the Herói accepts, they can apply their Rolagem de Projeto both to this project and
 to the Perfect New Recipe project. If the Herói is not currently undertaking the
 Perfect New Recipe project, they start that project and their loved ones provide
 the Item Pré-requisito and Origem do Projeto.
@@ -6958,7 +6958,7 @@ the Item Pré-requisito and Origem do Projeto.
 
 Item Pré-requisito: Nenhuma
 Origem do Projeto: Nenhuma
-Lançamento de Projeto Characteristic: Presença
+Rolagem de Projeto Characteristic: Presença
 **Objetivo de Projeto:** 60
 
 You revitalize your spirit by spending time with people you Amor who
@@ -9498,7 +9498,7 @@ Como você pode ver, esta visão geral de abertura introduz o cenário - Vaslori
 
 > **Problemas Pessoais na Mesa**
 >
-> Às vezes um jogador pode falar por cima dos outros. Às vezes um jogador faz um comentário sarcástico que incomoda alguém. Às vezes um jogador pode trapacear em seus lançamentos de dados. Quando problemas pessoais surgirem na mesa, é melhor conversar sobre essas questões a nível de jogador em vez de tentar resolvê-las com punições ao herói de um jogador.
+> Às vezes um jogador pode falar por cima dos outros. Às vezes um jogador faz um comentário sarcástico que incomoda alguém. Às vezes um jogador pode trapacear em suas rolagens de dados. Quando problemas pessoais surgirem na mesa, é melhor conversar sobre essas questões a nível de jogador em vez de tentar resolvê-las com punições ao herói de um jogador.
 >
 > Se o problema for sério o suficiente, você pode parar o jogo e conversar com quem precisar. Se o problema é só um incômodo, você pode esperar até o fim da sessão de jogo. É melhor ter essas conversas apenas com os jogadores envolvidos para ouvir seus pontos de vista, em vez de na frente de todos e aumentar a chance de que alguém fique envergonhado e defensivo. Na maior parte do tempo, as pessoas nem percebem que estão criando um problema para os outros jogadores. Uma vez que tenham conversado sobre a questão, os jogadores têm uma chance de mudar seu comportamento e resolver o problema.
 
@@ -9909,7 +9909,7 @@ Permita que a investigação dos heróis conduza a ação. Em uma cena de explor
 
 Os heróis podem geralmente conseguir informações básicas só de interagirem com o ambiente. Se um jogador perguntar "Parece que o chão de lama prenderia nas botas de alguém?", ter uma confirmação não precisa de um Teste. Porém, seguir as pegadas que saem da caverna até o novo esconderijo dos bandidos precisa de um Teste, porque essa é uma tarefa mais difícil cuja falha significaria que os bandidos têm tempo para preparar uma emboscada para quando os heróis chegarem! Se um personagem quer investigar meticulosamente a pilha de dejetos e examinar cada resto de lixo, nenhum Teste é necessário para encontrar o mapa rasgado, a menos que esteja sob um limite de tempo para fazer isso. Entretanto, um personagem juntando todas as partes do mapa precisa de um Teste de Razão para juntar as peças, porque falhar nisso significa que os heróis obtém apenas informação incompleta ao continuar sua investigação.
 
-Capítulo 9: Testes explica Testes em detalhes e fornece exemplos de dificuldades diferentes para Testes. Muitos outros jogos de fantasia reflexivamente pedem por um lançamento de dados a qualquer hora que um herói tenta fazer algo. Entretanto, _Draw Steel_ gira em torno da ideia de que o Diretor pede por Testes apenas quando o fracasso tornaria a história mais interessante para os heróis e não pararia o jogo totalmente. Você pode acabar pedindo por menos Testes do que está acostumado - e esta é a maneira como o jogo deve ser jogado!
+Capítulo 9: Testes explica Testes em detalhes e fornece exemplos de dificuldades diferentes para Testes. Muitos outros jogos de fantasia reflexivamente pedem por uma rolagem de dados a qualquer hora que um herói tenta fazer algo. Entretanto, _Draw Steel_ gira em torno da ideia de que o Diretor pede por Testes apenas quando o fracasso tornaria a história mais interessante para os heróis e não pararia o jogo totalmente. Você pode acabar pedindo por menos Testes do que está acostumado - e esta é a maneira como o jogo deve ser jogado!
 
 Além disso, se um jogador tem uma ideia particularmente esperta e plausível para superar um desavio, você pode deixar ele ter um sucesso automático na tarefa, mesmo se a falha tornaria a história mais interessante. É importante recompensar ideias espertas de vez em quando para que jogadores sejam encorajados a pensar fora da caixa e criem momentos memoráveis!
 
@@ -9917,7 +9917,7 @@ Em contraste, às vezes um jogador irá propor algo que ele acha plausível ou i
 
 #### Dificuldade de Testes
 
-Testes em _Draw Steel_ têm três níveis de resultados, com todos os jogadores sabendo esses resultados e os lances de dados que resultam neles. Fazer um Teste sempre significa algo porque todos os Testes possuem riscos! Antes de pedir um Teste, você precisa definir uma dificuldade de fácil, médio ou difícil para o Teste.
+Testes em _Draw Steel_ têm três níveis de resultados, com todos os jogadores sabendo esses resultados e os rolagens de dados que resultam neles. Fazer um Teste sempre significa algo porque todos os Testes possuem riscos! Antes de pedir um Teste, você precisa definir uma dificuldade de fácil, médio ou difícil para o Teste.
 
 Um herói sempre terá sucesso em um **Teste Fácil**. É só uma questão de caso terá uma consequência ou recompensa juntamente com o sucesso. Por este motivo, você deve usar esses Testes raramente em suas aventuras.
 
@@ -9929,7 +9929,7 @@ Um herói com modificador de +1 ou mais no Teste provavelmente terá sucesso em 
 
 Ao pedir um Teste, você pode informar a dificuldade do Teste ao jogador. Dizer "Faça um Teste Difícil de Razão" pode ser um momento dramático na mesa, com todos segurando a respiração para ver se o resultado é um sucesso, fracasso ou fracasso com consequências maiores.
 
-Por outro lado, não compartilhar a dificuldade de cada Teste com os jogadores permite mexer um pouco na dificuldade se você quiser. Você pode pedir um Teste e achar que não é necessário quando o jogador lançar os dados. É fácil simplesmente dizer "Ei, perdão. Eu não devia ter pedido um Teste. Você só faz a coisa." Mas se quiser ser legal, lembre que todo nível de um Teste Fácil é um sucesso. É só uma questão de ter ou não uma consequência ou recompensa. Se um herói obtiver um 11 ou menos no Teste e você acha que ainda merecia ter sucesso, então a dificuldade era fácil.
+Por outro lado, não compartilhar a dificuldade de cada Teste com os jogadores permite mexer um pouco na dificuldade se você quiser. Você pode pedir um Teste e achar que não é necessário quando o jogador rolar os dados. É fácil simplesmente dizer "Ei, perdão. Eu não devia ter pedido um Teste. Você só faz a coisa." Mas se quiser ser legal, lembre que todo nível de um Teste Fácil é um sucesso. É só uma questão de ter ou não uma consequência ou recompensa. Se um herói obtiver um 11 ou menos no Teste e você acha que ainda merecia ter sucesso, então a dificuldade era fácil.
 
 #### Resultados de Testes
 
@@ -10017,7 +10017,7 @@ Alguns perigos causam efeitos além de ou em vez de dano. Um perigo que é parte
 
 - Um personagem perde uma Recuperação.
 - Uma maldição deixa um personagem com uma voz demoníaca que dá Desvantagem em Testes de Presença.
-- Um personagem sofre um ferimento aberto que causa 1d10 pontos de dano sempre que tiver um 2 Natural ao lançar dados antes do próximo Descanso.
+- Um personagem sofre um ferimento aberto que causa 1d10 pontos de dano sempre que tiver um 2 Natural ao rolar dados antes do próximo Descanso.
 - Um personagem é teletransportado para o meio de um corpo de água próximo.
 
 Mas embora consequências duradouras e interessantes sejam divertidas, tenha certeza de que isso não desvie da história ao ponto do jogo inteiro passar a ser sobre resolver problemas criados por um perigo - a não ser que seu grupo pense que isso é divertido!
@@ -10650,7 +10650,7 @@ Ao dirigir eventos de tempo livre, garanta uma rotatividade de quais heróis est
 
 #### Descansos entre Sessões
 
-Se seu tempo de jogo é limitado, você pode fazer com que os jogadores façam tudo que precisam fazer durante um descanso entre as sessões de jogo, desde que terminem uma sessão fazendo um descanso. Fazer isso permite dirigir quaisquer eventos por email ou um aplicativo de conversas. Enquanto, quando todos voltarem para a próxima sessão, estarão prontos para partir, com lançamentos de projeto concluídos, experiência calculada, além de Vigor e Recuperações restaurados.
+Se seu tempo de jogo é limitado, você pode fazer com que os jogadores façam tudo que precisam fazer durante um descanso entre as sessões de jogo, desde que terminem uma sessão fazendo um descanso. Fazer isso permite dirigir quaisquer eventos por email ou um aplicativo de conversas. Enquanto, quando todos voltarem para a próxima sessão, estarão prontos para partir, com rolagens de projeto concluídas, experiência calculada, além de Vigor e Recuperações restaurados.
 
 #### Quantos Descansos?
 
@@ -10660,9 +10660,9 @@ Não há número certo de descansos que funciona para todos os grupos. Se você 
 
 No final das contas, os jogadores, não o Diretor, decidem quando os heróis realizam um descanso. Então mesmo que você julgue se as condições são seguras o bastante para um descanso, esta parte do ritmo da história está efetivamente fora de suas mãos. Tipicamente, a maioria dos heróis quer descansar depois de cerca de 4 a 6 Vitórias que recebem, dependendo de quantas Vitórias foram recebidas em encontros de combate.
 
-#### Regra Opcional: Lançamento Médio
+#### Regra Opcional: Rolagem Média
 
-Quando os jogadores fizerem uma longa série de descansos, pode não ser divertido para que os jogadores façam vários lançamentos de dados cobrindo muitos projetos. Em vez disso, você pode calcular o progresso de cada descanso como se o herói tivesse obtido um 11 Natural no seu lançamento de progresso, para então adicionar os bônus adequados. Embora lançar muitos dados e torcer por Guinadas possa ser bem divertido, obter a média do lançamento de 2d10 permite que jogadores passem por muito tempo livre com apenas o mínimo de matemática.
+Quando os jogadores fizerem uma longa série de descansos, pode não ser divertido para que os jogadores façam várias rolagens de dados cobrindo muitos projetos. Em vez disso, você pode calcular o progresso de cada descanso como se o herói tivesse obtido um 11 Natural na sua rolagem de progresso, para então adicionar os bônus adequados. Embora rolar muitos dados e torcer por Guinadas possa ser bem divertido, obter a média da rolagem de 2d10 permite que jogadores passem por muito tempo livre com apenas o mínimo de matemática.
 
 #### Regra Opcional: Criação Mais Fácil
 
